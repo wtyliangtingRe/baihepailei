@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
-import { readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { createHash } from 'node:crypto'
 import { gunzipSync } from 'node:zlib'
-import { loadPublicRelease } from './lib/load-public-release.mjs'
+import { loadPublicModule, loadPublicRelease } from './lib/load-public-release.mjs'
 
 const root = process.cwd()
 const release = process.env.BAIHEPAILEI_RELEASE_DIR || join(root,'data/public-release/v4')
@@ -74,7 +74,14 @@ const identityRoot=join(root,'data/public-release/identity-20261121')
 const currentReview=!process.env.BAIHEPAILEI_RELEASE_DIR?.trim()
 const reviewedMedia=new Map()
 if (currentReview) {
-  for (const review of readLines(join(root, 'data/public-release/review-20261121/reviews.jsonl'))) {
+  const reviewDirectory = join(root, 'data/public-release/review-20261121')
+  const deltaFile = join(reviewDirectory, 'review-deltas.jsonl')
+  const { mergeSourceReviewDeltas } = loadPublicModule(root, 'src/lib/sourceReview.ts')
+  const reviews = mergeSourceReviewDeltas(
+    readLines(join(reviewDirectory, 'reviews.jsonl')),
+    existsSync(deltaFile) ? readLines(deltaFile) : [],
+  )
+  for (const review of reviews) {
     const row = baseline.get(review.workId)
     assert.ok(row, `Missing review identity ${review.workId}`)
     ratingRevisions.add(row.primaryWorkId)
