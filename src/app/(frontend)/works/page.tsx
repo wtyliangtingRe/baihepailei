@@ -20,6 +20,7 @@ import {
   publicStatusLabels,
   ratingClassEntries,
   ratingLead,
+  reviewedAssessment,
 } from '@/lib/radar/publicPresentation'
 
 import DisplayAd from '../_components/DisplayAd'
@@ -77,6 +78,10 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   if (page > totalPages) {
     redirect(pageHref(paginationParams, totalPages))
   }
+
+  const hasSourcedAssessments = result.items.length > 0 && result.items.every(
+    ({ rating }) => reviewedAssessment(rating) && rating.evidenceUrl,
+  )
 
   return (
     <main className="page collection-page release-works-page">
@@ -143,7 +148,7 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
         <section className="release-work-list">
           {result.items.map((work) => {
             const classes = ratingClassEntries(work.rating)
-            const assessment = work.rating.gradeReviewed && work.rating.reviewMethod === 'assessment' ? work.rating.reasoningSummary : undefined
+            const assessment = reviewedAssessment(work.rating)
             const credits = workCredits(work)
             const translated = chineseEditionTitle(work.title, work.localizedTitles)
             return (
@@ -189,6 +194,9 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
                     <details className="card-assessment-reason">
                       <summary>评级理由<span>含剧透</span></summary>
                       <p>{assessment}</p>
+                      {work.rating.evidenceUrl && (
+                        <Link href={`${canonicalContentUrl('works', work.workId)}#work-sources`}>核对这部作品的出处</Link>
+                      )}
                     </details>
                   )}
                   <div className="release-work-footer">
@@ -238,7 +246,7 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
           </form>
         </nav>
       )}
-      {result.items.length > 0 && process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true' && <DisplayAd />}
+      {!q && hasSourcedAssessments && process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true' && <DisplayAd />}
     </main>
   )
 }

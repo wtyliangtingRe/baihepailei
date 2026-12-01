@@ -46,6 +46,7 @@ export default function RatingsPage() {
         <div className="collection-actions">
           <Link className="result-link" href="/works?status=rated">浏览 {total.toLocaleString('zh-CN')} 部已评级作品</Link>
           <Link className="back-link" href="/rules">查看全部细则与判定边界</Link>
+          <Link className="back-link" href="/reading-notes">读三部漫画的评级手记</Link>
         </div>
       </section>
 

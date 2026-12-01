@@ -59,15 +59,23 @@ export default function RecommendationList({ initialBatch }: { initialBatch: Rec
         className="release-featured-grid"
         id="recommended-works"
       >
-        {batch.cards.map(({ workId, grade, title, href, description }) => (
-          <Link className="release-featured-card" href={href} key={workId}>
-            <span className={`rating-chip grade-${grade}`}>{grade}</span>
-            <div>
-              <h2 className={styles.cardTitle}>{title}</h2>
-              <p>{description}</p>
-            </div>
-            <span aria-hidden="true">↗</span>
-          </Link>
+        {batch.cards.map(({ workId, grade, title, href, description, assessment }) => (
+          <article className={styles.entry} key={workId}>
+            <Link className="release-featured-card" href={href}>
+              <span className={`rating-chip grade-${grade}`}>{grade}</span>
+              <div>
+                <h2 className={styles.cardTitle}>{title}</h2>
+                <p>{description}</p>
+              </div>
+            </Link>
+            {assessment && (
+              <details className="card-assessment-reason">
+                <summary>评级理由<span>含剧透</span></summary>
+                <p>{assessment}</p>
+                <Link href={`${href}#work-sources`}>核对这部作品的出处</Link>
+              </details>
+            )}
+          </article>
         ))}
       </section>
     </>

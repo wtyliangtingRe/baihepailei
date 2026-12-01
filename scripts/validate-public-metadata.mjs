@@ -168,6 +168,7 @@ const report={sourceWorks:current.getPublicCatalogMergeStats().sourceWorks,visib
   identityIntroductions:count(row=>row.summary?.kind==='identity_summary'),missingIntroductions:count(row=>!row.summary),
   missingCredits:count(row=>!row.creators.length && !row.organizations.length),status:'PASS'}
 assert.equal(works.length,current.getPublicCatalogMergeStats().visibleWorks)
+assert.equal(report.plotSummaries,current.getPublicCatalogMergeStats().sourcedPlotSummaries)
 const reportPath=process.argv.indexOf('--report')
 if(reportPath>=0)writeFileSync(process.argv[reportPath+1],JSON.stringify(report,null,2)+'\n')
 console.log(JSON.stringify(report,null,2))

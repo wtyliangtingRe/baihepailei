@@ -1,5 +1,5 @@
 import { getPublicWorkList, type PublicWorkRecord } from '@/lib/publicRelease'
-import { gradeLabel, mediaLabel, ratingClassEntries } from '@/lib/radar/publicPresentation'
+import { chineseEditionTitle, gradeLabel, mediaLabel, ratingClassEntries, reviewedAssessment } from '@/lib/radar/publicPresentation'
 
 import { canonicalContentUrl } from '../_lib/content-identity'
 
@@ -12,6 +12,7 @@ export type RecommendationBatch = {
     title: string
     href: string
     description: string
+    assessment?: string
   }>
   next: RecommendationCursor | null
 }
@@ -25,9 +26,10 @@ function recommendationCards(works: PublicWorkRecord[], grade: 'S' | 'A') {
     return {
       workId: work.workId,
       grade,
-      title: work.title,
+      title: chineseEditionTitle(work.title, work.localizedTitles) || work.title,
       href: canonicalContentUrl('works', work.workId),
       description: `${mediaLabel(work.media.group, work.media.type)} · ${classLabels || gradeLabel(grade)}`,
+      assessment: work.rating.evidenceUrl ? reviewedAssessment(work.rating) : undefined,
     }
   })
 }

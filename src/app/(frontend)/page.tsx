@@ -2,7 +2,6 @@ import Link from 'next/link'
 
 import {
   getPublicCatalogMergeStats,
-  getPublicEnrichmentManifest,
   getPublicReleaseManifest,
   getPublicRecentWorks,
   getPublicWorkList,
@@ -17,6 +16,7 @@ import {
 
 import DisplayAd from './_components/DisplayAd'
 import { canonicalContentUrl } from './_lib/content-identity'
+import { relationshipCases } from './reading-notes/relationship-cases'
 
 export const dynamic = 'force-dynamic'
 
@@ -27,7 +27,6 @@ function number(value: number): string {
 export default function HomePage() {
   const manifest = getPublicReleaseManifest()
   const recent = getPublicRecentWorks().slice(0, 4)
-  const enrichment = getPublicEnrichmentManifest()
   const merge = getPublicCatalogMergeStats()
   const ratedVisible = merge.ratedVisibleWorks
   const safeVisible =
@@ -62,6 +61,22 @@ export default function HomePage() {
           <div aria-hidden="true" className="library-art" />
         </section>
 
+        <section className="release-section" aria-labelledby="home-reading-notes">
+          <div className="release-section-heading">
+            <h2 id="home-reading-notes">评级手记</h2>
+            <Link className="back-link" href="/reading-notes">阅读全文与出处</Link>
+          </div>
+          <div className="reading-previews">
+            {relationshipCases.map(note => (
+              <article key={note.workId}>
+                <p className="reading-edition">{note.title}</p>
+                <h3><Link href={`/reading-notes#case-${note.workId}`}>{note.question}</Link></h3>
+                <p>{note.teaser}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section className="release-stat-grid release-stat-grid-public" aria-label="公开资料概览">
           <article>
             <span>已有评级</span>
@@ -80,8 +95,8 @@ export default function HomePage() {
           </article>
           <article>
             <span>已有来源简介</span>
-            <strong>{number(enrichment.sources.workAssets.summaries)}</strong>
-            <small>有可核验简介资料</small>
+            <strong>{number(merge.sourcedPlotSummaries)}</strong>
+            <small>附有来源的剧情简介</small>
           </article>
         </section>
 
@@ -133,28 +148,13 @@ export default function HomePage() {
 
         {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true' && <DisplayAd />}
 
-        <section className="release-reading-model release-home-guide">
-          <article>
-            <h2>看核心等级</h2>
-            <p>S–F 先说明整体关系与风险区间。</p>
-          </article>
-          <article>
-            <h2>看警示标签</h2>
-            <p>男性关系、路线、设定与结局分别列出。</p>
-          </article>
-          <article>
-            <h2>看依据与缺口</h2>
-            <p>结合结论范围、资料日期与待补信息阅读。</p>
-          </article>
-        </section>
-
         <section className="release-method-note release-method-note-public">
           <div>
             <h2>资料完善进度</h2>
           </div>
           <p>
             目前有 {number(notAssessedVisible)} 部作品尚未评级。
-            另有 {number(manifest.counts.dUnclearRatings)} 条资料不足型 D 评级记录，标注为“具体雷点未确认”，仍需进一步核实。
+            {manifest.counts.dUnclearRatings > 0 && `另有 ${number(manifest.counts.dUnclearRatings)} 条早期记录的具体雷点仍待核实。`}
           </p>
           <Link className="result-link" href="/works">进入作品资料库</Link>
         </section>

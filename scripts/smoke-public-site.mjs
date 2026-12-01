@@ -59,6 +59,7 @@ try {
   const pages = [
     '/',
     '/recommendations',
+    '/reading-notes',
     '/works',
     '/works/w-36946',
     '/works/w-4971',
@@ -100,6 +101,7 @@ try {
   const recommendations = await (await response('/recommendations')).text()
   const works = await (await response('/works?perPage=100')).text()
   const emptyWorks = await (await response('/works?q=nonexistent-baihe-smoke-20')).text()
+  const unassessed = await (await response('/works?status=not_assessed')).text()
   const adPosition = (html, path) => {
     const slots = [...html.matchAll(new RegExp(adSlot.source, 'g'))]
     assert.equal(slots.length, adsEnabled ? 1 : 0, path)
@@ -117,18 +119,32 @@ try {
   if (adsEnabled) {
     const featuredHeading = homepage.indexOf('安心向作品')
     assert.ok(featuredHeading >= 0 && featuredHeading < homeAd)
-    assert.ok(homeAd < homepage.indexOf('看核心等级'))
+    assert.ok(homeAd < homepage.indexOf('资料完善进度'))
     assert.ok(recommendationsAd > recommendations.lastIndexOf('<a class="release-featured-card"'))
     assert.ok(worksAd > works.indexOf('</nav>', works.indexOf('aria-label="作品分页"')))
   }
   assert.ok(!adSlot.test(emptyWorks), 'no ad on empty catalog results')
+  assert.ok(!adSlot.test(unassessed), 'no ad on catalogue-only results')
   const workDetail = await (await response('/works/w-36946')).text()
   assert.ok(!adSlot.test(workDetail) && !loader.test(workDetail), 'no ad on a work detail')
   const search = await response('/search?q=yuri', { redirect: 'manual' })
   assert.ok([307, 308].includes(search.status))
   assert.equal(new URL(search.headers.get('location'), base).href, `${base}/works?q=yuri`)
-  adPosition(await (await response('/works?q=yuri')).text(), '/works?q=yuri')
+  assert.ok(!adSlot.test(await (await response('/works?q=yuri')).text()), 'no ad on keyword searches')
   assert.match(homepage, /href="\/privacy"/)
+
+  const notes = await (await response('/reading-notes')).text()
+  for (const id of ['6400', '11643', '10627']) {
+    const link = `href="/reading-notes#case-${id}"`
+    assert.ok(homepage.includes(link) && notes.includes(`id="case-${id}"`), 'home links directly to each case')
+    assert.ok(notes.includes(`href="/works/w-${id}"`), 'notes link to the current work assessment')
+    const detail = await (await response(`/works/w-${id}`)).text()
+    assert.ok(detail.includes(link), 'each covered work links back to its reading notes')
+  }
+  assert.match(notes, /href="https:\/\/booklive\.jp\/product\/index\/title_id\/975999\/vol_no\/001"/)
+  assert.match(notes, /href="https:\/\/data\.ichijinsha\.co\.jp\/detail\/75807542"/)
+  assert.match(notes, /href="https:\/\/shogakukan-comic\.jp\/book\?isbn=9784098736461"/)
+  assert.ok(recommendations.includes('第六卷的评级与出处') && recommendations.includes('核对这部作品的出处'))
 
   const initialRecommendations = [...recommendations.matchAll(/<a class="release-featured-card" href="\/works\/w-(\d+)"/g)]
     .map((card) => card[1])

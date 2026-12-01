@@ -277,6 +277,7 @@ export type PublicReleaseManifest = {
 export type PublicCatalogMergeStats = {
   sourceWorks: number
   visibleWorks: number
+  sourcedPlotSummaries: number
   ratedVisibleWorks: number
   reviewedVisibleWorks: number
   mergedAway: number
@@ -805,7 +806,7 @@ function deduplicateCatalog(
       mergedAway: records.length - mergedRecords.length,
       multiWorkGroups,
       largestGroup,
-    } satisfies PublicCatalogMergeStats,
+    } satisfies Omit<PublicCatalogMergeStats, 'sourcedPlotSummaries'>,
   }
 }
 
@@ -1057,7 +1058,7 @@ function loadRelease(): PublicReleaseCache {
     identityReview,
     memberIdsByPrimary: merged.memberIdsByPrimary,
     recent,
-    mergeStats: merged.stats,
+    mergeStats: { ...merged.stats, sourcedPlotSummaries: records.filter(work => work.summary?.kind === 'source_summary').length },
   }
   return globalThis.__baihepaileiPublicRelease
 }

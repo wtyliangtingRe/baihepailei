@@ -28,6 +28,22 @@
   overflow-wrap: anywhere;
 }
 
+.entry {
+  min-width: 0;
+  align-self: start;
+  border: 1px solid var(--library-line);
+  border-radius: .55rem;
+  background: var(--library-paper);
+}
+
+.entry > a:first-child {
+  border: 0;
+}
+
+.entry > details {
+  margin: 0 1rem .85rem;
+}
+
 .screenReader {
   position: absolute;
   width: 1px;

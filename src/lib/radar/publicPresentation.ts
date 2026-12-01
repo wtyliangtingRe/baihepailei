@@ -85,6 +85,10 @@ export function chineseEditionTitle(catalogTitle: string, titles: PublicLocalize
   }
 }
 
+export function reviewedAssessment(rating: PublicWorkRating): string | undefined {
+  if (rating.gradeReviewed && rating.reviewMethod === 'assessment') return rating.reasoningSummary?.trim() || undefined
+}
+
 export function ratingLead(rating: PublicWorkRating): string {
   if (rating.state !== 'rated') return publicStatusDescriptions[rating.state]
   if (rating.uncertaintyKind === 'evidence_insufficient') {

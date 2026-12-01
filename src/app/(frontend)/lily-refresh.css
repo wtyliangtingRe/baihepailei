@@ -287,3 +287,44 @@ body,
   .release-filter-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .release-filter-grid label:first-child { grid-column: 1 / -1; }
 }
+
+.reading-previews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem 2rem;
+}
+
+.reading-previews article {
+  border-block-start: 1px solid var(--library-line);
+  padding-block-start: .85rem;
+}
+
+.reading-previews h3 {
+  margin: .4rem 0;
+  font: 650 1.18rem/1.6 var(--library-serif);
+}
+
+.reading-previews p, .reading-case p {
+  max-width: 44em;
+  margin: .45rem 0;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.reading-edition {
+  color: var(--library-muted);
+  font-size: .9rem;
+}
+
+.reading-notes.page { max-width: 54rem; margin-inline: auto; }
+.reading-notes > header { margin-bottom: .5rem; }
+.reading-case { scroll-margin-block-start: 6rem; }
+.reading-case h2 { margin-top: 0; font: 650 clamp(1.25rem, 3vw, 1.7rem)/1.5 var(--library-serif); }
+.reading-case .card-assessment-reason { margin-block: 1rem; }
+.reading-case .back-link { width: fit-content; }
+.reading-sources { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; padding: 0; list-style: none; }
+.reading-sources a, .card-assessment-reason a, .reading-previews h3 a {
+  color: var(--library-accent);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}

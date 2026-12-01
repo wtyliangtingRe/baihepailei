@@ -20,6 +20,7 @@ import {
 } from '@/lib/radar/publicPresentation'
 
 import { canonicalContentUrl, recordIdFromContentRoute } from '../../_lib/content-identity'
+import { relationshipCases } from '../../reading-notes/relationship-cases'
 
 export const dynamic = 'force-dynamic'
 
@@ -118,9 +119,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
   const visibleNames = names.length > 4 ? 3 : names.length
   const classes = ratingClassEntries(rating)
   const range = rangeLabel(rating)
-  const hasBasicMetadata = Boolean(
-    work.firstPublished || work.printEditions?.length || work.creators.length || work.organizations.length,
-  )
+  const readingNote = relationshipCases.find(note => note.workId === work.workId)
   const contentTags = work.publicTags.filter(tag => tag.group !== '评级来源')
   const references = collectWorkReferences(work)
   function referenceMarks(urls: Array<string | undefined>) {
@@ -216,6 +215,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
           <div className="collection-actions">
             <Link className="back-link" href="/works">返回作品列表</Link>
             {rating.grade ? <Link className="back-link" href={`/works?grade=${rating.grade}`}>查看同级作品</Link> : null}
+            {readingNote && <Link className="back-link" href={`/reading-notes#case-${work.workId}`}>阅读本作的评级手记</Link>}
             <Link className="back-link" href={feedbackHref(work.workId, work.title)}>补充或纠错</Link>
           </div>
         </div>
@@ -231,7 +231,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
       <nav className="work-section-nav" aria-label="作品页目录">
         <a href="#work-info">作品资料</a>
         <a href="#work-verdict">查看评级依据</a>
-        <a href="#work-sources">查看来源</a>
+        {references.length > 0 && <a href="#work-sources">查看来源</a>}
       </nav>
 
       <section id="work-info" className="detail-card release-title-alias-card" aria-label="译名与别名">
@@ -273,40 +273,23 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
               <div><dt>日期精度</dt><dd>{publicationPrecisionLabels[work.firstPublishedPrecision]}</dd></div>
             ) : null}
           </dl>
-          {!hasBasicMetadata ? (
-            <p className="release-caution">
-              发行日期尚待核实。<Link href={feedbackHref(work.workId, work.title)}>补充作品资料</Link>
-            </p>
-          ) : null}
         </section>
 
-        <section className="detail-card">
+        {(work.creators.length > 0 || work.organizations.length > 0) && <section className="detail-card">
           <p className="eyebrow">作者与创作机构</p>
           <h2>创作信息</h2>
-          {work.creators.length || work.organizations.length ? (
-            <div className="release-credit-groups">
-              {creditGroup('作者 / 主创', work.creators, 'person')}
-              {creditGroup('制作 / 出版方', work.organizations, 'organization')}
-            </div>
-          ) : (
-            <div className="release-missing-detail compact">
-              <p>暂未查到可靠的主创资料。<Link href={feedbackHref(work.workId, work.title)}>补充作者或机构</Link></p>
-            </div>
-          )}
-        </section>
+          <div className="release-credit-groups">
+            {creditGroup('作者 / 主创', work.creators, 'person')}
+            {creditGroup('制作 / 出版方', work.organizations, 'organization')}
+          </div>
+        </section>}
       </div>
 
-      <section className="detail-card release-summary-card">
+      {work.summary && <section className="detail-card release-summary-card">
         <p className="eyebrow">作品介绍</p>
-        <h2>{work.summary?.kind === 'identity_summary' ? '作品识别信息' : '简短介绍'}</h2>
-        {work.summary ? (
-          <>
-            <p className="release-source-summary">{work.summary.text}{referenceMarks([work.summary.sourceUrl])}</p>
-          </>
-        ) : (
-          <p className="muted">暂缺能准确识别这部作品的简介。<Link href={feedbackHref(work.workId, work.title)}>补充一两句介绍</Link></p>
-        )}
-      </section>
+        <h2>{work.summary.kind === 'identity_summary' ? '作品识别信息' : '简短介绍'}</h2>
+        <p className="release-source-summary">{work.summary.text}{referenceMarks([work.summary.sourceUrl])}</p>
+      </section>}
 
       <section id="work-verdict" className="detail-card release-conclusion-card">
         <div className="release-section-heading release-section-heading-top">
@@ -394,7 +377,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
         </dl>
       </section>
 
-      <section id="work-sources" className="detail-card release-sources-card">
+      {references.length > 0 && <section id="work-sources" className="detail-card release-sources-card">
         <div className="release-section-heading release-section-heading-top">
           <div>
             <p className="eyebrow">注释与外部入口</p>
@@ -402,23 +385,19 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
           </div>
           <span>{references.length} 条</span>
         </div>
-        {references.length ? (
-          <ol className="work-reference-list" role="doc-endnotes">
-            {references.map((reference) => (
-              <li id={`ref-${reference.number}`} key={reference.url}>
-                <span className="work-reference-number">[{reference.number}]</span>
-                <div>
-                  <a href={reference.url} rel="noreferrer" target="_blank">{reference.title} ↗</a>
-                  <small>{referenceDescription(reference)}</small>
-                  {reference.usages.length ? <p>{reference.usages.join('；')}</p> : null}
-                </div>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <p className="muted">资料来源链接待整理。</p>
-        )}
-      </section>
+        <ol className="work-reference-list" role="doc-endnotes">
+          {references.map((reference) => (
+            <li id={`ref-${reference.number}`} key={reference.url}>
+              <span className="work-reference-number">[{reference.number}]</span>
+              <div>
+                <a href={reference.url} rel="noreferrer" target="_blank">{reference.title} ↗</a>
+                <small>{referenceDescription(reference)}</small>
+                {reference.usages.length ? <p>{reference.usages.join('；')}</p> : null}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>}
 
       <section className="release-snapshot-note release-snapshot-note-public">
         <div>
