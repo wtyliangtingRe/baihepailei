@@ -569,7 +569,8 @@
       "names": [
         "みかん氏"
       ],
-      "identityBasis": "name_only"
+      "identityBasis": "name_only",
+      "canonicalCreatorId": "1008382"
     },
     {
       "creatorId": "898725586730",
@@ -1914,9 +1915,201 @@
         "♡ ophelia ♡"
       ],
       "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "897977276385",
+      "kind": "person",
+      "name": "ヤマグチ",
+      "names": [
+        "ヤマグチ"
+      ],
+      "identityBasis": "name_only"
     }
   ],
   "entries": [
+    {
+      "workId": "40131",
+      "releasedOn": "2026-12-01",
+      "scope": "日文网络连载，第 1 话",
+      "edition": {
+        "title": "ふたりの距離の測りかた",
+        "provider": "recent",
+        "url": "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "日文网络连载，第 1 话"
+        },
+        "aliases": [
+          "Futari no Kyori no Hakarikata"
+        ],
+        "localizedTitles": [
+          {
+            "title": "ふたりの距離の測りかた",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "乡下工厂的ヒナタ总盼着在上班时看见后辈黑濑，却一直没敢搭话。一次下班回家，她发现黑濑跟在身后，对方还想在她家留宿。",
+          "sourceUrl": "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E"
+        },
+        "sources": [
+          {
+            "title": "カドコミ连载第一话",
+            "url": "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E",
+            "tier": "official"
+          },
+          {
+            "title": "百合ナビ第一话报道",
+            "url": "https://yurinavi.com/2026/12/01/futarinokyorino-start/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "1008382",
+            "kind": "person",
+            "name": "みかん氏",
+            "role": "漫画",
+            "sourceUrl": "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E"
+          },
+          {
+            "creatorId": "1001996",
+            "kind": "organization",
+            "name": "KADOKAWA",
+            "role": "出版",
+            "sourceUrl": "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E"
+          }
+        ],
+        "review": {
+          "workId": "40131",
+          "siteId": "recent-kadocomi-KC_021734_S",
+          "rationale": "第一话里，见到黑濑是ヒナタ最期待的事。黑濑下班后主动跟上她，两人终于有了在工厂以外相处的机会。官方按职场百合连载推出，首话已写明前辈的好感，黑濑的心意仍待后续交代。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://yurinavi.com/2026/12/01/futarinokyorino-start/"
+              ]
+            }
+          ],
+          "supportingSources": []
+        }
+      }
+    },
+    {
+      "workId": "40130",
+      "releasedOn": "2026-11-20",
+      "scope": "集英社「となりのヤングジャンプ」刊载的日文读切",
+      "edition": {
+        "title": "血も涙もある‼︎",
+        "provider": "recent",
+        "url": "https://tonarinoyj.jp/episode/12207421984537962123",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "集英社「となりのヤングジャンプ」刊载的日文读切"
+        },
+        "aliases": [
+          "Chi mo Namida mo Aru!!",
+          "血も涙もある!!"
+        ],
+        "localizedTitles": [
+          {
+            "title": "血も涙もある‼︎",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "一个闷热的夏夜，汐子遇见倒在路旁的劳拉，把她带回家。劳拉是吸血鬼，却因为怕血而饿得虚弱。汐子主动提出让她喝自己的血。",
+          "sourceUrl": "https://tonarinoyj.jp/episode/12207421984537962123"
+        },
+        "sources": [
+          {
+            "title": "集英社获奖读切原作",
+            "url": "https://tonarinoyj.jp/episode/12207421984537962123",
+            "tier": "official"
+          },
+          {
+            "title": "作者关于本篇的获奖说明",
+            "url": "https://x.com/yama_guchi1220/status/2123950770794152277",
+            "tier": "official"
+          },
+          {
+            "title": "百合ナビ短篇介绍",
+            "url": "https://yurinavi.com/2026/11/30/timonamidamo-yomikiri/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "897977276385",
+            "kind": "person",
+            "name": "ヤマグチ",
+            "role": "漫画",
+            "sourceUrl": "https://tonarinoyj.jp/episode/12207421984537962123"
+          },
+          {
+            "creatorId": "1002046",
+            "kind": "organization",
+            "name": "集英社",
+            "role": "出版",
+            "sourceUrl": "https://tonarinoyj.jp/episode/12207421984537962123"
+          }
+        ],
+        "review": {
+          "workId": "40130",
+          "siteId": "recent-tonarinoyj-12207421984537962123",
+          "rationale": "劳拉怕血，先靠近对方、提出让她吸血的人反倒是汐子。两人的亲近构成这篇故事的重心。作者公开称这部读切为吸血鬼百合，百合ナビ也核对了两人见面和相处的经过。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://x.com/yama_guchi1220/status/2123950770794152277"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://yurinavi.com/2026/11/30/timonamidamo-yomikiri/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://tonarinoyj.jp/episode/12207421984537962123"
+            }
+          ]
+        }
+      }
+    },
     {
       "workId": "40122",
       "releasedOn": "2026-12-01",
