@@ -1,6 +1,6 @@
 {
   "schemaVersion": "baihepailei-recent-works-v1",
-  "assessedOn": "2026-12-02",
+  "assessedOn": "2026-12-03",
   "entities": [
     {
       "creatorId": "894652013098",
@@ -280,7 +280,8 @@
       "names": [
         "講談社"
       ],
-      "identityBasis": "name_only"
+      "identityBasis": "name_only",
+      "canonicalCreatorId": "1002020"
     },
     {
       "creatorId": "892632356672",
@@ -1924,9 +1925,233 @@
         "ヤマグチ"
       ],
       "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "891152079435",
+      "kind": "person",
+      "name": "佐倉いふ",
+      "names": [
+        "佐倉いふ"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "892279329169",
+      "kind": "person",
+      "name": "みみ",
+      "names": [
+        "みみ"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "891818251060",
+      "kind": "person",
+      "name": "米湯",
+      "names": [
+        "米湯"
+      ],
+      "identityBasis": "name_only"
     }
   ],
   "entries": [
+    {
+      "workId": "40133",
+      "releasedOn": "2026-12-02",
+      "scope": "讲谈社轻小说文库日文纸本，ISBN 9784065462355",
+      "edition": {
+        "title": "百合にならなきゃ死ぬ",
+        "provider": "recent",
+        "url": "https://lanove.kodansha.co.jp/books/2026/12/3.html",
+        "media": {
+          "group": "novel",
+          "type": "novel",
+          "format": "讲谈社轻小说文库日文纸本，ISBN 9784065462355"
+        },
+        "aliases": [
+          "Yuri ni Naranakya Shinu"
+        ],
+        "localizedTitles": [
+          {
+            "title": "百合にならなきゃ死ぬ",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "栗崎ユアセルフ毁掉黑帮的毒品后被迫参加一场恋爱真人秀。她要进高中，让处境孤立的高砂原麻音和学生会成员朔田澪爱上自己。",
+          "sourceUrl": "https://lanove.kodansha.co.jp/books/2026/12/3.html"
+        },
+        "sources": [
+          {
+            "title": "讲谈社本书介绍",
+            "url": "https://lanove.kodansha.co.jp/books/2026/12/3.html",
+            "tier": "official"
+          },
+          {
+            "title": "纸本书号及发行日",
+            "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784065462355",
+            "tier": "official"
+          },
+          {
+            "title": "ゆりみる作品资料",
+            "url": "https://www.yurimiru.com/works/ac72aba2-d35d-437d-ad56-c3c6b4c197e3/vol/1",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "891152079435",
+            "kind": "person",
+            "name": "佐倉いふ",
+            "role": "作者",
+            "sourceUrl": "https://lanove.kodansha.co.jp/books/2026/12/3.html"
+          },
+          {
+            "creatorId": "1007000",
+            "kind": "person",
+            "name": "べにしゃけ",
+            "role": "插画",
+            "sourceUrl": "https://lanove.kodansha.co.jp/books/2026/12/3.html"
+          },
+          {
+            "creatorId": "1002020",
+            "kind": "organization",
+            "name": "講談社",
+            "role": "出版",
+            "sourceUrl": "https://lanove.kodansha.co.jp/books/2026/12/3.html"
+          }
+        ],
+        "review": {
+          "workId": "40133",
+          "siteId": "recent-isbn-9784065462355",
+          "rationale": "讲谈社把本书作为少女之间的恋爱喜剧推出。栗崎接近麻音和澪时隐瞒了保命的任务，为保命而有意诱导两人爱上自己。这种隐瞒直接影响三名少女的关系，不能只写成轻松的校园追求。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT",
+                "B-POWER-IMBALANCE"
+              ],
+              "urls": [
+                "https://lanove.kodansha.co.jp/books/2026/12/3.html"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://www.yurimiru.com/works/ac72aba2-d35d-437d-ad56-c3c6b4c197e3/vol/1"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784065462355"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40132",
+      "releasedOn": "2026-10-23",
+      "scope": "カドコミ日文网络连载，自第一话起",
+      "edition": {
+        "title": "弟子入り厨娘ごはん日記",
+        "provider": "recent",
+        "url": "https://comic-walker.com/detail/KC_021172_S",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "カドコミ日文网络连载，自第一话起"
+        },
+        "aliases": [
+          "Deshiiri Chunyan Gohan Nikki"
+        ],
+        "localizedTitles": [
+          {
+            "title": "弟子入り厨娘ごはん日記",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "北宋少女风铃逃出妓楼，饥饿中溜进青华独自经营的小饭馆。青华收她做徒弟，她也在那里用上了尝过一次便能复现菜肴的本领。",
+          "sourceUrl": "https://comic-walker.com/detail/KC_021172_S"
+        },
+        "sources": [
+          {
+            "title": "カドコミ连载及分类",
+            "url": "https://comic-walker.com/detail/KC_021172_S",
+            "tier": "official"
+          },
+          {
+            "title": "百合ナビ首话报道",
+            "url": "https://yurinavi.com/2026/11/22/deshiiri-chunyan-start/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "892279329169",
+            "kind": "person",
+            "name": "みみ",
+            "role": "原作",
+            "sourceUrl": "https://comic-walker.com/detail/KC_021172_S"
+          },
+          {
+            "creatorId": "891818251060",
+            "kind": "person",
+            "name": "米湯",
+            "role": "漫画",
+            "sourceUrl": "https://comic-walker.com/detail/KC_021172_S"
+          },
+          {
+            "creatorId": "1001996",
+            "kind": "organization",
+            "name": "KADOKAWA",
+            "role": "出版",
+            "sourceUrl": "https://comic-walker.com/detail/KC_021172_S"
+          }
+        ],
+        "review": {
+          "workId": "40132",
+          "siteId": "recent-kadocomi-KC_021172_S",
+          "rationale": "风铃在店里偷吃被青华发现，原以为要被送官，两人却由此成了师徒。角川把这部围绕两位厨娘展开的漫画列入百合，百合ナビ也核对了初遇和拜师的情节。就已核的章节，两人的感情仍从一起做菜写起。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://comic-walker.com/detail/KC_021172_S"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://yurinavi.com/2026/11/22/deshiiri-chunyan-start/"
+              ]
+            }
+          ],
+          "supportingSources": []
+        }
+      }
+    },
     {
       "workId": "40131",
       "releasedOn": "2026-12-01",
