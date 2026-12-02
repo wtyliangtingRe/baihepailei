@@ -1,6 +1,6 @@
 {
   "schemaVersion": "baihepailei-recent-works-v1",
-  "assessedOn": "2026-11-26",
+  "assessedOn": "2026-12-02",
   "entities": [
     {
       "creatorId": "894652013098",
@@ -1635,9 +1635,1984 @@
         "石岡茜"
       ],
       "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "898903662054",
+      "kind": "organization",
+      "name": "Mayflare Magic",
+      "names": [
+        "Mayflare Magic"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "898956320630",
+      "kind": "organization",
+      "name": "Mayhaven",
+      "names": [
+        "Mayhaven"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "898044617888",
+      "kind": "organization",
+      "name": "百千灯游戏制作组",
+      "names": [
+        "百千灯游戏制作组"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "892065666325",
+      "kind": "organization",
+      "name": "Miyabi233",
+      "names": [
+        "Miyabi233"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "899057139486",
+      "kind": "organization",
+      "name": "百无良奈",
+      "names": [
+        "百无良奈"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "890935661750",
+      "kind": "person",
+      "name": "Tanwarin Sukkhapisit",
+      "names": [
+        "Tanwarin Sukkhapisit"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "898212820676",
+      "kind": "organization",
+      "name": "GagaOOLala",
+      "names": [
+        "GagaOOLala"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "895224125197",
+      "kind": "organization",
+      "name": "S Class Entertainment",
+      "names": [
+        "S Class Entertainment"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "892713737233",
+      "kind": "person",
+      "name": "サンクス仮面",
+      "names": [
+        "サンクス仮面"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "895670787524",
+      "kind": "person",
+      "name": "斉藤りょーパー",
+      "names": [
+        "斉藤りょーパー"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "899500372380",
+      "kind": "person",
+      "name": "堤りん",
+      "names": [
+        "堤りん"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "899452268674",
+      "kind": "person",
+      "name": "浅岡しゅく",
+      "names": [
+        "浅岡しゅく"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "890791995968",
+      "kind": "person",
+      "name": "此見えこ",
+      "names": [
+        "此見えこ"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "896718050835",
+      "kind": "person",
+      "name": "yudouhu",
+      "names": [
+        "yudouhu"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "891238033964",
+      "kind": "person",
+      "name": "이앤",
+      "names": [
+        "이앤"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "898340505138",
+      "kind": "organization",
+      "name": "레드큐",
+      "names": [
+        "레드큐"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "894787060448",
+      "kind": "person",
+      "name": "PONG",
+      "names": [
+        "PONG"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "891734547523",
+      "kind": "organization",
+      "name": "코믹 레인",
+      "names": [
+        "코믹 레인"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "896707040917",
+      "kind": "person",
+      "name": "ruemilley",
+      "names": [
+        "ruemilley"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "898290715914",
+      "kind": "person",
+      "name": "JudeJuggs",
+      "names": [
+        "JudeJuggs"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "899756134738",
+      "kind": "person",
+      "name": "Spookybot",
+      "names": [
+        "Spookybot"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "896100176167",
+      "kind": "person",
+      "name": "Kaidao",
+      "names": [
+        "Kaidao"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "899254510566",
+      "kind": "person",
+      "name": "MavisMakes",
+      "names": [
+        "MavisMakes"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "897069922679",
+      "kind": "person",
+      "name": "Gray Lo-Fi",
+      "names": [
+        "Gray Lo-Fi"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "896669962173",
+      "kind": "person",
+      "name": "Doksa",
+      "names": [
+        "Doksa"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "895121076721",
+      "kind": "person",
+      "name": "kittium",
+      "names": [
+        "kittium"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "891225299803",
+      "kind": "person",
+      "name": "Corinna",
+      "names": [
+        "Corinna"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "892398506927",
+      "kind": "person",
+      "name": "computer.fish",
+      "names": [
+        "computer.fish"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "896856001201",
+      "kind": "person",
+      "name": "wonderseabreeze",
+      "names": [
+        "wonderseabreeze"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "891525218935",
+      "kind": "organization",
+      "name": "Letterflux Studios",
+      "names": [
+        "Letterflux Studios"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "896544576667",
+      "kind": "person",
+      "name": "♡ ophelia ♡",
+      "names": [
+        "♡ ophelia ♡"
+      ],
+      "identityBasis": "name_only"
     }
   ],
   "entries": [
+    {
+      "workId": "40122",
+      "releasedOn": "2026-12-01",
+      "scope": "英语视觉小说 1.0，可玩到结局",
+      "edition": {
+        "title": "Rainbow Ribbons",
+        "provider": "itch",
+        "url": "https://spookybot.itch.io/rainbow-ribbons",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说 1.0，可玩到结局"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Rainbow Ribbons",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "一场自行车碰撞，让不喜欢被注视的摄影记者 Mia 遇上了体操选手 Sandy。相处之后，玩家可以选择让两人成为恋人，或做彼此的朋友。",
+          "sourceUrl": "https://spookybot.itch.io/rainbow-ribbons"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://spookybot.itch.io/rainbow-ribbons",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v71268",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "899756134738",
+            "kind": "person",
+            "name": "Spookybot",
+            "role": "导演、编辑与补充编剧",
+            "sourceUrl": "https://spookybot.itch.io/rainbow-ribbons"
+          },
+          {
+            "creatorId": "896100176167",
+            "kind": "person",
+            "name": "Kaidao",
+            "role": "编剧、叙事设计",
+            "sourceUrl": "https://spookybot.itch.io/rainbow-ribbons"
+          },
+          {
+            "creatorId": "899254510566",
+            "kind": "person",
+            "name": "MavisMakes",
+            "role": "程序",
+            "sourceUrl": "https://spookybot.itch.io/rainbow-ribbons"
+          }
+        ],
+        "review": {
+          "workId": "40122",
+          "siteId": "RECENT-V71268",
+          "rationale": "作者在可通关版说明中分别列出恋爱结局与友情结局，并说明由选项决定关系方向。友情线可与恋爱线分开，按可规避的非恋爱结局评 C。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "C",
+              "classes": [
+                "C-MULTI-ENDING"
+              ],
+              "urls": [
+                "https://spookybot.itch.io/rainbow-ribbons"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v71268"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40121",
+      "releasedOn": "2026-12-01",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "Get Thee Out of My Nunnery!",
+        "provider": "itch",
+        "url": "https://ruemilley.itch.io/get-thee-out-of-my-nunnery",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Get Thee Out of My Nunnery!",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "修女 Heloise 想保住修道院的声誉，于是调查总爱破戒、还四处调情的见习修女 Francis。她原是为了追查别人的越轨，自己却也成了 Francis 的追求对象。",
+          "sourceUrl": "https://ruemilley.itch.io/get-thee-out-of-my-nunnery"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://ruemilley.itch.io/get-thee-out-of-my-nunnery",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v71255",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "896707040917",
+            "kind": "person",
+            "name": "ruemilley",
+            "role": "共同制作",
+            "sourceUrl": "https://ruemilley.itch.io/get-thee-out-of-my-nunnery"
+          },
+          {
+            "creatorId": "898290715914",
+            "kind": "person",
+            "name": "JudeJuggs",
+            "role": "共同制作",
+            "sourceUrl": "https://ruemilley.itch.io/get-thee-out-of-my-nunnery"
+          }
+        ],
+        "review": {
+          "workId": "40121",
+          "siteId": "RECENT-V71255",
+          "rationale": "Francis 对女修士的示爱延伸到主角 Heloise，女性间的调情直接参与调查主线。游戏有多个结局，目前依据支持轻百合，未将所有结局视为两人交往。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://ruemilley.itch.io/get-thee-out-of-my-nunnery"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v71255"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40123",
+      "releasedOn": "2026-11-30",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "Last Days Spaceport",
+        "provider": "itch",
+        "url": "https://gray-lofi.itch.io/last-days-spaceport",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Last Days Spaceport",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "Hayden Junction 的第十五号太空港即将关闭。一位迟迟不肯离开的外星女职员遇见游客，第一次认真考虑离开熟悉的生活。",
+          "sourceUrl": "https://gray-lofi.itch.io/last-days-spaceport"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://gray-lofi.itch.io/last-days-spaceport",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v71215",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "897069922679",
+            "kind": "person",
+            "name": "Gray Lo-Fi",
+            "role": "编剧、制作",
+            "sourceUrl": "https://gray-lofi.itch.io/last-days-spaceport"
+          }
+        ],
+        "review": {
+          "workId": "40123",
+          "siteId": "RECENT-V71215",
+          "rationale": "太空港关闭前的相遇与两位女性对彼此的兴趣构成作品的恋爱线。公开故事介绍可支持 B，未明说她们最终约定了怎样的关系。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://gray-lofi.itch.io/last-days-spaceport"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v71215"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40120",
+      "releasedOn": "2026-11-30",
+      "scope": "韩国电子漫画单行本",
+      "edition": {
+        "title": "순정고교 명랑선생",
+        "provider": "recent",
+        "url": "https://ridibooks.com/books/1690005199",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "韩国电子漫画单行本"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "순정고교 명랑선생",
+            "language": "ko",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "新手女教师 명랑희 到顺情高中任教。她常常出糗，偏偏被学校里的优等生 임청아 格外关注，两个画风完全不同的人就此不断撞到一起。",
+          "sourceUrl": "https://ridibooks.com/books/1690005199"
+        },
+        "sources": [
+          {
+            "title": "RIDI · 授权电子漫画与本卷简介",
+            "url": "https://ridibooks.com/books/1690005199",
+            "tier": "official"
+          },
+          {
+            "title": "RIDI · 本卷读者评价",
+            "url": "https://ridibooks.com/books/1690005199#review",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "894787060448",
+            "kind": "person",
+            "name": "PONG",
+            "role": "作者",
+            "sourceUrl": "https://ridibooks.com/books/1690005199"
+          },
+          {
+            "creatorId": "891734547523",
+            "kind": "organization",
+            "name": "코믹 레인",
+            "role": "出版",
+            "sourceUrl": "https://ridibooks.com/books/1690005199"
+          }
+        ],
+        "review": {
+          "workId": "40120",
+          "siteId": "RECENT-RIDI-1690005199",
+          "rationale": "授权简介把女学生对新任女教师异乎寻常的关注作为百合喜剧的主线。学生的具体对象清楚，本卷资料尚不足以确认两人交往。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://ridibooks.com/books/1690005199"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://ridibooks.com/books/1690005199#review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40128",
+      "releasedOn": "2026-11-29",
+      "scope": "英语视觉小说公开版",
+      "edition": {
+        "title": "Bound to You",
+        "provider": "itch",
+        "url": "https://letterfluxstudios.itch.io/bound-to-you",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说公开版"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Bound to You",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "Maddie 为毕业课题来到图书馆，遇到相信自己的灵魂被一本书拴住的幽灵 Claire。Maddie 帮她找书，两人也在书架间逐渐熟悉。",
+          "sourceUrl": "https://letterfluxstudios.itch.io/bound-to-you"
+        },
+        "sources": [
+          {
+            "title": "Letterflux Studios · 作者作品页",
+            "url": "https://letterfluxstudios.itch.io/bound-to-you",
+            "tier": "official"
+          },
+          {
+            "title": "制作组 · 版本与发布日志",
+            "url": "https://letterfluxstudios.itch.io/bound-to-you/devlog",
+            "tier": "official"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "891525218935",
+            "kind": "organization",
+            "name": "Letterflux Studios",
+            "role": "制作",
+            "sourceUrl": "https://letterfluxstudios.itch.io/bound-to-you"
+          }
+        ],
+        "review": {
+          "workId": "40128",
+          "siteId": "RECENT-ITCH-LETTERFLUX-BOUND-TO-YOU",
+          "rationale": "制作方将寻找书籍的旅程写成 Maddie 与 Claire 的百合恋爱故事。相遇和共同行动都有明确对象，目前以 B-LIGHT 收录。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://letterfluxstudios.itch.io/bound-to-you"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://letterfluxstudios.itch.io/bound-to-you/devlog"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40118",
+      "releasedOn": "2026-11-28",
+      "scope": "日本文库版，核对本书与作者公开文本",
+      "edition": {
+        "title": "完璧な彼女が私の隣で死にました",
+        "provider": "recent",
+        "url": "https://novema.jp/bookstore/n14161",
+        "media": {
+          "group": "novel",
+          "type": "novel",
+          "format": "日本文库版，核对本书与作者公开文本"
+        },
+        "aliases": [
+          "完璧な彼女が死にました２（仮）"
+        ],
+        "localizedTitles": [
+          {
+            "title": "完璧な彼女が私の隣で死にました",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "依永いのり与新山宇衣牵着手从校舍坠下，只有宇衣生还。自认为最了解いのり的绵边茧与死者的哥哥千纮一起调查，逐渐发现三个女孩对同一段往事的认识并不相同。",
+          "sourceUrl": "https://novema.jp/bookstore/n14161"
+        },
+        "sources": [
+          {
+            "title": "スターツ出版 · 新刊与作者说明",
+            "url": "https://novema.jp/bookstore/n14161",
+            "tier": "official"
+          },
+          {
+            "title": "ノベマ！ · 作者公开正文",
+            "url": "https://novema.jp/book/n1795992",
+            "tier": "official"
+          },
+          {
+            "title": "ゆりみる · 阅读条目",
+            "url": "https://www.yurimiru.com/works/cdda7adc-0f29-4122-b0a3-fe3f4faae099/vol/1",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "890791995968",
+            "kind": "person",
+            "name": "此見えこ",
+            "role": "作者",
+            "sourceUrl": "https://novema.jp/bookstore/n14161"
+          },
+          {
+            "creatorId": "896718050835",
+            "kind": "person",
+            "name": "yudouhu",
+            "role": "插画",
+            "sourceUrl": "https://novema.jp/bookstore/n14161"
+          },
+          {
+            "creatorId": "700000000143",
+            "kind": "organization",
+            "name": "スターツ出版",
+            "role": "出版",
+            "sourceUrl": "https://novema.jp/bookstore/n14161"
+          }
+        ],
+        "review": {
+          "workId": "40118",
+          "siteId": "RECENT-JP-NOVEMA-N14161",
+          "rationale": "三个女孩的关系和茧的执念是悬疑核心，哥哥千纮也承担共同调查者的主要戏份。按男女主要角色共同推进的群像评 C。作者将本作列为主题系列第二部，评级依据是本书人物和事件。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "C",
+              "classes": [
+                "C-MALE-MAIN-CAST"
+              ],
+              "urls": [
+                "https://novema.jp/bookstore/n14161"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://novema.jp/book/n1795992"
+            },
+            {
+              "kind": "community",
+              "url": "https://www.yurimiru.com/works/cdda7adc-0f29-4122-b0a3-fe3f4faae099/vol/1"
+            }
+          ]
+        },
+        "printEdition": {
+          "isbn": "9784813720317",
+          "title": "完璧な彼女が私の隣で死にました",
+          "url": "https://novema.jp/bookstore/n14161",
+          "publisher": "スターツ出版",
+          "onSale": "2026-11-28",
+          "issued": "2026-11"
+        }
+      }
+    },
+    {
+      "workId": "40114",
+      "releasedOn": "2026-11-28",
+      "scope": "泰国剧集首播，核对第 1 集及发行方资料",
+      "edition": {
+        "title": "My Boss I Love You",
+        "provider": "recent",
+        "url": "https://www.porticomediacenter.com/press-releases/en/20261126/01",
+        "media": {
+          "group": "other",
+          "type": "live_action",
+          "format": "泰国剧集首播，核对第 1 集及发行方资料"
+        },
+        "aliases": [
+          "ฮักนะ..MyBoss",
+          "Hak Na My Boss",
+          "My Boss: I Love You"
+        ],
+        "localizedTitles": [
+          {
+            "title": "ฮักนะ..MyBoss",
+            "language": "th",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "进口公司的老板 Chama 对来应聘会计职位的 Nilmookda 一见钟情。鲜花和桌上的便签是老板表达心意的方式，新来的职员却要先弄清楚她为什么对自己这样好。",
+          "sourceUrl": "https://www.porticomediacenter.com/press-releases/en/20261126/01"
+        },
+        "sources": [
+          {
+            "title": "发行方 GagaOOLala · 首播公告与主创访谈",
+            "url": "https://www.porticomediacenter.com/press-releases/en/20261126/01",
+            "tier": "official"
+          },
+          {
+            "title": "WeTV · 正片第 1 集",
+            "url": "https://wetv.vip/en/play/507916a4ee5xp3f/o4103if2sj7",
+            "tier": "official"
+          },
+          {
+            "title": "GL Archive · 角色及关系梗概",
+            "url": "https://glarchive.net/series/my-boss/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "890935661750",
+            "kind": "person",
+            "name": "Tanwarin Sukkhapisit",
+            "role": "导演",
+            "sourceUrl": "https://www.porticomediacenter.com/press-releases/en/20261126/01"
+          },
+          {
+            "creatorId": "898212820676",
+            "kind": "organization",
+            "name": "GagaOOLala",
+            "role": "播出平台",
+            "sourceUrl": "https://www.porticomediacenter.com/press-releases/en/20261126/01"
+          },
+          {
+            "creatorId": "895224125197",
+            "kind": "organization",
+            "name": "S Class Entertainment",
+            "role": "制作",
+            "sourceUrl": "https://www.porticomediacenter.com/press-releases/en/20261126/01"
+          }
+        ],
+        "review": {
+          "workId": "40114",
+          "siteId": "RECENT-TH-MYBOSS-2026",
+          "rationale": "首播公告确认两位女性是爱情故事的中心。角色资料明确了老板的心意和职员最初的疑虑；首集资料尚不足以把两人写成已经交往。仅有上下级身份也不足以判成关系伤害。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://www.porticomediacenter.com/press-releases/en/20261126/01"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://glarchive.net/series/my-boss/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://wetv.vip/en/play/507916a4ee5xp3f/o4103if2sj7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40119",
+      "releasedOn": "2026-11-27",
+      "scope": "韩国电子小说版",
+      "edition": {
+        "title": "그 손에 담긴",
+        "provider": "recent",
+        "url": "https://ridibooks.com/books/5749000101",
+        "media": {
+          "group": "novel",
+          "type": "novel",
+          "format": "韩国电子小说版"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "그 손에 담긴",
+            "language": "ko",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "扒手 도벼리 偷了一枚戒指，才发现失主 맹소연 是黑帮成员。对方提出用替她工作来抵偿偷窃，还用身体伤害相威胁，벼리却逐渐对她动了感情。",
+          "sourceUrl": "https://ridibooks.com/books/5749000101"
+        },
+        "sources": [
+          {
+            "title": "RIDI · 授权电子书、人物及试读资料",
+            "url": "https://ridibooks.com/books/5749000101",
+            "tier": "official"
+          },
+          {
+            "title": "RIDI · 本书读者评价",
+            "url": "https://ridibooks.com/books/5749000101#review",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "891238033964",
+            "kind": "person",
+            "name": "이앤",
+            "role": "作者",
+            "sourceUrl": "https://ridibooks.com/books/5749000101"
+          },
+          {
+            "creatorId": "898340505138",
+            "kind": "organization",
+            "name": "레드큐",
+            "role": "出版",
+            "sourceUrl": "https://ridibooks.com/books/5749000101"
+          }
+        ],
+        "review": {
+          "workId": "40119",
+          "siteId": "RECENT-RIDI-5749000101",
+          "rationale": "授权页既写了 도벼리 对 맹소연 的心动，也写明后者以偷窃为把柄招揽她并威胁伤害她。两位女性之间持续存在胁迫和利用，按关系伤害评 B。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-POWER-IMBALANCE"
+              ],
+              "urls": [
+                "https://ridibooks.com/books/5749000101"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://ridibooks.com/books/5749000101#review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40117",
+      "releasedOn": "2026-11-27",
+      "scope": "日本纸本第 1 卷，另有先行连载",
+      "edition": {
+        "title": "魔法少女に復讐を 1",
+        "provider": "recent",
+        "url": "https://www.kadokawa.co.jp/product/322607000789/",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "日本纸本第 1 卷，另有先行连载"
+        },
+        "aliases": [
+          "魔法少女に復讐を"
+        ],
+        "localizedTitles": [
+          {
+            "title": "魔法少女に復讐を 1",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "流ゆら亲眼看见挚友キキ死于一场事故。大家都把在场的魔法少女ピュア当成守护者，只有ゆら坚持追查好友死亡的真相。",
+          "sourceUrl": "https://www.kadokawa.co.jp/product/322607000789/"
+        },
+        "sources": [
+          {
+            "title": "KADOKAWA · 第一卷与纸本书目",
+            "url": "https://www.kadokawa.co.jp/product/322607000789/",
+            "tier": "official"
+          },
+          {
+            "title": "KadoComi · 本篇连载",
+            "url": "https://comic-walker.com/detail/KC_019400_S",
+            "tier": "official"
+          },
+          {
+            "title": "ゆりみる · 卷次及社区条目",
+            "url": "https://www.yurimiru.com/works/611fb383-02a3-4e7b-b92f-f2b3a05a51f9/vol/1",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "899500372380",
+            "kind": "person",
+            "name": "堤りん",
+            "role": "漫画",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322607000789/"
+          },
+          {
+            "creatorId": "899452268674",
+            "kind": "person",
+            "name": "浅岡しゅく",
+            "role": "原作",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322607000789/"
+          },
+          {
+            "creatorId": "1001996",
+            "kind": "organization",
+            "name": "KADOKAWA",
+            "role": "出版",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322607000789/"
+          }
+        ],
+        "review": {
+          "workId": "40117",
+          "siteId": "RECENT-JP-9784049525137",
+          "rationale": "キキ是ゆら唯一的挚友，她的死亡直接推动本卷的调查与复仇。这段被特别看重的女性关系有明确剧情支撑，出版方与连载资料都将其写作亲友。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "C",
+              "classes": [
+                "C-FRIENDSHIP"
+              ],
+              "urls": [
+                "https://www.kadokawa.co.jp/product/322607000789/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://comic-walker.com/detail/KC_019400_S"
+            },
+            {
+              "kind": "community",
+              "url": "https://www.yurimiru.com/works/611fb383-02a3-4e7b-b92f-f2b3a05a51f9/vol/1"
+            }
+          ]
+        },
+        "printEdition": {
+          "isbn": "9784049525137",
+          "title": "魔法少女に復讐を 1",
+          "url": "https://www.kadokawa.co.jp/product/322607000789/",
+          "publisher": "KADOKAWA",
+          "onSale": "2026-11-27",
+          "issued": "2026-11"
+        }
+      }
+    },
+    {
+      "workId": "40116",
+      "releasedOn": "2026-11-27",
+      "scope": "日本单行本第 1 卷",
+      "edition": {
+        "title": "姫虐が止まらない白桃さん 1",
+        "provider": "recent",
+        "url": "https://manga.line.me/book/detail?id=B00167238453",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "日本单行本第 1 卷"
+        },
+        "aliases": [
+          "姫虐が止まらない白桃さん"
+        ],
+        "localizedTitles": [
+          {
+            "title": "姫虐が止まらない白桃さん 1",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "学生会长早乙女姬一向讲规矩。副会长白桃えめ摸清了她容易害羞的性格，总故意做出会让她误会的举动，再悄悄观察她的反应。",
+          "sourceUrl": "https://manga.line.me/book/detail?id=B00167238453"
+        },
+        "sources": [
+          {
+            "title": "LINE 漫画 · 授权第一卷",
+            "url": "https://manga.line.me/book/detail?id=B00167238453",
+            "tier": "official"
+          },
+          {
+            "title": "漫画全巻ドットコム · 纸本卷次与出版资料",
+            "url": "https://www.mangazenkan.com/items/12956623/",
+            "tier": "official"
+          },
+          {
+            "title": "ゆりみる · 卷次及社区条目",
+            "url": "https://www.yurimiru.com/works/942322df-a9f2-420f-9a07-08fd8220b0b8/vol/1",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "895670787524",
+            "kind": "person",
+            "name": "斉藤りょーパー",
+            "role": "作者",
+            "sourceUrl": "https://manga.line.me/book/detail?id=B00167238453"
+          },
+          {
+            "creatorId": "1002019",
+            "kind": "organization",
+            "name": "一迅社",
+            "role": "出版",
+            "sourceUrl": "https://manga.line.me/book/detail?id=B00167238453"
+          }
+        ],
+        "review": {
+          "workId": "40116",
+          "siteId": "RECENT-JP-9784825102187",
+          "rationale": "白桃反复主动逗弄姬并享受她脸红的反应，暧昧有具体对象和行为。卷一可确认这条女性互动主线，尚未确认交往。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://manga.line.me/book/detail?id=B00167238453"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://www.mangazenkan.com/items/12956623/"
+            },
+            {
+              "kind": "community",
+              "url": "https://www.yurimiru.com/works/942322df-a9f2-420f-9a07-08fd8220b0b8/vol/1"
+            }
+          ]
+        },
+        "printEdition": {
+          "isbn": "9784825102187",
+          "title": "姫虐が止まらない白桃さん 1",
+          "url": "https://manga.line.me/book/detail?id=B00167238453",
+          "publisher": "一迅社",
+          "onSale": "2026-11-27",
+          "issued": "2026-11"
+        }
+      }
+    },
+    {
+      "workId": "40115",
+      "releasedOn": "2026-11-27",
+      "scope": "日本纸本第 1 卷，另有先行连载",
+      "edition": {
+        "title": "ソリストたちは青春不可避！ 1",
+        "provider": "recent",
+        "url": "https://www.kadokawa.co.jp/product/322608000338/",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "日本纸本第 1 卷，另有先行连载"
+        },
+        "aliases": [
+          "ソリストたちは青春不可避！"
+        ],
+        "localizedTitles": [
+          {
+            "title": "ソリストたちは青春不可避！ 1",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "班里有四个总是独来独往的女生。新班主任不断搬出奇怪的发明，试图让她们在一起交朋友，四个人却各有一套和同伴保持距离的办法。",
+          "sourceUrl": "https://www.kadokawa.co.jp/product/322608000338/"
+        },
+        "sources": [
+          {
+            "title": "KADOKAWA · 第一卷与纸本书目",
+            "url": "https://www.kadokawa.co.jp/product/322608000338/",
+            "tier": "official"
+          },
+          {
+            "title": "KadoComi · 连载与试读",
+            "url": "https://comic-walker.com/detail/KC_016984_S",
+            "tier": "official"
+          },
+          {
+            "title": "ゆりみる · 卷次及社区条目",
+            "url": "https://www.yurimiru.com/works/da06c6a2-2349-4fa3-a9ac-f863d5ce11e5/vol/1",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "892713737233",
+            "kind": "person",
+            "name": "サンクス仮面",
+            "role": "作者",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322608000338/"
+          },
+          {
+            "creatorId": "1001996",
+            "kind": "organization",
+            "name": "KADOKAWA",
+            "role": "出版",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322608000338/"
+          }
+        ],
+        "review": {
+          "workId": "40115",
+          "siteId": "RECENT-JP-9784046608215",
+          "rationale": "本卷的核心是四名女生从互不亲近到建立同伴关系。出版方把成为朋友写成班主任的目标，尚无具体恋爱对象或双向情节，依女性群像基线评 C。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "C",
+              "classes": [
+                "C-FRIENDSHIP"
+              ],
+              "urls": [
+                "https://www.kadokawa.co.jp/product/322608000338/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://comic-walker.com/detail/KC_016984_S"
+            },
+            {
+              "kind": "community",
+              "url": "https://www.yurimiru.com/works/da06c6a2-2349-4fa3-a9ac-f863d5ce11e5/vol/1"
+            }
+          ]
+        },
+        "printEdition": {
+          "isbn": "9784046608215",
+          "title": "ソリストたちは青春不可避！ 1",
+          "url": "https://www.kadokawa.co.jp/product/322608000338/",
+          "publisher": "KADOKAWA",
+          "onSale": "2026-11-27",
+          "issued": "2026-11"
+        }
+      }
+    },
+    {
+      "workId": "40112",
+      "releasedOn": "2026-11-27",
+      "scope": "Steam 抢先体验，仅第一章",
+      "edition": {
+        "title": "留在四月以后",
+        "provider": "steam",
+        "url": "https://store.steampowered.com/app/5046830/",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "Steam 抢先体验，仅第一章"
+        },
+        "aliases": [
+          "Count Your Sins"
+        ],
+        "localizedTitles": [
+          {
+            "title": "留在四月以后",
+            "language": "zh-Hans",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "一场意外死亡把司徒央和苏樱卷进同一个秘密。掌握对方的罪证之后，彼此依赖、想要报复和渴望被需要的念头纠缠在一起。",
+          "sourceUrl": "https://store.steampowered.com/app/5046830/"
+        },
+        "sources": [
+          {
+            "title": "Steam · 制作方作品介绍与发行记录",
+            "url": "https://store.steampowered.com/app/5046830/",
+            "tier": "official"
+          },
+          {
+            "title": "Steam · 玩家通关与阅读记录",
+            "url": "https://steamcommunity.com/profiles/76561199147951065/recommended/5046830/",
+            "tier": "community"
+          },
+          {
+            "title": "Steam · 玩家通关与阅读记录",
+            "url": "https://steamcommunity.com/profiles/76561199507651929/recommended/5046830/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "892065666325",
+            "kind": "organization",
+            "name": "Miyabi233",
+            "role": "开发、发行",
+            "sourceUrl": "https://store.steampowered.com/app/5046830/"
+          }
+        ],
+        "review": {
+          "workId": "40112",
+          "siteId": "STEAM-5046830",
+          "rationale": "制作组以司徒央和苏樱的欲望与依赖为暗黑百合主线。开篇提出让救过自己的人孤立无援、随后再抛弃她的念头。目前开放的是第一章，不能把这个念头当成已经发生的结局。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://store.steampowered.com/app/5046830/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://steamcommunity.com/profiles/76561199147951065/recommended/5046830/"
+            },
+            {
+              "kind": "community",
+              "url": "https://steamcommunity.com/profiles/76561199507651929/recommended/5046830/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40110",
+      "releasedOn": "2026-11-13",
+      "scope": "Steam 正式版，发行日按商店所列日期",
+      "edition": {
+        "title": "Lastrip-最后的旅程",
+        "provider": "steam",
+        "url": "https://store.steampowered.com/app/4632250/",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "Steam 正式版，发行日按商店所列日期"
+        },
+        "aliases": [
+          "Lastrip",
+          "最后的旅程"
+        ],
+        "localizedTitles": [
+          {
+            "title": "Lastrip-最后的旅程",
+            "language": "zh-Hans",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "上海被冰雪吞没后，墨梅与吸血鬼少女仙雅、仿生人少女兰兰结伴前往黄山基地。旅程里，三个出身不同的女孩须决定如何照顾彼此。",
+          "sourceUrl": "https://store.steampowered.com/app/4632250/"
+        },
+        "sources": [
+          {
+            "title": "Steam · 制作方作品介绍与发行记录",
+            "url": "https://store.steampowered.com/app/4632250/",
+            "tier": "official"
+          },
+          {
+            "title": "Steam · 玩家通关与阅读记录",
+            "url": "https://steamcommunity.com/id/AkaraVortex/recommended/4632250/",
+            "tier": "community"
+          },
+          {
+            "title": "Steam · 玩家通关与阅读记录",
+            "url": "https://steamcommunity.com/profiles/76561198169417430/recommended/4632250/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "898903662054",
+            "kind": "organization",
+            "name": "Mayflare Magic",
+            "role": "开发",
+            "sourceUrl": "https://store.steampowered.com/app/4632250/"
+          },
+          {
+            "creatorId": "898956320630",
+            "kind": "organization",
+            "name": "Mayhaven",
+            "role": "开发、发行",
+            "sourceUrl": "https://store.steampowered.com/app/4632250/"
+          }
+        ],
+        "review": {
+          "workId": "40110",
+          "siteId": "STEAM-4632250",
+          "rationale": "三位同行者是故事的核心。墨梅与仙雅在末日旅途中的靠近给出了轻百合关系线索；玩家对其浪漫程度有分歧，有通关者明确提到没有告白。按 B-LIGHT 收录。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://store.steampowered.com/app/4632250/"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://steamcommunity.com/id/AkaraVortex/recommended/4632250/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://steamcommunity.com/profiles/76561198169417430/recommended/4632250/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40129",
+      "releasedOn": "2026-11-10",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "Paradise in a Room",
+        "provider": "itch",
+        "url": "https://frillysquiid.itch.io/paradiseinaroom",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Paradise in a Room",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "Ciel 一直住在 Marie 家里，已经分不清过去了多少天。一直渴望被重视的她渐渐相信，只有 Marie 能给她一个愿意留下的理由。",
+          "sourceUrl": "https://frillysquiid.itch.io/paradiseinaroom"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://frillysquiid.itch.io/paradiseinaroom",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v70523",
+            "tier": "community"
+          },
+          {
+            "title": "itch.io · 两位通关读者对依赖与结尾的讨论",
+            "url": "https://frillysquiid.itch.io/paradiseinaroom#comments",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "896544576667",
+            "kind": "person",
+            "name": "♡ ophelia ♡",
+            "role": "作者",
+            "sourceUrl": "https://frillysquiid.itch.io/paradiseinaroom"
+          }
+        ],
+        "review": {
+          "workId": "40129",
+          "siteId": "RECENT-V70523",
+          "rationale": "作者写明两人的相互依赖，以及 Ciel 长期不出门的处境。读者进一步指出 Ciel 对 Marie 的迷恋，描述了药片、膳食，以及她到结尾把生活交托给对方的过程。按关系中持续加重的依赖与控制评 B，药物的具体作用仍有解释空间。",
+          "findings": [
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-POWER-IMBALANCE"
+              ],
+              "urls": [
+                "https://frillysquiid.itch.io/paradiseinaroom#comments"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://frillysquiid.itch.io/paradiseinaroom"
+            },
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v70523"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40127",
+      "releasedOn": "2026-11-10",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "CYRANOID",
+        "provider": "itch",
+        "url": "https://computerfish.itch.io/cyranoid",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "CYRANOID",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "2020 年，独居的 Ada 靠抽卡游戏度日。她对游戏角色 Roxane 的迷恋逐渐侵占现实生活，原本用来排解孤独的消遣也变了样。",
+          "sourceUrl": "https://computerfish.itch.io/cyranoid"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://computerfish.itch.io/cyranoid",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v70711",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "892398506927",
+            "kind": "person",
+            "name": "computer.fish",
+            "role": "共同制作",
+            "sourceUrl": "https://computerfish.itch.io/cyranoid"
+          },
+          {
+            "creatorId": "896856001201",
+            "kind": "person",
+            "name": "wonderseabreeze",
+            "role": "共同制作",
+            "sourceUrl": "https://computerfish.itch.io/cyranoid"
+          }
+        ],
+        "review": {
+          "workId": "40127",
+          "siteId": "RECENT-V70711",
+          "rationale": "Ada 对 Roxane 的着迷有明确对象，是故事发生变化的原因。已确认的线索来自 Ada 一方，不能把玩家对游戏角色的迷恋写成双方交往。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://computerfish.itch.io/cyranoid"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v70711"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40124",
+      "releasedOn": "2026-11-09",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "Ursa Major",
+        "provider": "itch",
+        "url": "https://doksa.itch.io/ursa-major",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Ursa Major",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "Esther 每天用手机和网恋女友聊天，也越来越害怕这段关系被母亲或朋友发现。恐同环境带来的疑惧逐渐改变了她对现实的判断。",
+          "sourceUrl": "https://doksa.itch.io/ursa-major"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://doksa.itch.io/ursa-major",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v70494",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "896669962173",
+            "kind": "person",
+            "name": "Doksa",
+            "role": "制作",
+            "sourceUrl": "https://doksa.itch.io/ursa-major"
+          }
+        ],
+        "review": {
+          "workId": "40124",
+          "siteId": "RECENT-V70494",
+          "rationale": "作者直接称对方为 Esther 的女友，两人日常保持联系。作品的主要冲突是害怕关系曝光和现实感动摇，女性伴侣身份则在故事开头就已确立。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "S",
+              "classes": [
+                "S-RELATIONSHIP"
+              ],
+              "urls": [
+                "https://doksa.itch.io/ursa-major"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v70494"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40113",
+      "releasedOn": "2026-11-05",
+      "scope": "Steam 公开试玩版",
+      "edition": {
+        "title": "虚构集//Nihility, Sea & Blissful Jellyfish Demo",
+        "provider": "steam",
+        "url": "https://store.steampowered.com/app/5052610/",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "Steam 公开试玩版"
+        },
+        "aliases": [
+          "Ficciones//Nihility, Sea & Blissful Jellyfish",
+          "虚构集 试玩版",
+          "Ficciones Demo"
+        ],
+        "localizedTitles": [
+          {
+            "title": "虚构集//Nihility, Sea & Blissful Jellyfish Demo",
+            "language": "zh-Hans",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "2018 年夏天，夏凛与青梅竹马苏筱晓约好一同回家，却在天台遇见陌生少女。她反复梦见的人，牵出了重庆这个夏天的另一面。",
+          "sourceUrl": "https://store.steampowered.com/app/5052610/"
+        },
+        "sources": [
+          {
+            "title": "Steam · 制作方作品介绍与发行记录",
+            "url": "https://store.steampowered.com/app/5052610/",
+            "tier": "official"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "899057139486",
+            "kind": "organization",
+            "name": "百无良奈",
+            "role": "开发",
+            "sourceUrl": "https://store.steampowered.com/app/5052610/"
+          },
+          {
+            "creatorId": "1012561",
+            "kind": "organization",
+            "name": "WindField Games",
+            "role": "发行",
+            "sourceUrl": "https://store.steampowered.com/app/5052610/"
+          }
+        ],
+        "review": {
+          "workId": "40113",
+          "siteId": "STEAM-5052610",
+          "rationale": "试玩版已交代夏凛对少女的梦、与苏筱晓的约定和天台相遇。制作组明确以百合为叙事方向。正式版的路线、结局和人物身份不计入本次试玩版判断。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://store.steampowered.com/app/5052610/"
+              ]
+            }
+          ],
+          "supportingSources": []
+        }
+      }
+    },
+    {
+      "workId": "40111",
+      "releasedOn": "2026-11-05",
+      "scope": "Steam 正式版，四结局",
+      "edition": {
+        "title": "蓬莱的雪",
+        "provider": "steam",
+        "url": "https://store.steampowered.com/app/5157730/",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "Steam 正式版，四结局"
+        },
+        "aliases": [
+          "Snow of Penglai"
+        ],
+        "localizedTitles": [
+          {
+            "title": "蓬莱的雪",
+            "language": "zh-Hans",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "人偶璇花试着学习人类的生活方式。她的创造者祝寒川是行医的巫师，把救人和璇花看得比其他事情都重。玩家从璇花的视角逐渐看清两人共同的来历。",
+          "sourceUrl": "https://store.steampowered.com/app/5157730/"
+        },
+        "sources": [
+          {
+            "title": "Steam · 制作方作品介绍与发行记录",
+            "url": "https://store.steampowered.com/app/5157730/",
+            "tier": "official"
+          },
+          {
+            "title": "Steam · 玩家通关与阅读记录",
+            "url": "https://steamcommunity.com/profiles/76561198945811111/recommended/5157730/",
+            "tier": "community"
+          },
+          {
+            "title": "Steam · 玩家通关与阅读记录",
+            "url": "https://steamcommunity.com/profiles/76561199445296616/recommended/5157730/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "898044617888",
+            "kind": "organization",
+            "name": "百千灯游戏制作组",
+            "role": "开发、发行",
+            "sourceUrl": "https://store.steampowered.com/app/5157730/"
+          }
+        ],
+        "review": {
+          "workId": "40111",
+          "siteId": "STEAM-5157730",
+          "rationale": "制作组明确以璇花和祝寒川的牵挂为百合主线。通关评论也讨论了人偶与创造者的联系。四个结局分别如何落定，不能单凭结局数推出非百合路线。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://store.steampowered.com/app/5157730/"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://steamcommunity.com/profiles/76561198945811111/recommended/5157730/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://steamcommunity.com/profiles/76561199445296616/recommended/5157730/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40125",
+      "releasedOn": "2026-10-29",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "Care 4 Me",
+        "provider": "itch",
+        "url": "https://kittium.itch.io/care-4-me",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Care 4 Me",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "一名退学回家的女孩突然被困进电子宠物钥匙扣。偏偏在这时候，她从小最要好、也是她一直喜欢的女生登门拜访。",
+          "sourceUrl": "https://kittium.itch.io/care-4-me"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://kittium.itch.io/care-4-me",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v70192",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "895121076721",
+            "kind": "person",
+            "name": "kittium",
+            "role": "制作",
+            "sourceUrl": "https://kittium.itch.io/care-4-me"
+          }
+        ],
+        "review": {
+          "workId": "40125",
+          "siteId": "RECENT-V70192",
+          "rationale": "作者同时交代了青梅竹马的身份与主角单方面的恋慕。两个结局的存在本身不足以证明某条路线走向异性或放弃恋爱，按已确认的心意评 B。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://kittium.itch.io/care-4-me"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v70192"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40126",
+      "releasedOn": "2026-10-05",
+      "scope": "英语视觉小说首发",
+      "edition": {
+        "title": "Tortoise Love Story",
+        "provider": "itch",
+        "url": "https://corinna-vndev.itch.io/tortoise-love-story",
+        "media": {
+          "group": "visual_novel",
+          "type": "visual_novel",
+          "format": "英语视觉小说首发"
+        },
+        "aliases": [],
+        "localizedTitles": [
+          {
+            "title": "Tortoise Love Story",
+            "language": "en",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "Tortoise 一心想成为人类，却在一个早晨爱上了曾经是松鼠的 Shelly Custard。她必须决定要怎样改变自己，又怎样向 Shelly 靠近。",
+          "sourceUrl": "https://corinna-vndev.itch.io/tortoise-love-story"
+        },
+        "sources": [
+          {
+            "title": "作者公开作品、说明与制作名单",
+            "url": "https://corinna-vndev.itch.io/tortoise-love-story",
+            "tier": "official"
+          },
+          {
+            "title": "VNDB · 独立目录及发行记录",
+            "url": "https://vndb.org/v69596",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "891225299803",
+            "kind": "person",
+            "name": "Corinna",
+            "role": "制作",
+            "sourceUrl": "https://corinna-vndev.itch.io/tortoise-love-story"
+          }
+        ],
+        "review": {
+          "workId": "40126",
+          "siteId": "RECENT-V69596",
+          "rationale": "作者直接写明 Tortoise 爱上 Shelly，作品围绕这份心意展开。本作中从动物变成人类的愿望属于物种变化，公开资料未交代性别转换。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://corinna-vndev.itch.io/tortoise-love-story"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://vndb.org/v69596"
+            }
+          ]
+        }
+      }
+    },
     {
       "workId": "40098",
       "releasedOn": "2026-11-20",
