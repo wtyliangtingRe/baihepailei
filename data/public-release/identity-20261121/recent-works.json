@@ -1952,9 +1952,407 @@
         "米湯"
       ],
       "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "897318247763",
+      "kind": "person",
+      "name": "山田ふじお",
+      "names": [
+        "山田ふじお"
+      ],
+      "identityBasis": "name_only"
+    },
+    {
+      "creatorId": "895176161244",
+      "kind": "person",
+      "name": "仮死亡殺",
+      "names": [
+        "仮死亡殺"
+      ],
+      "identityBasis": "name_only"
     }
   ],
   "entries": [
+    {
+      "workId": "40137",
+      "releasedOn": "2026-12-01",
+      "scope": "角川スニーカー文庫长篇纸本，ISBN 9784041177013",
+      "edition": {
+        "title": "ピンクの象を考えない",
+        "provider": "recent",
+        "url": "https://www.kadokawa.co.jp/product/322604001091/",
+        "media": {
+          "group": "novel",
+          "type": "novel",
+          "format": "角川スニーカー文庫长篇纸本，ISBN 9784041177013"
+        },
+        "aliases": [
+          "Pink no Zou wo Kangaenai"
+        ],
+        "localizedTitles": [
+          {
+            "title": "ピンクの象を考えない",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "新城优姬死后总会回到中学，还能将临死时想到的东西带入下一次人生。一次重来后，她竟和好友大塚加子一起，面对另一个加子的尸体。",
+          "sourceUrl": "https://www.kadokawa.co.jp/product/322604001091/"
+        },
+        "sources": [
+          {
+            "title": "角川纸本书目与故事介绍",
+            "url": "https://www.kadokawa.co.jp/product/322604001091/",
+            "tier": "official"
+          },
+          {
+            "title": "作者谈长篇版及早期短篇",
+            "url": "https://note.com/kurapond/n/n1be925d5d605",
+            "tier": "official"
+          },
+          {
+            "title": "百合ナビ书目",
+            "url": "https://yurinavi.com/2026/11/30/pinkunozouwo-1/",
+            "tier": "community"
+          },
+          {
+            "title": "百合文芸部书目",
+            "url": "https://yuribungeibu.com/pink-no-zou-wo-kangaenai001/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "897318247763",
+            "kind": "person",
+            "name": "山田ふじお",
+            "role": "作者",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322604001091/"
+          },
+          {
+            "creatorId": "1006963",
+            "kind": "person",
+            "name": "フライ",
+            "role": "插画",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322604001091/"
+          },
+          {
+            "creatorId": "1001996",
+            "kind": "organization",
+            "name": "KADOKAWA",
+            "role": "出版",
+            "sourceUrl": "https://www.kadokawa.co.jp/product/322604001091/"
+          }
+        ],
+        "review": {
+          "workId": "40137",
+          "siteId": "recent-isbn-9784041177013",
+          "rationale": "新城优姬一次次回到中学，对大塚加子的执着也跟着她进入下一次人生。两人甚至要一起掩埋另一个加子。作者和读过长篇的读者都将这段羁绊放在百合科幻的中心。请留意反复死亡和遗体描写。本条对应角川长篇纸本。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://www.kadokawa.co.jp/product/322604001091/",
+                "https://note.com/kurapond/n/n1be925d5d605"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://yurinavi.com/2026/11/30/pinkunozouwo-1/",
+                "https://yuribungeibu.com/pink-no-zou-wo-kangaenai001/"
+              ]
+            }
+          ],
+          "supportingSources": []
+        }
+      }
+    },
+    {
+      "workId": "40136",
+      "releasedOn": "2026-11-30",
+      "scope": "集英社「おねえさん」企划独立读切，日语网络版",
+      "edition": {
+        "title": "陽菜ちゃんとチィ",
+        "provider": "recent",
+        "url": "https://tonarinoyj.jp/episode/12207421984544056532",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "集英社「おねえさん」企划独立读切，日语网络版"
+        },
+        "aliases": [
+          "Hina-chan to Chii"
+        ],
+        "localizedTitles": [
+          {
+            "title": "陽菜ちゃんとチィ",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "一直陪着阳菜长大的猫小千，忽然变成了人类姐姐的模样。阳菜很快发现，自己想对姐姐保密的事，小千做猫时就已经知道了。",
+          "sourceUrl": "https://tonarinoyj.jp/episode/12207421984544056532"
+        },
+        "sources": [
+          {
+            "title": "集英社读切原作",
+            "url": "https://tonarinoyj.jp/episode/12207421984544056532",
+            "tier": "official"
+          },
+          {
+            "title": "百合ナビ读切报道及作者介绍",
+            "url": "https://yurinavi.com/2026/12/02/hinachan-yomikiri/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "1007354",
+            "kind": "person",
+            "name": "秋津貴央",
+            "role": "漫画",
+            "sourceUrl": "https://tonarinoyj.jp/episode/12207421984544056532"
+          },
+          {
+            "creatorId": "1002046",
+            "kind": "organization",
+            "name": "集英社",
+            "role": "出版",
+            "sourceUrl": "https://tonarinoyj.jp/episode/12207421984544056532"
+          }
+        ],
+        "review": {
+          "workId": "40136",
+          "siteId": "recent-tonarinoyj-12207421984544056532",
+          "rationale": "小千从家里受照顾的猫变成了照看阳菜的姐姐。两人的亲近来自一起长大的日子，连阳菜不想让人知道的小秘密也成为笑点。作者将她们写作猫姐姐和人类妹妹，读切里可确认的是姐妹般的陪伴。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "C",
+              "classes": [
+                "C-FRIENDSHIP"
+              ],
+              "urls": [
+                "https://tonarinoyj.jp/episode/12207421984544056532"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "C",
+              "classes": [
+                "C-FRIENDSHIP"
+              ],
+              "urls": [
+                "https://yurinavi.com/2026/12/02/hinachan-yomikiri/"
+              ]
+            }
+          ],
+          "supportingSources": []
+        }
+      }
+    },
+    {
+      "workId": "40135",
+      "releasedOn": "2026-11-28",
+      "scope": "白泉社电子单行本第二卷，JDCN 592XXXXXunyakut00211",
+      "edition": {
+        "title": "運命は役に立たない 2",
+        "provider": "recent",
+        "url": "https://www.hakusensha.co.jp/comicslist/80515/",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "白泉社电子单行本第二卷，JDCN 592XXXXXunyakut00211"
+        },
+        "aliases": [
+          "Unmei wa Yaku ni Tatanai 2"
+        ],
+        "localizedTitles": [
+          {
+            "title": "運命は役に立たない 2",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "在红线被许多人当作恋爱准则的世界，紬木偏偏不愿让红线替自己做决定。体育祭过后，她开始正视自己喜欢和天宫学姐一起度过的时光。",
+          "sourceUrl": "https://www.hakusensha.co.jp/comicslist/80515/"
+        },
+        "sources": [
+          {
+            "title": "白泉社电子版第二卷",
+            "url": "https://www.hakusensha.co.jp/comicslist/80515/",
+            "tier": "official"
+          },
+          {
+            "title": "マンガPark连载与设定",
+            "url": "https://manga-park.com/title/101442",
+            "tier": "official"
+          },
+          {
+            "title": "ゆりみる第二卷记录",
+            "url": "https://www.yurimiru.com/works/c8943e16-1ce9-4e8d-97eb-343edef4cb6b/vol/2",
+            "tier": "community"
+          },
+          {
+            "title": "百合ナビ第二卷书目",
+            "url": "https://yurinavi.com/2026/11/11/unmeihayakunitatanai-2/",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "815000063072",
+            "kind": "person",
+            "name": "まめ魚",
+            "role": "漫画",
+            "sourceUrl": "https://www.hakusensha.co.jp/comicslist/80515/"
+          },
+          {
+            "creatorId": "1002034",
+            "kind": "organization",
+            "name": "白泉社",
+            "role": "出版",
+            "sourceUrl": "https://www.hakusensha.co.jp/comicslist/80515/"
+          }
+        ],
+        "review": {
+          "workId": "40135",
+          "siteId": "recent-hakusensha-592XXXXXunyakut00211",
+          "rationale": "体育祭让紬木意识到，她会主动想见天宫学姐。她抗拒的是让一根线决定恋人，自己的心意却在与学姐相处时发生变化。白泉社将第二卷明确列作百合恋爱，卷中能核实的是紬木这一侧的情感进展。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://www.hakusensha.co.jp/comicslist/80515/"
+              ]
+            },
+            {
+              "kind": "community",
+              "grade": "B",
+              "classes": [
+                "B-LIGHT"
+              ],
+              "urls": [
+                "https://www.yurimiru.com/works/c8943e16-1ce9-4e8d-97eb-343edef4cb6b/vol/2",
+                "https://yurinavi.com/2026/11/11/unmeihayakunitatanai-2/"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://manga-park.com/title/101442"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "workId": "40134",
+      "releasedOn": "2026-11-27",
+      "scope": "芳文社 KRコミックス第一卷日文纸本，ISBN 9784832297685",
+      "edition": {
+        "title": "あくまじょグリモワール 1",
+        "provider": "recent",
+        "url": "https://www.dokidokivisual.com/comics/13737/",
+        "media": {
+          "group": "manga",
+          "type": "manga",
+          "format": "芳文社 KRコミックス第一卷日文纸本，ISBN 9784832297685"
+        },
+        "aliases": [
+          "Akumajo Grimoire 1"
+        ],
+        "localizedTitles": [
+          {
+            "title": "あくまじょグリモワール 1",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "见习魔女妮侬进了魔法学校，却只会施展黑魔法。照着母亲的教导召唤使魔后，她和三名性格各异的恶魔签下了契约。",
+          "sourceUrl": "https://www.dokidokivisual.com/comics/13737/"
+        },
+        "sources": [
+          {
+            "title": "芳文社第一卷书目",
+            "url": "https://www.dokidokivisual.com/comics/13737/",
+            "tier": "official"
+          },
+          {
+            "title": "第一卷读后与主要角色",
+            "url": "https://nononsensesnonsense.blog.fc2.com/blog-entry-6202.html",
+            "tier": "community"
+          },
+          {
+            "title": "第二话使魔课堂的读者记录",
+            "url": "https://saitamawhitecat.seesaa.net/article/519504265.html",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "895176161244",
+            "kind": "person",
+            "name": "仮死亡殺",
+            "role": "漫画",
+            "sourceUrl": "https://www.dokidokivisual.com/comics/13737/"
+          },
+          {
+            "creatorId": "1002004",
+            "kind": "organization",
+            "name": "芳文社",
+            "role": "出版",
+            "sourceUrl": "https://www.dokidokivisual.com/comics/13737/"
+          }
+        ],
+        "review": {
+          "workId": "40134",
+          "siteId": "recent-isbn-9784832297685",
+          "rationale": "妮侬担心自己过不了使魔课，蒂莉便跟她一起上学，结果变的样子反而吓到了同学。在学校里，菲奥涅也加入了她的生活。第一卷围绕妮侬、女同学和召来的恶魔如何相处展开，朋友间的好感还停留在读者各自的解读。",
+          "findings": [
+            {
+              "kind": "community",
+              "grade": "C",
+              "classes": [
+                "C-FRIENDSHIP"
+              ],
+              "urls": [
+                "https://nononsensesnonsense.blog.fc2.com/blog-entry-6202.html",
+                "https://saitamawhitecat.seesaa.net/article/519504265.html"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "official",
+              "url": "https://www.dokidokivisual.com/comics/13737/"
+            }
+          ]
+        }
+      }
+    },
     {
       "workId": "40133",
       "releasedOn": "2026-12-02",
