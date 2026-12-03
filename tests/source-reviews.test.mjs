@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 
 const { resolveReview, matchesReviewEdition, mergeSourceReviewDeltas } = loadPublicModule(process.cwd(), 'src/lib/sourceReview.ts')
-const { PUBLIC_GRADES, getPublicWorkById, getPublicWorkList, getPublicReleaseManifest } = loadPublicRelease(process.cwd())
+const { PUBLIC_GRADES, getPublicWorkById, getPublicWorkList, getPublicReleaseManifest, getPublicRecentWorks } = loadPublicRelease(process.cwd())
 const finding = (kind, grade, code) => ({ kind, grade, classes: [code], urls: [`https://example.org/${kind}`] })
 const resolve = findings => resolveReview({workId:'1', rationale:'test', findings}, {state:'not_assessed',classes:[]}, PUBLIC_GRADES)
 const official = finding('official', 'S', 'S-RELATIONSHIP')
@@ -88,6 +88,12 @@ test('every reviewed source identity resolves to a visible grade at least as con
   const effectiveNewlyRated = reviews.filter(row => !catalog.get(row.workId).rating.grade).length
   const intake = JSON.parse(readFileSync('data/public-release/identity-20261121/recent-works.json', 'utf8'))
   const newlyListed = intake.entries.filter(entry => entry.edition)
+  const featuredIds = new Set(getPublicRecentWorks().map(({ work }) => work.workId))
+  const allIntakeIds = new Set(getPublicRecentWorks({ includeCatalogOnly: true }).map(({ work }) => work.workId))
+  for (const entry of newlyListed) {
+    assert.ok(allIntakeIds.has(entry.workId), entry.workId)
+    assert.equal(featuredIds.has(entry.workId), !entry.catalogOnly, entry.workId)
+  }
   for (const { workId, edition } of newlyListed) {
     const work = getPublicWorkById(workId)
     const expected = resolve(edition.review.findings)

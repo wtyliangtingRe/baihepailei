@@ -15,7 +15,7 @@ type Edition = Pick<PublicWorkRecord, 'title' | 'aliases' | 'localizedTitles' | 
   review: SourceReview
 }
 
-type RecentEntry = { workId: string; releasedOn: string; scope: string; title?: string; edition?: Edition }
+type RecentEntry = { workId: string; releasedOn: string; scope: string; title?: string; edition?: Edition; catalogOnly?: boolean }
 
 function isPublicationDate(value: string) {
   const parsed = new Date(value)
@@ -38,7 +38,7 @@ export function readRecentWorks(directory: string, grades: readonly PublicGrade[
   const credits = new Map<string, CreditEdge[]>()
   const featured: (Omit<RecentEntry, 'edition'> & { title: string })[] = []
   const order = [...data.entries].sort((a, b) => b.releasedOn.localeCompare(a.releasedOn) || a.workId.localeCompare(b.workId))
-  for (const { workId, releasedOn, scope, title: releaseTitle, edition } of order) {
+  for (const { workId, releasedOn, scope, title: releaseTitle, edition, catalogOnly } of order) {
     if (!isPublicationDate(releasedOn) || releasedOn > data.assessedOn) {
       throw new Error(`Invalid recent release date for ${workId}`)
     }
@@ -48,7 +48,7 @@ export function readRecentWorks(directory: string, grades: readonly PublicGrade[
     if (!displayedTitle) throw new Error(`Missing recent work title for ${workId}`)
     if (displayedIds.has(displayId)) throw new Error(`Repeated recent work ${displayId}`)
     displayedIds.add(displayId)
-    featured.push({ workId: displayId, releasedOn, scope, title: displayedTitle })
+    featured.push({ workId: displayId, releasedOn, scope, title: displayedTitle, catalogOnly })
     if (!edition) {
       if (!existing?.rating.gradeReviewed) throw new Error(`Recent catalog work ${workId} has no confirmed review`)
       continue

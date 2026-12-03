@@ -12424,6 +12424,110 @@
           "sourceUrl": "https://souffle.life/manga/iekatsu-onna-futari-ie-wo-kau/20251112-001/"
         }
       }
+    },
+    {
+      "workId": "40138",
+      "releasedOn": "2015-07-30",
+      "scope": "2015 年日本单行本，武士道系列第四部",
+      "catalogOnly": true,
+      "edition": {
+        "title": "武士道ジェネレーション",
+        "provider": "isbn",
+        "url": "https://books.bunshun.jp/ud/book/num/9784163903002",
+        "media": {
+          "group": "novel",
+          "type": "novel",
+          "format": "单行本"
+        },
+        "aliases": [
+          "武士道 Generation",
+          "Bushido Generation"
+        ],
+        "localizedTitles": [
+          {
+            "title": "武士道ジェネレーション",
+            "language": "ja",
+            "kind": "original"
+          }
+        ],
+        "summary": {
+          "kind": "source_summary",
+          "text": "大学毕业后，早苗与充也结婚，在母校工作。香织的师父打算关闭桐谷道场，香织和充也设法接下传承，早苗也在武道之外寻找守护这个地方的办法。",
+          "sourceUrl": "https://books.bunshun.jp/ud/book/num/9784163903002"
+        },
+        "printEdition": {
+          "isbn": "9784163903002",
+          "title": "武士道ジェネレーション",
+          "url": "https://books.bunshun.jp/ud/book/num/9784163903002",
+          "publisher": "文藝春秋",
+          "onSale": "2015-07-30",
+          "issued": "2015-07"
+        },
+        "sources": [
+          {
+            "title": "文藝春秋 · 原版书目与故事介绍",
+            "url": "https://books.bunshun.jp/ud/book/num/9784163903002",
+            "tier": "official"
+          },
+          {
+            "title": "文藝春秋 · 四部故事与人物时间线",
+            "url": "https://books.bunshun.jp/articles/-/1021",
+            "tier": "official"
+          },
+          {
+            "title": "《周刊文春》· 作者谈早苗婚事",
+            "url": "https://books.bunshun.jp/articles/-/3781",
+            "tier": "official"
+          },
+          {
+            "title": "读者记录 · 早苗婚礼与道场后继",
+            "url": "https://note.com/kawachinbooklog/n/n306c5e5e04f7",
+            "tier": "community"
+          }
+        ],
+        "credits": [
+          {
+            "creatorId": "815000020859",
+            "kind": "person",
+            "name": "誉田哲也",
+            "role": "作者",
+            "sourceUrl": "https://books.bunshun.jp/ud/book/num/9784163903002"
+          },
+          {
+            "creatorId": "1002064",
+            "kind": "organization",
+            "name": "文藝春秋",
+            "role": "出版社",
+            "sourceUrl": "https://books.bunshun.jp/ud/book/num/9784163903002"
+          }
+        ],
+        "review": {
+          "workId": "40138",
+          "siteId": "ISBN-9784163903002",
+          "rationale": "故事以早苗与充也的婚礼开场。两人从大学入学前便开始交往，婚后在道场附近安家。出版社和作者都把这段婚姻写作早苗成年后的人生选择。她与香织在十六岁时结下的友谊延续到本书。",
+          "findings": [
+            {
+              "kind": "official",
+              "grade": "F",
+              "classes": [
+                "F-HET-END",
+                "F-MALE-ROMANTIC-AXIS"
+              ],
+              "urls": [
+                "https://books.bunshun.jp/ud/book/num/9784163903002",
+                "https://books.bunshun.jp/articles/-/1021",
+                "https://books.bunshun.jp/articles/-/3781"
+              ]
+            }
+          ],
+          "supportingSources": [
+            {
+              "kind": "community",
+              "url": "https://note.com/kawachinbooklog/n/n306c5e5e04f7"
+            }
+          ]
+        }
+      }
     }
   ]
 }

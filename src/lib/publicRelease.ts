@@ -1129,12 +1129,13 @@ export function getPublicCreatorList(input: { kind: CreatorKind; query?: string;
   return { items: matched.slice(offset, offset + limit), total: matched.length, offset, limit }
 }
 
-export function getPublicRecentWorks() {
+export function getPublicRecentWorks({ includeCatalogOnly = false } = {}) {
   const release = loadRelease()
   const graph = getCreatorGraph()
-  return release.recent.map(({ workId, ...edition }) => ({
-    ...edition, work: withCreatorIds(release.byWorkId.get(workId)!, graph),
-  }))
+  return release.recent.filter(entry => includeCatalogOnly || !entry.catalogOnly)
+    .map(({ workId, releasedOn, scope, title }) => ({
+      releasedOn, scope, title, work: withCreatorIds(release.byWorkId.get(workId)!, graph),
+    }))
 }
 
 export function getPublicWorkList(input: {
