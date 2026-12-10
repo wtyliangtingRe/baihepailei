@@ -16,8 +16,8 @@
     },
     {
       "file": "credits.jsonl",
-      "rows": 3649,
-      "sha256": "358fe6536d3d967e3d80657912c49beb42dba51a36a81e86b6b4b5d994992837"
+      "rows": 3650,
+      "sha256": "6dc5bdbb407abac078fd8f8895907553b2d8cd320187ba04e1e94e5ecbead169"
     },
     {
       "file": "corrections.jsonl",
@@ -42,8 +42,8 @@
   ],
   "counts": {
     "extraEntities": 1309,
-    "credits": 3809,
-    "creditWorks": 2415,
+    "credits": 3810,
+    "creditWorks": 2416,
     "newlyCreditedWorks": 1285,
     "mergeGroups": 688,
     "duplicateCreditedWorks": 453,

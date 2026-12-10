@@ -1,8 +1,26 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { loadPublicModule } from '../scripts/lib/load-public-release.mjs'
+import { loadPublicModule, loadPublicRelease } from '../scripts/lib/load-public-release.mjs'
 
 const root = process.cwd()
+
+test('verified author spellings share a profile, work credits and both original names', () => {
+  const release = loadPublicRelease(root)
+  const oldId = '815000009523'
+  const author = release.getPublicCreatorById(oldId)
+  assert.equal(author.creatorId, '509602382142')
+  assert.ok(author.names.includes('村山慶'))
+  const manga = release.getPublicWorkById('32621')
+  const credits = manga.creators.filter(credit => credit.role === '作者')
+  assert.equal(credits.length, 1)
+  assert.equal(credits[0].creatorId, author.creatorId)
+  assert.ok(['村山慶', 'Kei Murayama'].every(name => credits[0].originalNames.includes(name)))
+  assert.ok(manga.creators.some(credit => credit.creatorId === author.creatorId && credit.role === '绘者'))
+  const works = release.getPublicCreatorWorks(oldId, { limit: 100 }).items
+  assert.ok(works.some(entry => entry.work.workId === '16997'))
+  assert.equal(works.filter(entry => entry.work.workId === manga.workId).length, 1)
+})
+
 const { addPublicMetadata } = loadPublicModule(root, 'src/lib/publicMetadata.ts')
 const { collectWorkReferences, referencePurpose } = loadPublicModule(root, 'src/lib/publicWorkReferences.ts')
 

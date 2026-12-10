@@ -34,6 +34,15 @@
       "additionalAuthority": "https://bgm.tv/subject/18123/persons"
     },
     {
+      "person": 9523,
+      "sourceId": "815000009523",
+      "name": "村山慶",
+      "creatorId": "509602382142",
+      "canonicalAuthorName": "Kei Murayama",
+      "authority": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784199509230",
+      "additionalAuthority": "https://sevenseasentertainment.com/books/a-centaurs-life-vol-1/"
+    },
+    {
       "person": 44007,
       "sourceId": "815000044007",
       "name": "金丸祐基",
