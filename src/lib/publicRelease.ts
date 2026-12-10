@@ -1,6 +1,7 @@
 import { matchesReviewEdition, mergeSourceReviewDeltas, resolveReview, type SourceFinding, type SourceReview, type SourceReviewDelta } from './sourceReview'
 import 'server-only'
-import { readTagDiscovery } from './publicTagDiscovery'
+import { readCatalogCollection } from './publicTagDiscovery'
+import { buildReviewQueue, type PriorityReason } from './publicReviewQueue'
 import { readRecentWorks } from './publicRecentWorks'
 
 import { existsSync, readFileSync } from 'node:fs'
@@ -29,6 +30,11 @@ export const PUBLIC_RATING_STATES = [
   'not_assessed',
 ] as const
 export const PUBLIC_MEDIA_GROUPS = ['anime', 'manga', 'novel', 'visual_novel', 'game', 'other', 'unknown'] as const
+export const PUBLIC_ART_FORMATS = ['film', 'television', 'play', 'musical', 'poem'] as const
+const mediaFilters: ReadonlySet<string> = new Set([...PUBLIC_MEDIA_GROUPS, ...PUBLIC_ART_FORMATS])
+export function publicMediaFilter(value?: string): string {
+  return value && mediaFilters.has(value) ? value : ''
+}
 
 export type PublicGrade = (typeof PUBLIC_GRADES)[number]
 export type PublicRatingState = (typeof PUBLIC_RATING_STATES)[number]
@@ -91,7 +97,8 @@ export type PublicWorkRating = {
 
 export type PublicWorkRecord = {
   schemaVersion: 'baihepailei-public-work-view-v2'
-  collection?: 'discovery'
+  collection?: 'discovery' | 'arts'
+  reviewPriority?: { rank: number; reason?: PriorityReason }
   workId: string
   title: string
   aliases: string[]
@@ -295,6 +302,7 @@ type PublicReleaseCache = {
   enrichmentManifest: PublicEnrichmentManifest
   records: PublicWorkRecord[]
   displayRecords: PublicWorkRecord[]
+  reviewQueue: PublicWorkRecord[]
   byWorkId: Map<string, PublicWorkRecord>
   memberIdsByPrimary: Map<string, string[]>
   mergeStats: PublicCatalogMergeStats
@@ -1019,10 +1027,13 @@ function loadRelease(): PublicReleaseCache {
     identityReview.entities.push(...intake.entities)
     identityReview.creatorAliases = intake.redirects
     for (const [workId, credits] of intake.credits) identityReview.creditsByWork.set(workId, credits)
-    const discovery = readTagDiscovery(directory, PUBLIC_GRADES)
-    identityReview.entities.push(...discovery.entities)
-    for (const [id, credits] of discovery.credits) identityReview.creditsByWork.set(id, credits)
-    const additions = [...intake.additions, ...discovery.additions]
+    const additions = [...intake.additions]
+    for (const collection of ['discovery', 'arts'] as const) {
+      const discovered = readCatalogCollection(directory, PUBLIC_GRADES, collection)
+      identityReview.entities.push(...discovered.entities)
+      for (const [id, credits] of discovered.credits) identityReview.creditsByWork.set(id, credits)
+      additions.push(...discovered.additions)
+    }
     const registered = new Set(siteIds)
     for (const work of additions) {
       if (byWorkId.has(work.workId)) throw new Error('Repeated public work ' + work.workId)
@@ -1069,6 +1080,7 @@ function loadRelease(): PublicReleaseCache {
     enrichmentManifest,
     records,
     displayRecords: [...records].sort((left, right) => compareForDisplay(left, right, ordinals)),
+    reviewQueue: buildReviewQueue(records, identityReview ? directory : undefined),
     byWorkId,
     identityReview,
     memberIdsByPrimary: merged.memberIdsByPrimary,
@@ -1155,6 +1167,7 @@ export function getPublicRecentWorks({ includeCatalogOnly = false } = {}) {
 
 export function getPublicWorkList(input: {
   collection?: string
+  queue?: string
   query?: string
   source?: string
   grade?: string
@@ -1168,20 +1181,23 @@ export function getPublicWorkList(input: {
   const status = PUBLIC_RATING_STATES.includes(input.status as PublicRatingState)
     ? input.status
     : ''
-  const media = PUBLIC_MEDIA_GROUPS.includes(input.media as PublicMediaGroup) ? input.media : ''
+  const media = publicMediaFilter(input.media)
+  const filterByFormat = (PUBLIC_ART_FORMATS as readonly string[]).includes(media)
   const limit = normalizeLimit(input.limit)
   const offset = normalizeOffset(input.offset)
   const cache = loadRelease()
   const exactWorkId = query.match(/^(?:work\s*)?(\d+)$/)?.[1]
   const exactRecord = exactWorkId ? cache.byWorkId.get(exactWorkId) : undefined
-  const source = exactRecord ? [exactRecord] : cache.displayRecords
+  const priority = input.queue === 'priority' || status === 'not_assessed'
+  const source = exactRecord ? [exactRecord] : priority ? cache.reviewQueue : cache.displayRecords
   const decidingSource = input.source === 'official' || input.source === 'community' ? input.source : ''
   const matched = source.filter((record) => {
-    if (input.collection === 'discovery' && record.collection !== 'discovery') return false
+    if (priority && record.rating.grade) return false
+    if ((input.collection === 'discovery' || input.collection === 'arts') && record.collection !== input.collection) return false
     if (decidingSource && record.rating.decidingSource !== decidingSource) return false
     if (grade && record.rating.grade !== grade) return false
     if (status && record.rating.state !== status) return false
-    if (media && record.media.group !== media) return false
+    if (media && (filterByFormat ? record.media.type : record.media.group) !== media) return false
     if (!query || exactRecord) return true
     const memberIds = cache.memberIdsByPrimary.get(record.workId) || [record.workId]
     const haystack = [

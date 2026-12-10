@@ -43,8 +43,12 @@ export const mediaGroupLabels: Record<PublicMediaGroup, string> = {
   unknown: '类型待补',
 }
 
+const otherFormats: Record<string, string> = {
+  film: '电影', television: '电视剧', musical: '音乐剧', play: '戏剧', poem: '诗歌', live_action: '真人影视',
+}
+
 export function mediaLabel(group: PublicMediaGroup, type?: string): string {
-  if (group === 'other' && type === 'live_action') return '真人影视'
+  if (group === 'other' && type && Object.hasOwn(otherFormats, type)) return otherFormats[type]
   if (group === 'visual_novel') return '视觉小说'
   if (group !== 'unknown') return mediaGroupLabels[group]
   if (type === 'anime') return '动画'

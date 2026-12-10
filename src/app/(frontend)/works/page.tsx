@@ -3,11 +3,12 @@ import { redirect } from 'next/navigation'
 
 import {
   getPublicWorkList,
+  publicMediaFilter,
+  PUBLIC_ART_FORMATS,
   PUBLIC_GRADES,
   PUBLIC_MEDIA_GROUPS,
   PUBLIC_RATING_STATES,
   type PublicGrade,
-  type PublicMediaGroup,
   type PublicRatingState,
   type PublicWorkRecord,
 } from '@/lib/publicRelease'
@@ -25,6 +26,7 @@ import {
 
 import DisplayAd from '../_components/DisplayAd'
 import { canonicalContentUrl } from '../_lib/content-identity'
+import { priorityReasons } from '@/lib/publicReviewQueue'
 
 export const dynamic = 'force-dynamic'
 
@@ -57,17 +59,20 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   const statusRaw = first(params.status)
   const status = PUBLIC_RATING_STATES.includes(statusRaw as PublicRatingState) ? statusRaw : ''
   const mediaRaw = first(params.media)
-  const media = PUBLIC_MEDIA_GROUPS.includes(mediaRaw as PublicMediaGroup) ? mediaRaw : ''
+  const media = publicMediaFilter(mediaRaw)
   const rawSource = first(params.source)
   const source = rawSource === 'official' || rawSource === 'community' ? rawSource : ''
-  const collection = first(params.collection) === 'discovery' ? 'discovery' : ''
+  const rawCollection = first(params.collection)
+  const collection = rawCollection === 'discovery' || rawCollection === 'arts' ? rawCollection : ''
+  const queue = first(params.queue) === 'priority' ? 'priority' : ''
   const rawPage = first(params.page)
   const page = /^\d+$/.test(rawPage) ? Math.max(1, Math.min(Number(rawPage), 10_000)) : 1
-  const filters = Object.entries({ q, grade, status, source, media, collection }).filter(([, value]) => value)
+  const filters = Object.entries({ q, grade, status, source, media, collection, queue }).filter(([, value]) => value)
   const paginationParams = new URLSearchParams(filters)
   const result = getPublicWorkList({
     query: q,
     collection,
+    queue,
     source,
     grade,
     status,
@@ -88,20 +93,25 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   return (
     <main className="page collection-page release-works-page">
       <section className="page-heading collection-heading">
-        <h1>{collection ? '标签补录作品' : '作品资料库'}</h1>
+        <h1>{queue ? '全站待评顺序' : collection === 'arts' ? '文学、影视与舞台' : collection === 'discovery' ? '标签补录作品' : '作品资料库'}</h1>
         <p>
-          {collection
+          {queue
+            ? '先查读者关注度高、女性关系常引起讨论的作品，也参考文学与影视作品的文化影响。每部作品评完后会移出队列。'
+            : collection === 'arts'
+            ? '从华语文学到泰国剧集，按作品与版本收录。原著、电影和舞台改编各有自己的条目与出处。'
+            : collection === 'discovery'
             ? '这些作品来自百合、轻百合等目录标签与商店介绍。点开作品可查看收录出处，已评级的条目另列剧情依据。'
             : '可按作品名、别名、作者、制作机构或警示关键词检索，并按等级、作品类型、评级来源和进度筛选。'}
         </p>
         <form action="/works" className="works-filter-panel release-filter-panel">
           {collection && <input name="collection" value={collection} type="hidden" />}
-          <div className="works-filter-grid release-filter-grid">
+          {queue && <input name="queue" value={queue} type="hidden" />}
+          <div className={`works-filter-grid release-filter-grid${queue ? ' review-queue-filters' : ''}`}>
             <label>
               <span>作品、别名、作者、机构或警示</span>
               <input defaultValue={q} name="q" placeholder="例如：终将成为你、Bloom Into You、NTR" type="search" />
             </label>
-            <label>
+            {!queue && <label>
               <span>评级</span>
               <select defaultValue={grade} name="grade">
                 <option value="">全部等级</option>
@@ -109,18 +119,20 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
                   <option key={value} value={value}>{value} · {gradeLabel(value)}</option>
                 ))}
               </select>
-            </label>
+            </label>}
             <label>
               <span>作品类型</span>
               <select defaultValue={media} name="media">
                 <option value="">全部类型</option>
-                {PUBLIC_MEDIA_GROUPS.filter((value) => value !== 'unknown').map((value) => (
+                {PUBLIC_MEDIA_GROUPS.filter((value) => value !== 'unknown' && value !== 'other').map((value) => (
                   <option key={value} value={value}>{mediaGroupLabels[value]}</option>
                 ))}
+                {PUBLIC_ART_FORMATS.map(format => <option key={format} value={format}>{mediaLabel('other', format)}</option>)}
+                <option value="other">其他类型（含影视、舞台与诗歌）</option>
                 <option value="unknown">类型待补</option>
               </select>
             </label>
-            <label>
+            {!queue && <label>
               <span>评级进度</span>
               <select defaultValue={status} name="status">
                 <option value="">全部进度</option>
@@ -128,21 +140,24 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
                   <option key={value} value={value}>{publicStatusLabels[value]}</option>
                 ))}
               </select>
-            </label>
-            <label>
+            </label>}
+            {!queue && <label>
               <span>评级来源</span>
               <select defaultValue={source} name="source">
                 <option value="">全部来源</option>
                 <option value="official">官方来源</option>
                 <option value="community">社区来源</option>
               </select>
-            </label>
+            </label>}
           </div>
           <div className="works-filter-actions">
             <button className="result-link" type="submit">应用筛选</button>
-            <Link className="back-link" href="/works">清除</Link>
-            {!collection && <Link className="back-link" href="/works?collection=discovery">查看本轮补录</Link>}
-            {collection && <Link className="back-link" href="/works?collection=discovery&status=not_assessed">查看优先待评</Link>}
+            <Link className="back-link" href={queue ? '/works?queue=priority' : collection ? `/works?collection=${collection}` : '/works'}>清除筛选</Link>
+            {(queue || collection) && <Link className="back-link" href="/works">全部作品</Link>}
+            {!collection && !queue && <Link className="back-link" href="/works?collection=discovery">查看本轮补录</Link>}
+            {!collection && !queue && <Link className="back-link" href="/works?collection=arts">文学与影视选目</Link>}
+            {!queue && <Link className="back-link" href="/works?queue=priority">全站待评顺序</Link>}
+            {collection === 'discovery' && !queue && <Link className="back-link" href="/works?collection=discovery&status=not_assessed">本批待评作品</Link>}
           </div>
         </form>
         <div className="collection-actions">
@@ -176,6 +191,10 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
                 <div className="release-work-body">
                   <div className="result-card-header release-public-meta">
                     <span>{mediaLabel(work.media.group, work.media.type)}</span>
+                    {(queue || status === 'not_assessed') && work.reviewPriority && <span>
+                      全站待评第 {work.reviewPriority.rank.toLocaleString('zh-CN')} 位
+                      {work.reviewPriority.reason && ' · ' + priorityReasons[work.reviewPriority.reason]}
+                    </span>}
                     {work.rating.state !== 'rated' ? <span>{publicStatusLabels[work.rating.state]}</span> : null}
                   </div>
                   <h2><Link href={canonicalContentUrl('works', work.workId)}>{translated || work.title}</Link></h2>

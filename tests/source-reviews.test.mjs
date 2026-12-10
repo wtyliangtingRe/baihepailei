@@ -103,9 +103,11 @@ test('every reviewed source identity resolves to a visible grade at least as con
       ['source-' + expected.decidingSource])
     grades[expected.grade]++
   }
-  const discoveryReviews = readFileSync('data/public-release/tag-discovery/reviews.jsonl', 'utf8')
+  const collectionReviews = folder => readFileSync(`data/public-release/${folder}/reviews.jsonl`, 'utf8')
     .split(/\r?\n/).filter(Boolean).map(JSON.parse)
-  for (const review of discoveryReviews) {
+  const discoveryReviews = collectionReviews('tag-discovery')
+  const allCollectionReviews = [...discoveryReviews, ...collectionReviews('world-arts')]
+  for (const review of allCollectionReviews) {
     const work = getPublicWorkById(review.workId)
     const expected = resolve(review.findings)
     assert.equal(work.rating.grade, expected.grade)
@@ -115,7 +117,7 @@ test('every reviewed source identity resolves to a visible grade at least as con
   const pending = getPublicWorkList({ collection: 'discovery', status: 'not_assessed', limit: 5 })
   assert.equal(pending.total + discoveryReviews.length, getPublicWorkList({ collection: 'discovery', limit: 1 }).total)
   assert.ok(pending.items.every(work => !work.rating.grade && !work.rating.decidingSource))
-  assert.equal(getPublicReleaseManifest().counts.ratedWorks, manifest.ratedSourceRecords - manifest.newlyRatedSourceRecords + effectiveNewlyRated + newlyListed.length + discoveryReviews.length)
+  assert.equal(getPublicReleaseManifest().counts.ratedWorks, manifest.ratedSourceRecords - manifest.newlyRatedSourceRecords + effectiveNewlyRated + newlyListed.length + allCollectionReviews.length)
   assert.deepEqual(JSON.parse(JSON.stringify(getPublicReleaseManifest().gradeCounts)), grades)
 })
 

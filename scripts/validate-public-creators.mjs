@@ -33,9 +33,8 @@ assert.equal(extraEntities.length, reviewCounts.extraEntities)
 const intake = currentReview ? JSON.parse(readFileSync(join(identityRoot, 'recent-works.json'), 'utf8'))
   : { entities: [], entries: [] }
 const additions = intake.entries.filter(entry => entry.edition)
-const discoveryRoot = join(identityRoot, '..', 'tag-discovery')
-const discoveryRows = file => currentReview ? readFileSync(join(discoveryRoot, file + '.jsonl'), 'utf8')
-  .split(/\r?\n/).filter(Boolean).map(JSON.parse) : []
+const discoveryRows = file => currentReview ? ['tag-discovery', 'world-arts'].flatMap(folder =>
+  readFileSync(join(identityRoot, '..', folder, file + '.jsonl'), 'utf8').split(/\r?\n/).filter(Boolean).map(JSON.parse)) : []
 const discovered = discoveryRows('works')
 extraEntities.push(...intake.entities, ...discoveryRows('entities'))
 const bibliographyRoot = join(root, 'data/public-release/bibliography-20261121')

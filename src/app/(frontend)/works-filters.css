@@ -115,4 +115,10 @@
   .release-works-page .release-filter-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+  .release-works-page .review-queue-filters {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  }
+  .release-works-page .review-queue-filters label:first-child {
+    grid-column: auto;
+  }
 }
