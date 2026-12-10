@@ -36,7 +36,7 @@
 {"creatorId":"5000035","kind":"person","name":"皐月陽龍","names":["皐月陽龍"],"authorityUrl":"https://bgm.tv/person/100406","identityBasis":"external_id"}
 {"creatorId":"5000036","kind":"person","name":"Shiori Tani","names":["Shiori Tani"],"authorityUrl":"https://mangadex.org/author/5c9b89f5-bf12-4102-a534-933176db3697","identityBasis":"external_id"}
 {"creatorId":"5000037","kind":"person","name":"Takushi Koide","names":["Takushi Koide"],"authorityUrl":"https://mangadex.org/author/e135a491-c54f-4558-a1d7-a769176b5304","identityBasis":"external_id"}
-{"creatorId":"5000038","kind":"person","name":"Saburouta","names":["Saburouta"],"authorityUrl":"https://mangadex.org/author/94355bbf-e3cb-4de9-8bad-ade69b849529","identityBasis":"external_id"}
+{"creatorId":"5000038","kind":"person","name":"サブロウタ","names":["サブロウタ","Saburouta"],"authorityUrl":"https://mangadex.org/author/94355bbf-e3cb-4de9-8bad-ade69b849529","identityBasis":"external_id","canonicalCreatorId":"1007839"}
 {"creatorId":"5000039","kind":"person","name":"Nanatsu Fuji","names":["Nanatsu Fuji"],"authorityUrl":"https://mangadex.org/author/4c9f182a-2daf-458c-bbdf-96fd0cb8ddc9","identityBasis":"external_id"}
 {"creatorId":"5000040","kind":"person","name":"Arupa","names":["Arupa"],"authorityUrl":"https://mangadex.org/author/d6137448-5031-4f4a-a59a-f7417d38f571","identityBasis":"external_id"}
 {"creatorId":"5000041","kind":"person","name":"ON Woozoo","names":["ON Woozoo"],"authorityUrl":"https://mangadex.org/author/1d47e613-8f45-4d7c-a554-eb7c330c2d39","identityBasis":"external_id"}
@@ -4914,3 +4914,4 @@
 {"creatorId":"5004913","kind":"organization","name":"Ponyori Legend","names":["Ponyori Legend"],"authorityUrl":"https://vndb.org/p2600","identityBasis":"external_id"}
 {"creatorId":"5004914","kind":"organization","name":"inspire","names":["inspire"],"authorityUrl":"https://vndb.org/p269","identityBasis":"external_id"}
 {"creatorId":"5004915","kind":"organization","name":"Idle Antics","names":["Idle Antics"],"authorityUrl":"https://vndb.org/p2680","identityBasis":"external_id"}
+{"creatorId":"5004916","kind":"person","name":"あきのり","names":["あきのり"],"authorityUrl":"https://comic-walker.com/detail/KC_021487_S/episodes/KC_0214870000200011_E?episodeType=first","identityBasis":"name_only"}

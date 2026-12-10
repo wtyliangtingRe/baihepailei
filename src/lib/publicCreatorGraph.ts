@@ -85,6 +85,7 @@ export function readPublicCreatorGraph(directory: string, records: PublicWorkRec
     const canonical = entities.get(creatorAliases.get(alias.creatorId)!)
     if (!canonical || canonical.kind !== alias.kind || !canonical.names.includes(alias.name))
       throw new Error('Unbound creator alias ' + alias.creatorId)
+    canonical.names = [...new Set([...canonical.names, ...alias.names])]
   }
   creditNames.applyStudioNames(entities, nodes)
   const byWorkId = new Map(records.map(work => [work.workId, work]))

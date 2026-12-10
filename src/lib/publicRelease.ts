@@ -1032,6 +1032,7 @@ function loadRelease(): PublicReleaseCache {
     for (const collection of ['discovery', 'arts'] as const) {
       const discovered = readCatalogCollection(directory, PUBLIC_GRADES, collection)
       identityReview.entities.push(...discovered.entities)
+      for (const [alias, canonical] of discovered.redirects) identityReview.creatorAliases.set(alias, canonical)
       for (const [id, credits] of discovered.credits) identityReview.creditsByWork.set(id, credits)
       additions.push(...discovered.additions)
     }

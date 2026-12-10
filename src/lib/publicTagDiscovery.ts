@@ -21,6 +21,9 @@ export function readCatalogCollection(directory: string, grades: readonly Public
     if (reviews.has(row.workId)) throw new Error('Repeated discovery review ' + row.workId)
     reviews.set(row.workId, row)
   }
+  const entities = read<PublicCreator & { canonicalCreatorId?: string }>('entities')
+  const redirects = new Map(entities.filter(entity => entity.canonicalCreatorId)
+    .map(entity => [entity.creatorId, entity.canonicalCreatorId!]))
   const additions: PublicWorkRecord[] = []
   const credits = new Map<string, CreditEdge[]>()
   const ids = new Set<string>()
@@ -44,7 +47,7 @@ export function readCatalogCollection(directory: string, grades: readonly Public
     if (metadata.summary && !sources.some(source => source.url === metadata.summary?.sourceUrl)) throw new Error('Unbound collection summary ' + workId)
     const edges = rawCredits.map(credit => {
       if (!sources.some(source => source.url === credit.sourceUrl)) throw new Error('Unbound discovery credit ' + workId)
-      return { workId, creatorId: credit.creatorId, creditKind: credit.kind, role: credit.role, name: credit.name,
+      return { workId, creatorId: redirects.get(credit.creatorId) || credit.creatorId, creditKind: credit.kind, role: credit.role, name: credit.name,
         displayName: credit.name, sourceUrls: [credit.sourceUrl], bindingBasis: 'catalog_credit' }
     })
     credits.set(workId, edges)
@@ -73,5 +76,5 @@ export function readCatalogCollection(directory: string, grades: readonly Public
     })
   }
   if (reviews.size) throw new Error('Unknown works in discovery reviews')
-  return { additions, credits, entities: read<PublicCreator>('entities') }
+  return { additions, credits, entities, redirects }
 }

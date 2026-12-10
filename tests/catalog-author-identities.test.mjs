@@ -43,3 +43,20 @@ test('individual staff have the credited roles and retain links to each edition 
   assert.ok(joint.creators.some(credit => credit.creatorId === '1007204' && credit.name === 'サトウナンキ'))
   assert.ok(release.getPublicCreatorById('541715575304').names.includes('ユキムラ'))
 })
+
+test('the manga of Goodbye, Lara credits its own staff and preserves the former artist link', {
+  skip: Boolean(process.env.BAIHEPAILEI_RELEASE_DIR?.trim()),
+}, () => {
+  const release = loadPublicRelease(process.cwd())
+  const work = release.getPublicWorkById('60157')
+  assert.equal(work.firstPublished, '2026-10-23')
+  assert.deepEqual(Array.from(work.creators, credit => [credit.name, credit.role, credit.creatorId]), [
+    ['サブロウタ', '漫画', '1007839'],
+    ['あきのり', '分镜构成', '5004916'],
+  ])
+  assert.ok(work.organizations.some(credit => credit.creatorId === '1010310' && credit.role === '原作'))
+  const oldId = '5000038'
+  assert.equal(release.getPublicCreatorById(oldId).creatorId, '1007839')
+  assert.ok(release.getPublicCreatorWorks(oldId, { limit: 100 }).items.some(entry => entry.work.workId === work.workId))
+  assert.ok(release.getPublicCreatorList({ kind: 'person', query: 'Saburouta' }).items.some(person => person.creatorId === '1007839'))
+})
