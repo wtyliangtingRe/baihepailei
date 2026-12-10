@@ -166,7 +166,8 @@ for (const { work, releasedOn } of recent) {
   }
 }
 for (const row of current.getPublicCreatorGraphInput().filter(work => work.collection)) {
-  assert.ok(!publicWorks.has(row.workId) && row.catalogIdentifiers.length)
+  if (publicWorks.has(row.workId)) assert.equal(groupTargets.get(row.workId), row.workId, 'Collection record needs an explicit edition merge')
+  assert.ok(row.catalogIdentifiers.length)
   assert.equal(row.workId, current.getPublicWorkById(row.workId).workId)
   for (const source of row.sources) url(source.url)
   if (row.summary) assert.ok(row.sources.some(source => source.url === row.summary.sourceUrl))

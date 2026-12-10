@@ -7,6 +7,19 @@ const api = loadPublicRelease(process.cwd())
 const all = api.getPublicCreatorGraphInput()
 const list = input => api.getPublicWorkList({ queue: 'priority', ...input })
 
+test('an imported OVA and its earlier record share one searchable edition', () => {
+  const original = api.getPublicWorkById('24954')
+  const imported = api.getPublicWorkById('62246')
+  assert.equal(imported.workId, original.workId)
+  assert.deepEqual(imported.rating, original.rating)
+  assert.ok(imported.catalogIdentifiers.some(id => id.url === 'https://bgm.tv/subject/5961'))
+  assert.ok(imported.sources.some(source => source.url === 'https://bgm.tv/subject/5961'))
+  const results = api.getPublicWorkList({ query: 'Innocent Lovers', collection: 'discovery' }).items
+  assert.equal(results.filter(work => work.workId === original.workId).length, 1)
+  assert.equal(all.filter(work => ['24954', '62246'].includes(work.workId)).length, 1)
+  assert.notEqual(api.getPublicWorkById('24955').workId, original.workId)
+})
+
 test('the queue contains every visible ungraded work once, following the saved order across pages', () => {
   const pending = new Set(all.filter(work => !work.rating.grade).map(work => work.workId))
   const { order } = JSON.parse(readFileSync('data/public-release/review-order/order.json', 'utf8'))

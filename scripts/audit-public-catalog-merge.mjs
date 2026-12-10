@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { loadPublicModule } from './lib/load-public-release.mjs'
+import { loadPublicModule, loadPublicRelease } from './lib/load-public-release.mjs'
 import { reviewedProviderAliases } from '../src/lib/reviewedProviderAliases.cjs'
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -410,8 +410,18 @@ const hardenedTitleBaseline = runMerge({
   rejectAmbiguousTitleKeys: true,
   protectAllIdentityClaims: true,
 })
-const reviewedGroups = process.env.BAIHEPAILEI_RELEASE_DIR?.trim() ? []
+const allReviewedGroups = process.env.BAIHEPAILEI_RELEASE_DIR?.trim() ? []
   : readFileSync(join(releaseDir, '..', 'identity-20261121', 'groups.jsonl'), 'utf8').trim().split('\n').map(JSON.parse)
+const snapshotIds = new Set(sourceRecords.map(record => record.workId))
+const reviewedGroups = allReviewedGroups.filter(group => group.workIds.every(id => snapshotIds.has(id)))
+const collectionGroups = allReviewedGroups.filter(group => group.workIds.some(id => !snapshotIds.has(id)))
+if (collectionGroups.length) {
+  const current = loadPublicRelease(repoRoot)
+  for (const group of collectionGroups) {
+    for (const id of group.workIds) assert.equal(current.getPublicWorkById(id)?.workId, group.primaryWorkId,
+      `Unbound collection edition ${id} in ${group.groupId}`)
+  }
+}
 const recovered = new Map(process.env.BAIHEPAILEI_RELEASE_DIR?.trim() ? []
   : readFileSync(join(releaseDir, '..', 'identity-20261121', 'recovered-bangumi.jsonl'), 'utf8')
     .trimEnd().split('\n').map(line => { const row = JSON.parse(line); return [row.workId, row] }))

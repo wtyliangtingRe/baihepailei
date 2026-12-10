@@ -1,32 +1,29 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import fs from 'node:fs'
+import { readFileSync } from 'node:fs'
+import { loadPublicRelease } from '../scripts/lib/load-public-release.mjs'
 
-const detailIndex = fs.readFileSync(new URL('../src/app/(frontend)/_lib/detail-index.ts', import.meta.url), 'utf8')
-const creatorPage = fs.readFileSync(new URL('../src/app/(frontend)/creators/[slug]/page.tsx', import.meta.url), 'utf8')
-const detailComponent = fs.readFileSync(new URL('../src/app/(frontend)/_components/DetailIndexDetail.tsx', import.meta.url), 'utf8')
-const coverCss = fs.readFileSync(new URL('../src/app/(frontend)/covers.css', import.meta.url), 'utf8')
+const release = loadPublicRelease(process.cwd())
+const frontend = new URL('../src/app/(frontend)/', import.meta.url)
 
-test('detail index can find works by creator name', () => {
-  assert.ok(detailIndex.includes('findWorksByCreatorName'))
-  assert.ok(detailIndex.includes("item.collection === 'works'"))
-  assert.ok(detailIndex.includes('(item.creators || []).includes(creatorName)'))
+test('a creator links to the canonical edition once after a catalog merge', () => {
+  const edition = release.getPublicWorkById('4429')
+  assert.equal(edition.workId, '9505')
+  const creator = edition.creators.find(row => row.name === '祁答院慎' || row.originalNames?.includes('祁答院慎'))
+  assert.ok(creator?.creatorId)
+  const titles = release.getPublicCreatorWorks(creator.creatorId, { limit: 100 }).items
+  const matching = titles.filter(entry => ['4429', '9505'].includes(entry.work.workId))
+  assert.deepEqual(matching.map(entry => entry.work.workId), ['9505'])
+  assert.ok(matching[0].roles.includes(creator.role))
 })
 
-test('creator detail page passes related works to detail component', () => {
-  assert.ok(creatorPage.includes('findWorksByCreatorName'))
-  assert.ok(creatorPage.includes('relatedWorks={findWorksByCreatorName(detailItem.title)}'))
-})
-
-test('detail component renders related works card', () => {
-  assert.ok(detailComponent.includes('function RelatedWorks'))
-  assert.ok(detailComponent.includes('相关作品'))
-  assert.ok(detailComponent.includes('relatedWorks = []'))
-  assert.ok(detailComponent.includes('<RelatedWorks works={relatedWorks} />'))
-})
-
-test('related works have dedicated styles', () => {
-  assert.ok(coverCss.includes('.related-works-card'))
-  assert.ok(coverCss.includes('.related-work-list'))
-  assert.ok(coverCss.includes('.related-work-item'))
+test('creator details show linked works and their ratings with dedicated list styles', () => {
+  const page = readFileSync(new URL('creators/[slug]/page.tsx', frontend), 'utf8')
+  const detail = readFileSync(new URL('_components/CreatorDetail.tsx', frontend), 'utf8')
+  const styles = readFileSync(new URL('creators.css', frontend), 'utf8')
+  assert.ok(page.includes('<CreatorDetail kind="person"'))
+  assert.ok(detail.includes('getPublicCreatorWorks(creator.creatorId'))
+  assert.ok(detail.includes("canonicalContentUrl('works', work.workId)"))
+  assert.ok(detail.includes('work.rating.grade'))
+  assert.ok(detail.includes('className="creator-works"') && styles.includes('.creator-works li'))
 })

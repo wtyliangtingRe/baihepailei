@@ -979,14 +979,15 @@ function loadRelease(): PublicReleaseCache {
       if (recovered.has(id) || recovered.has(primary)) stablePrimaryByWorkId.set(id, id)
     }
   }
-  for (const group of identityReview?.groups || []) {
+  const snapshotGroups = (identityReview?.groups || []).filter(group => group.workIds.every(id => identities.has(id)))
+  for (const group of snapshotGroups) {
     for (const id of group.workIds) stablePrimaryByWorkId?.set(id, group.primaryWorkId)
   }
   const merged = deduplicateCatalog(
     rawRecords,
     effectiveBase,
     ordinals,
-    [...equivalenceGroups, ...(identityReview?.groups || [])],
+    [...equivalenceGroups, ...snapshotGroups],
     titleEvidenceByWorkId,
     stablePrimaryByWorkId,
     recovered,
@@ -1062,6 +1063,40 @@ function loadRelease(): PublicReleaseCache {
     merged.stats.visibleWorks += added
     merged.stats.ratedVisibleWorks += rated
     merged.stats.reviewedVisibleWorks += rated
+
+    // Intake editions can match an older work after both catalogs have been reviewed.
+    // Keep all source IDs addressable while counting the edition only once in the public list.
+    const collectionGroups = identityReview.groups.filter(group => group.workIds.some(id => !identities.has(id)))
+    for (const group of collectionGroups) {
+      const members = group.workIds.map(id => byWorkId.get(id))
+      if (group.decision !== 'merge' || group.schemaVersion !== 'baihepailei-public-catalog-equivalence-v1' ||
+          members.length < 2 || !group.workIds.includes(group.primaryWorkId) || new Set(group.workIds).size !== members.length ||
+          !members.every((work, index): work is PublicWorkRecord => work !== undefined && work.workId === group.workIds[index])) {
+        throw new Error(`Invalid collection equivalence group ${group.groupId}`)
+      }
+      const joined = mergeRecordGroup(members, ordinals, titleEvidenceByWorkId, group.resolvedMedia, group.primaryWorkId)
+      const collections = new Set(members.flatMap(work => work.collection ? [work.collection] : []))
+      if (collections.size > 1) throw new Error(`Conflicting collection memberships in ${group.groupId}`)
+      joined.collection = [...collections][0]
+      joined.catalogIdentifiers = [...new Map(members.flatMap(work => work.catalogIdentifiers || [])
+        .map(id => [id.siteId, id])).values()]
+      const memberIds = members.flatMap(work => merged.memberIdsByPrimary.get(work.workId)!)
+      for (const work of members) {
+        const index = records.indexOf(work)
+        if (work.workId === joined.workId) records[index] = joined
+        else records.splice(index, 1)
+        if (merged.memberIdsByPrimary.get(work.workId)!.length > 1) merged.stats.multiWorkGroups--
+        merged.memberIdsByPrimary.delete(work.workId)
+      }
+      for (const id of memberIds) byWorkId.set(id, joined)
+      merged.memberIdsByPrimary.set(joined.workId, memberIds)
+      merged.stats.visibleWorks -= members.length - 1
+      merged.stats.mergedAway += members.length - 1
+      merged.stats.multiWorkGroups++
+      merged.stats.largestGroup = Math.max(merged.stats.largestGroup, memberIds.length)
+      merged.stats.ratedVisibleWorks += Number(Boolean(joined.rating.grade)) - members.filter(work => work.rating.grade).length
+      merged.stats.reviewedVisibleWorks += Number(Boolean(joined.rating.gradeReviewed)) - members.filter(work => work.rating.gradeReviewed).length
+    }
   }
   for (const work of records) {
     for (const link of work.rating.continuity || []) {
