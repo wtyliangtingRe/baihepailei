@@ -1340,8 +1340,8 @@
 {"creatorId":"5001339","kind":"person","name":"Mekimeki","names":["Mekimeki"],"authorityUrl":"https://mangadex.org/author/2a155603-7d75-4959-8146-005d8c9559e7","identityBasis":"external_id"}
 {"creatorId":"5001340","kind":"person","name":"Mekimekitei (CIrcle)","names":["Mekimekitei (CIrcle)"],"authorityUrl":"https://mangadex.org/author/98d56534-5cd4-4a66-86a7-1c74d78997ab","identityBasis":"external_id"}
 {"creatorId":"5001341","kind":"person","name":"Kogiku 8 (小菊8)","names":["Kogiku 8 (小菊8)"],"authorityUrl":"https://mangadex.org/author/3da91e9f-8f23-4b14-91d6-5a3ecddb90a5","identityBasis":"external_id"}
-{"creatorId":"5001342","kind":"person","name":"Zhang Yuan","names":["Zhang Yuan"],"authorityUrl":"https://mangadex.org/author/5f4c3f55-4e2b-4856-82b4-c7fff75a2bc5","identityBasis":"external_id"}
-{"creatorId":"5001343","kind":"person","name":"Luoman","names":["Luoman"],"authorityUrl":"https://mangadex.org/author/113aa03f-b5fb-4fc8-bad0-d97d75fd62fd","identityBasis":"external_id"}
+{"creatorId":"5001342","kind":"person","name":"张圆","names":["张圆","Zhang Yuan"],"authorityUrl":"https://www.bilibili.com/video/BV1agUpYLEyi/","identityBasis":"external_id"}
+{"creatorId":"5001343","kind":"person","name":"熊吉","names":["熊吉","奇异熊吉","Luoman"],"authorityUrl":"https://www.bilibili.com/video/BV1agUpYLEyi/","identityBasis":"external_id"}
 {"creatorId":"5001344","kind":"person","name":"Werk (Circle)","names":["Werk (Circle)"],"authorityUrl":"https://mangadex.org/author/47207e64-96ae-4de6-8a71-d2819fe04271","identityBasis":"external_id"}
 {"creatorId":"5001345","kind":"person","name":"Andou Shuuki","names":["Andou Shuuki"],"authorityUrl":"https://mangadex.org/author/b128a28e-5231-4934-a0b6-cd1b2c531859","identityBasis":"external_id"}
 {"creatorId":"5001346","kind":"person","name":"Kinosaki","names":["Kinosaki"],"authorityUrl":"https://mangadex.org/author/8b25c387-b0f9-4d03-a547-da7abe53731b","identityBasis":"external_id"}
@@ -2176,7 +2176,7 @@
 {"creatorId":"5002175","kind":"person","name":"Enpitsu","names":["Enpitsu"],"authorityUrl":"https://mangadex.org/author/ea1592fb-0976-4809-a300-9be6fe77e36d","identityBasis":"external_id"}
 {"creatorId":"5002176","kind":"person","name":"Sakasan","names":["Sakasan"],"authorityUrl":"https://mangadex.org/author/ff16170f-a63d-4867-b280-a90c08cb32f7","identityBasis":"external_id"}
 {"creatorId":"5002177","kind":"person","name":"Pui (ぷい)","names":["Pui (ぷい)"],"authorityUrl":"https://mangadex.org/author/8493f69c-d812-4675-9774-6291403767ab","identityBasis":"external_id"}
-{"creatorId":"5002178","kind":"person","name":"Mikawa Miso","names":["Mikawa Miso"],"authorityUrl":"https://mangadex.org/author/9858fa1e-c710-444e-9780-d36d1545cf56","identityBasis":"external_id"}
+{"creatorId":"5002178","kind":"person","name":"東河みそ","names":["東河みそ","Mikawa Miso"],"authorityUrl":"https://www.kadokawa.co.jp/product/322302001579/","identityBasis":"external_id"}
 {"creatorId":"5002179","kind":"person","name":"KiraStar","names":["KiraStar"],"authorityUrl":"https://mangadex.org/author/6bb1a84b-1430-4173-a000-e0db02c8c517","identityBasis":"external_id"}
 {"creatorId":"5002180","kind":"person","name":"nurajirou","names":["nurajirou"],"authorityUrl":"https://mangadex.org/author/89ef3969-aaf2-4939-9cd0-af63033dabac","identityBasis":"external_id"}
 {"creatorId":"5002181","kind":"person","name":"Sakurano Itsuki","names":["Sakurano Itsuki"],"authorityUrl":"https://mangadex.org/author/1655919c-a301-48ff-b433-65436ff00f63","identityBasis":"external_id"}
