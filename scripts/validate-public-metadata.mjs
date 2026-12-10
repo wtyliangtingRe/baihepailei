@@ -165,6 +165,12 @@ for (const { work, releasedOn } of recent) {
     publicWorks.set(work.workId, work)
   }
 }
+for (const row of current.getPublicCreatorGraphInput().filter(work => work.collection === 'discovery')) {
+  assert.ok(!publicWorks.has(row.workId) && row.catalogIdentifiers.length)
+  assert.equal(row.workId, current.getPublicWorkById(row.workId).workId)
+  for (const source of row.sources) url(source.url)
+  publicWorks.set(row.workId, row)
+}
 const works=[...publicWorks.values()]
 const count=fn=>works.filter(fn).length
 const report={sourceWorks:current.getPublicCatalogMergeStats().sourceWorks,visibleWorks:works.length,stableCanonicalIds:true,unreviewedRatingsPreserved:true,

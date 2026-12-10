@@ -103,7 +103,19 @@ test('every reviewed source identity resolves to a visible grade at least as con
       ['source-' + expected.decidingSource])
     grades[expected.grade]++
   }
-  assert.equal(getPublicReleaseManifest().counts.ratedWorks, manifest.ratedSourceRecords - manifest.newlyRatedSourceRecords + effectiveNewlyRated + newlyListed.length)
+  const discoveryReviews = readFileSync('data/public-release/tag-discovery/reviews.jsonl', 'utf8')
+    .split(/\r?\n/).filter(Boolean).map(JSON.parse)
+  for (const review of discoveryReviews) {
+    const work = getPublicWorkById(review.workId)
+    const expected = resolve(review.findings)
+    assert.equal(work.rating.grade, expected.grade)
+    assert.equal(work.rating.decidingSource, expected.decidingSource)
+    grades[expected.grade]++
+  }
+  const pending = getPublicWorkList({ collection: 'discovery', status: 'not_assessed', limit: 5 })
+  assert.equal(pending.total + discoveryReviews.length, getPublicWorkList({ collection: 'discovery', limit: 1 }).total)
+  assert.ok(pending.items.every(work => !work.rating.grade && !work.rating.decidingSource))
+  assert.equal(getPublicReleaseManifest().counts.ratedWorks, manifest.ratedSourceRecords - manifest.newlyRatedSourceRecords + effectiveNewlyRated + newlyListed.length + discoveryReviews.length)
   assert.deepEqual(JSON.parse(JSON.stringify(getPublicReleaseManifest().gradeCounts)), grades)
 })
 

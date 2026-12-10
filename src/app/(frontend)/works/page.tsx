@@ -60,12 +60,14 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   const media = PUBLIC_MEDIA_GROUPS.includes(mediaRaw as PublicMediaGroup) ? mediaRaw : ''
   const rawSource = first(params.source)
   const source = rawSource === 'official' || rawSource === 'community' ? rawSource : ''
+  const collection = first(params.collection) === 'discovery' ? 'discovery' : ''
   const rawPage = first(params.page)
   const page = /^\d+$/.test(rawPage) ? Math.max(1, Math.min(Number(rawPage), 10_000)) : 1
-  const filters = Object.entries({ q, grade, status, source, media }).filter(([, value]) => value)
+  const filters = Object.entries({ q, grade, status, source, media, collection }).filter(([, value]) => value)
   const paginationParams = new URLSearchParams(filters)
   const result = getPublicWorkList({
     query: q,
+    collection,
     source,
     grade,
     status,
@@ -86,11 +88,14 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   return (
     <main className="page collection-page release-works-page">
       <section className="page-heading collection-heading">
-        <h1>作品资料库</h1>
+        <h1>{collection ? '标签补录作品' : '作品资料库'}</h1>
         <p>
-          可按作品名、别名、作者、制作机构或警示关键词检索，并按等级、作品类型、评级来源和进度筛选。
+          {collection
+            ? '这些作品来自百合、轻百合等目录标签与商店介绍。点开作品可查看收录出处，已评级的条目另列剧情依据。'
+            : '可按作品名、别名、作者、制作机构或警示关键词检索，并按等级、作品类型、评级来源和进度筛选。'}
         </p>
         <form action="/works" className="works-filter-panel release-filter-panel">
+          {collection && <input name="collection" value={collection} type="hidden" />}
           <div className="works-filter-grid release-filter-grid">
             <label>
               <span>作品、别名、作者、机构或警示</span>
@@ -136,6 +141,8 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
           <div className="works-filter-actions">
             <button className="result-link" type="submit">应用筛选</button>
             <Link className="back-link" href="/works">清除</Link>
+            {!collection && <Link className="back-link" href="/works?collection=discovery">查看本轮补录</Link>}
+            {collection && <Link className="back-link" href="/works?collection=discovery&status=not_assessed">查看优先待评</Link>}
           </div>
         </form>
         <div className="collection-actions">

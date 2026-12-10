@@ -1,5 +1,6 @@
 import { matchesReviewEdition, mergeSourceReviewDeltas, resolveReview, type SourceFinding, type SourceReview, type SourceReviewDelta } from './sourceReview'
 import 'server-only'
+import { readTagDiscovery } from './publicTagDiscovery'
 import { readRecentWorks } from './publicRecentWorks'
 
 import { existsSync, readFileSync } from 'node:fs'
@@ -90,6 +91,7 @@ export type PublicWorkRating = {
 
 export type PublicWorkRecord = {
   schemaVersion: 'baihepailei-public-work-view-v2'
+  collection?: 'discovery'
   workId: string
   title: string
   aliases: string[]
@@ -1017,25 +1019,38 @@ function loadRelease(): PublicReleaseCache {
     identityReview.entities.push(...intake.entities)
     identityReview.creatorAliases = intake.redirects
     for (const [workId, credits] of intake.credits) identityReview.creditsByWork.set(workId, credits)
-    for (const work of intake.additions) {
+    const discovery = readTagDiscovery(directory, PUBLIC_GRADES)
+    identityReview.entities.push(...discovery.entities)
+    for (const [id, credits] of discovery.credits) identityReview.creditsByWork.set(id, credits)
+    const additions = [...intake.additions, ...discovery.additions]
+    const registered = new Set(siteIds)
+    for (const work of additions) {
+      if (byWorkId.has(work.workId)) throw new Error('Repeated public work ' + work.workId)
+      for (const { siteId } of work.catalogIdentifiers || []) {
+        if (registered.has(siteId)) throw new Error('Repeated public catalog identifier ' + siteId)
+        registered.add(siteId)
+      }
       records.push(work)
       byWorkId.set(work.workId, work)
       merged.memberIdsByPrimary.set(work.workId, [work.workId])
       ordinals.set(work.workId, Number(work.workId))
-      manifest.gradeCounts[work.rating.grade!]++
+      if (work.rating.grade) manifest.gradeCounts[work.rating.grade]++
       if (work.rating.needsMoreResearch) manifest.counts.ratingsNeedingMoreResearch++
     }
-    const added = intake.additions.length
-    manifest.ratingStatusCounts.rated += added
+    const added = additions.length
+    const rated = additions.filter(work => work.rating.state === 'rated').length
+    manifest.ratingStatusCounts.rated += rated
+    manifest.ratingStatusCounts.not_assessed += added - rated
+    manifest.counts.notAssessedWorks += added - rated
     manifest.counts.catalogWorks += added
     manifest.counts.publicIdentityBindings += added
-    manifest.counts.auditedWorks += added
-    manifest.counts.ratedWorks += added
+    manifest.counts.auditedWorks += rated
+    manifest.counts.ratedWorks += rated
     manifest.invariants.finalDecisionScopePartition = `${manifest.counts.ratedWorks} + ${manifest.counts.nonratingTerminalWorks} = ${manifest.counts.auditedWorks}`
     merged.stats.sourceWorks += added
     merged.stats.visibleWorks += added
-    merged.stats.ratedVisibleWorks += added
-    merged.stats.reviewedVisibleWorks += added
+    merged.stats.ratedVisibleWorks += rated
+    merged.stats.reviewedVisibleWorks += rated
   }
   for (const work of records) {
     for (const link of work.rating.continuity || []) {
@@ -1139,6 +1154,7 @@ export function getPublicRecentWorks({ includeCatalogOnly = false } = {}) {
 }
 
 export function getPublicWorkList(input: {
+  collection?: string
   query?: string
   source?: string
   grade?: string
@@ -1161,6 +1177,7 @@ export function getPublicWorkList(input: {
   const source = exactRecord ? [exactRecord] : cache.displayRecords
   const decidingSource = input.source === 'official' || input.source === 'community' ? input.source : ''
   const matched = source.filter((record) => {
+    if (input.collection === 'discovery' && record.collection !== 'discovery') return false
     if (decidingSource && record.rating.decidingSource !== decidingSource) return false
     if (grade && record.rating.grade !== grade) return false
     if (status && record.rating.state !== status) return false
@@ -1169,6 +1186,7 @@ export function getPublicWorkList(input: {
     const memberIds = cache.memberIdsByPrimary.get(record.workId) || [record.workId]
     const haystack = [
       record.title,
+      ...(record.collection === 'discovery' ? record.sources.filter(source => source.tier === 'catalog').map(source => source.title) : []),
       ...record.aliases,
       ...record.localizedTitles.flatMap((title) => [title.title, title.language || '', title.region || '']),
       ...record.creators.flatMap((credit) => [credit.name, credit.role]),

@@ -12,6 +12,7 @@ function integer(value: string | null): number | undefined {
 export async function GET(request: NextRequest) {
   try {
     const result = getPublicWorkList({
+      collection: request.nextUrl.searchParams.get('collection') || '',
       query: request.nextUrl.searchParams.get('q') || '',
       source: request.nextUrl.searchParams.get('source') || '',
       grade: request.nextUrl.searchParams.get('grade') || '',

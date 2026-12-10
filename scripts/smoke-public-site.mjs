@@ -242,7 +242,7 @@ try {
     },
     {
       ok: true,
-      catalogWorks: 35_411 + additions.length,
+      catalogWorks: merge.sourceWorks,
       visibleWorks: merge.visibleWorks,
       mergedAway: merge.mergedAway,
       mergedGroups: merge.multiWorkGroups,
