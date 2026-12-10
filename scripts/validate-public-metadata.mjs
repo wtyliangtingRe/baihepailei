@@ -165,10 +165,11 @@ for (const { work, releasedOn } of recent) {
     publicWorks.set(work.workId, work)
   }
 }
-for (const row of current.getPublicCreatorGraphInput().filter(work => work.collection === 'discovery')) {
+for (const row of current.getPublicCreatorGraphInput().filter(work => work.collection)) {
   assert.ok(!publicWorks.has(row.workId) && row.catalogIdentifiers.length)
   assert.equal(row.workId, current.getPublicWorkById(row.workId).workId)
   for (const source of row.sources) url(source.url)
+  if (row.summary) assert.ok(row.sources.some(source => source.url === row.summary.sourceUrl))
   publicWorks.set(row.workId, row)
 }
 const works=[...publicWorks.values()]
