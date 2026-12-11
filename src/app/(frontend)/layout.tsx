@@ -4,6 +4,7 @@ import React from 'react'
 
 import ThemeToggle from './_components/ThemeToggle'
 import { adsenseAccount } from './_lib/adsense'
+import { publicOrigin } from './_lib/discovery'
 import './styles.css'
 import './account.css'
 import './covers.css'
@@ -34,8 +35,10 @@ import './radar.css'
 import './release.css'
 import './creators.css'
 import './lily-refresh.css'
+import './reading-tools.css'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(publicOrigin),
   title: {
     default: '百合排雷 · Baihepailei',
     template: '%s · 百合排雷',
@@ -46,6 +49,7 @@ export const metadata: Metadata = {
 
 const navItems = [
   { href: '/works', label: '作品' },
+  { href: '/compare', label: '对比' },
   { href: '/ratings', label: '评级原则' },
   { href: '/recommendations', label: '安心向' },
   { href: '/updates', label: '最近更新' },
@@ -84,6 +88,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span>百合作品资料、评级与内容警示。</span>
             </div>
             <nav aria-label="页脚导航">
+              <Link href="/reading-notes/editions">版本导读</Link>
+              <Link href="/reading-notes">评级手记</Link>
               <Link href="/ratings">评级原则</Link>
               <Link href="/rules">完整规则</Link>
               <Link href="/radar">评级进度</Link>

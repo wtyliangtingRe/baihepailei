@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 
@@ -24,7 +25,7 @@ import {
   reviewedAssessment,
 } from '@/lib/radar/publicPresentation'
 
-import DisplayAd from '../_components/DisplayAd'
+import { browseOnly } from '../_lib/discovery'
 import { canonicalContentUrl } from '../_lib/content-identity'
 import { priorityReasons } from '@/lib/publicReviewQueue'
 
@@ -33,6 +34,17 @@ export const dynamic = 'force-dynamic'
 const worksPerPage = 20
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>
+
+export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
+  const params = await searchParams
+  const filtered = ['q', 'grade', 'status', 'source', 'media', 'collection', 'queue'].some(key => first(params[key]).trim())
+  const paged = Number(first(params.page)) > 1
+  return {
+    title: filtered ? '作品筛选结果' : '作品资料库',
+    description: '按作品名、别名、主创、类型与警示检索作品，逐条查看评级依据和资料出处。',
+    ...(filtered || paged ? { robots: browseOnly } : { alternates: { canonical: '/works' } }),
+  }
+}
 
 function first(value: string | string[] | undefined): string {
   return Array.isArray(value) ? value[0] || '' : value || ''
@@ -85,10 +97,6 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   if (page > totalPages) {
     redirect(pageHref(paginationParams, totalPages))
   }
-
-  const hasSourcedAssessments = result.items.length > 0 && result.items.every(
-    ({ rating }) => reviewedAssessment(rating) && rating.evidenceUrl,
-  )
 
   return (
     <main className="page collection-page release-works-page">
@@ -227,6 +235,7 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
                   )}
                   <div className="release-work-footer">
                     {work.firstPublished && <span>首发 <time dateTime={work.firstPublished}>{work.firstPublishedLabel || work.firstPublished.slice(0, 10)}</time></span>}
+                    <Link className="result-link" href={'/compare?left=' + work.workId} prefetch={false}>加入对比</Link>
                     <Link className="result-link" href={canonicalContentUrl('works', work.workId)}>查看详情</Link>
                   </div>
                 </div>
@@ -272,7 +281,6 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
           </form>
         </nav>
       )}
-      {!q && hasSourcedAssessments && process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true' && <DisplayAd />}
     </main>
   )
 }

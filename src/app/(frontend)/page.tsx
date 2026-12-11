@@ -1,28 +1,41 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 
 import {
   getPublicCatalogMergeStats,
   getPublicReleaseManifest,
   getPublicRecentWorks,
+  getPublicWorkById,
   getPublicWorkList,
 } from '@/lib/publicRelease'
-import {
-  chineseEditionTitle,
-  compactCredits,
-  gradeLabel,
-  mediaLabel,
-  ratingClassEntries,
-} from '@/lib/radar/publicPresentation'
+import { mediaLabel } from '@/lib/radar/publicPresentation'
 
 import DisplayAd from './_components/DisplayAd'
 import { canonicalContentUrl } from './_lib/content-identity'
 import { relationshipCases } from './reading-notes/relationship-cases'
+import { editionGuides } from './reading-notes/editions/guides'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  description: '查百合作品的关系走向与内容警示。并排对比动画、原作和不同卷次，按分集、分卷出处选择适合自己的版本。',
+  alternates: { canonical: '/' },
+}
 
 function number(value: number): string {
   return value.toLocaleString('zh-CN')
 }
+
+// The copy describes a particular edition. Hide a pick if its record is merged
+// or leaves the S/A shelf rather than transferring the note to a new edition.
+const readingPicks = [
+  ['4116', '想做料理的她与爱吃美食的她', '想读相爱以后的日常，可以从一顿饭跟到两人一起找房子。第 5 卷也写到了同性伴侣租房时碰到的阻力。'],
+  ['6548', '牵牛花与加濑同学。', '适合想跳过漫长猜心、直接看交往日常的人。毕业将近，山田和加濑要把对方放进自己的升学计划里。'],
+  ['70013', '电报俱乐部的最后一夜', '想读校园之外的故事，跟莉莉走进 1954 年的旧金山。唐人街的家与俱乐部里的新生活，牵动着她和凯丝的选择。'],
+  ['23669', '恋语轻唱', '两个人都说自己一见钟情，一个说的是舞台上的憧憬，另一个已经心动。喜欢看误会慢慢解开的读者，可以从迎新演出看起。'],
+  ['31583', '她的眼泪曾是我的光芒', '适合想玩短篇的人。时间可以一再回到遇见空间的那一刻。重来几次之后，再看看第三个人在这段相遇里失去了什么。'],
+  ['32309', '愿你幸福', '想自己选路线，可以陪咪狐逛逛惠灵顿。喜欢听旧故事，去朱丽叶的图书馆。想看故事如何写成，去认识立志当作家的艾丝潘。'],
+]
 
 export default function HomePage() {
   const manifest = getPublicReleaseManifest()
@@ -33,10 +46,11 @@ export default function HomePage() {
     getPublicWorkList({ grade: 'S', status: 'rated', limit: 1 }).total +
     getPublicWorkList({ grade: 'A', status: 'rated', limit: 1 }).total
   const notAssessedVisible = merge.visibleWorks - ratedVisible
-  const featured = [
-    ...getPublicWorkList({ grade: 'S', status: 'rated', limit: 4 }).items,
-    ...getPublicWorkList({ grade: 'A', status: 'rated', limit: 2 }).items,
-  ]
+  const featured = readingPicks.flatMap(([id, title, note]) => {
+    const work = getPublicWorkById(id)
+    return work?.workId === id && (work.rating.grade === 'S' || work.rating.grade === 'A')
+      ? [{ work, title, note }] : []
+  })
 
   return (
     <main className="home release-home">
@@ -44,7 +58,7 @@ export default function HomePage() {
         <section aria-labelledby="library-title" className="library-cover">
           <div className="library-intro">
             <h1 id="library-title">百合排雷资料库</h1>
-            <p>查找百合漫画、动画、小说和游戏，了解作品中的关系走向、内容警示与评级依据。</p>
+            <p>查关系走向，避开在意的情节。遇到同名作品，还可以对比动画、原作和不同卷次。</p>
             <form action="/search" className="library-search" role="search">
               <label htmlFor="home-search-input">搜索作品、作者、机构或警示</label>
               <div>
@@ -55,10 +69,28 @@ export default function HomePage() {
             <nav aria-label="浏览资料库" className="library-shortcuts">
               <Link href="/works">全部作品</Link>
               <Link href="/works?status=rated">已有评级</Link>
+              <Link href="/compare">作品对比</Link>
               <Link href="/rules">警示细则</Link>
             </nav>
           </div>
           <div aria-hidden="true" className="library-art" />
+        </section>
+
+        <section className="release-section" aria-labelledby="home-editions">
+          <div className="release-section-heading">
+            <h2 id="home-editions">版本导读</h2>
+            <Link className="back-link" href="/reading-notes/editions">阅读三组导读</Link>
+          </div>
+          <div className="reading-previews">
+            {editionGuides.map(item => (
+              <article key={item.slug}>
+                <p className="reading-edition">{item.title}</p>
+                <h3><Link href={'/reading-notes/editions#' + item.slug}>{item.question}</Link></h3>
+                <p>{item.teaser}</p>
+                <Link className="edition-jump" href={'/compare?left=' + item.pair[0] + '&right=' + item.pair[1]}>{item.action} →</Link>
+              </article>
+            ))}
+          </div>
         </section>
 
         <section className="release-section" aria-labelledby="home-reading-notes">
@@ -123,22 +155,13 @@ export default function HomePage() {
             <Link className="back-link" href="/recommendations">浏览全部 S / A 级作品</Link>
           </div>
           <div className="release-featured-grid">
-            {featured.map((work) => {
-              const classLabels = ratingClassEntries(work.rating).map(({ definition }) => definition.label).join('、')
-              const credits = work.creators.length
-                ? compactCredits(work.creators, 1)
-                : work.organizations.length
-                  ? compactCredits(work.organizations, 1)
-                  : ''
+            {featured.map(({ work, title, note }) => {
               return (
                 <Link className="release-featured-card" href={canonicalContentUrl('works', work.workId)} key={work.workId}>
                   <span className={`rating-chip grade-${work.rating.grade}`}>{work.rating.grade}</span>
                   <div>
-                    <h3>{chineseEditionTitle(work.title, work.localizedTitles) || work.title}</h3>
-                    <p>
-                      {mediaLabel(work.media.group, work.media.type)} · {classLabels || gradeLabel(work.rating.grade!)}
-                      {credits ? ` · ${credits}` : ''}
-                    </p>
+                    <h3>{title}</h3>
+                    <p>{mediaLabel(work.media.group, work.media.type)} · {note}</p>
                   </div>
                 </Link>
               )
@@ -153,10 +176,10 @@ export default function HomePage() {
             <h2>资料完善进度</h2>
           </div>
           <p>
-            目前有 {number(notAssessedVisible)} 部作品尚未评级。
+            目前有 {number(notAssessedVisible)} 部作品尚未评级。目录标签只用于发现作品，评级另查原作、出版资料和社区记录。有争议时按证据支持的较低等级标注，并保留出处。
             {manifest.counts.dUnclearRatings > 0 && `另有 ${number(manifest.counts.dUnclearRatings)} 条早期记录的具体雷点仍待核实。`}
           </p>
-          <Link className="result-link" href="/works">进入作品资料库</Link>
+          <Link className="result-link" href="/works?queue=priority">查看待评顺序</Link>
         </section>
         <details className="library-disclaimer">
           <summary>评级说明与免责声明</summary>

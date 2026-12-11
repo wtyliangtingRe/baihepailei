@@ -60,6 +60,8 @@ try {
     '/',
     '/recommendations',
     '/reading-notes',
+    '/reading-notes/editions',
+    '/compare',
     '/works',
     '/works/w-36946',
     '/works/w-4971',
@@ -114,14 +116,13 @@ try {
     return slot.index
   }
   const homeAd = adPosition(homepage, '/')
-  const recommendationsAd = adPosition(recommendations, '/recommendations')
-  const worksAd = adPosition(works, '/works')
+  for (const html of [recommendations, works, unassessed, emptyWorks]) {
+    assert.ok(!adSlot.test(html) && !loader.test(html), 'no ad on browsing, search or queue pages')
+  }
   if (adsEnabled) {
     const featuredHeading = homepage.indexOf('安心向作品')
     assert.ok(featuredHeading >= 0 && featuredHeading < homeAd)
     assert.ok(homeAd < homepage.indexOf('资料完善进度'))
-    assert.ok(recommendationsAd > recommendations.lastIndexOf('<a class="release-featured-card"'))
-    assert.ok(worksAd > works.indexOf('</nav>', works.indexOf('aria-label="作品分页"')))
   }
   assert.ok(!adSlot.test(emptyWorks), 'no ad on empty catalog results')
   assert.ok(!adSlot.test(unassessed), 'no ad on catalogue-only results')
@@ -132,6 +133,52 @@ try {
   assert.equal(new URL(search.headers.get('location'), base).href, `${base}/works?q=yuri`)
   assert.ok(!adSlot.test(await (await response('/works?q=yuri')).text()), 'no ad on keyword searches')
   assert.match(homepage, /href="\/privacy"/)
+  for (const workId of ['4116', '6548', '70013', '23669', '31583', '32309']) {
+    assert.ok(homepage.includes('href="/works/w-' + workId + '"'), 'check the edition and note for home pick ' + workId)
+  }
+
+  const indexedDomain = 'https://baihepailei.com'
+  const noIndex = /<meta name="robots" content="noindex, follow"/
+  assert.match(emptyWorks, noIndex)
+  assert.match(unassessed, noIndex)
+  assert.doesNotMatch(homepage, noIndex)
+  assert.match(await (await response('/robots.txt')).text(), /Sitemap: https:\/\/baihepailei\.com\/sitemap\.xml/)
+  const siteMap = await (await response('/sitemap.xml')).text()
+  const locations = [...siteMap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
+  assert.ok(locations.length > 0 && locations.length <= 50_000)
+  assert.ok(locations.every(url => url.startsWith(indexedDomain + '/') && !url.includes('?')))
+  const published = new Set(locations)
+  assert.equal(published.size, locations.length)
+  const pendingId = (await json('/api/work-lineage/works?queue=priority&limit=1')).items[0]?.workId
+  if (pendingId) {
+    const path = '/works/w-' + pendingId
+    assert.ok(!published.has(indexedDomain + path))
+    const pendingPage = await response(path)
+    assert.equal(pendingPage.status, 200)
+    assert.match(await pendingPage.text(), noIndex)
+  }
+  const editionNotes = await (await response('/reading-notes/editions')).text()
+  const compare = await (await response('/compare')).text()
+  for (const path of ['/compare', '/reading-notes/editions', '/reading-notes', '/works/w-5411']) {
+    assert.ok(published.has(indexedDomain + path), path)
+    const page = await (await response(path)).text()
+    assert.ok(page.includes('rel="canonical" href="' + indexedDomain + path + '"'))
+    assert.doesNotMatch(page, noIndex)
+    assert.doesNotMatch(page, adSlot)
+  }
+  for (const [id, anchor] of [['5411', 'adachi'], ['29019', 'bloom'], ['23739', 'rose']]) {
+    const guide = '/reading-notes/editions#' + anchor
+    assert.ok(homepage.includes(guide) && editionNotes.includes('id="' + anchor + '"'))
+    assert.ok(editionNotes.includes('href="/works/w-' + id + '"'))
+    assert.ok((await (await response('/works/w-' + id)).text()).includes(guide))
+  }
+  assert.ok(compare.includes('href="/works/w-5409"') && compare.includes('href="/works/w-5410"'))
+  const pair = await (await response('/compare?left=5411&right=5412')).text()
+  assert.match(pair, noIndex)
+  assert.ok(pair.includes('柚原もけ') && pair.includes('まに') && pair.includes('含剧透'))
+  assert.match(await (await response('/compare?left=5411&right=5411')).text(), /同一条记录/)
+  assert.match(await (await response('/compare?left=5411&q=5412')).text(), /right=5412/)
+  assert.match(await (await response('/compare?left=5411&right=missing')).text(), /链接无效/)
 
   const notes = await (await response('/reading-notes')).text()
   for (const id of ['6400', '11643', '10627']) {

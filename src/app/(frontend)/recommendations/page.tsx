@@ -1,10 +1,15 @@
 import Link from 'next/link'
 
-import DisplayAd from '../_components/DisplayAd'
 import { getRecommendationBatch } from './get-batch'
 import RecommendationList from './RecommendationList'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata = {
+  title: '安心向浏览',
+  description: '从 S、A 级作品里挑选下一部，按卷核对关系进展和评级出处。',
+  alternates: { canonical: '/recommendations' },
+}
 
 export default function RecommendationsPage() {
   const batch = getRecommendationBatch()
@@ -25,10 +30,10 @@ export default function RecommendationsPage() {
         <div className="library-shortcuts">
           <Link href="/works/w-3777">第六卷的评级与出处</Link>
           <Link href="/works/w-3780">第九卷的评级与出处</Link>
+          <Link href="/compare?left=3777&right=3780">并排看两卷的差别</Link>
         </div>
       </section>
       <RecommendationList initialBatch={batch} />
-      {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true' && batch.cards.length > 0 ? <DisplayAd /> : null}
     </main>
   )
 }

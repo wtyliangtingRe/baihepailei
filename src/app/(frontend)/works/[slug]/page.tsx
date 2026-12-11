@@ -20,6 +20,8 @@ import {
 } from '@/lib/radar/publicPresentation'
 
 import { canonicalContentUrl, recordIdFromContentRoute } from '../../_lib/content-identity'
+import { browseOnly, hasPublishedAssessment } from '../../_lib/discovery'
+import { editionGuides } from '../../reading-notes/editions/guides'
 import { relationshipCases } from '../../reading-notes/relationship-cases'
 
 export const dynamic = 'force-dynamic'
@@ -83,10 +85,16 @@ export async function generateMetadata(
   const work = workId ? getPublicWorkById(workId) : null
   if (!work) return {}
   const title = chineseEditionTitle(work.title, work.localizedTitles) || work.title
+  const edition = [mediaLabel(work.media.group, work.media.type), work.firstPublished?.slice(0, 4)].filter(Boolean).join(' · ')
   const description = work.rating.grade
     ? `《${title}》的评级为 ${work.rating.grade} 级（${gradeLabel(work.rating.grade)}），可查阅具体警示及依据。`
     : `《${title}》的作品资料与评级进度。`
-  return { title, description }
+  return {
+    title: title + '（' + edition + '）', description,
+    ...(hasPublishedAssessment(work)
+      ? { alternates: { canonical: canonicalContentUrl('works', work.workId) } }
+      : { robots: browseOnly }),
+  }
 }
 
 export default async function WorkDetailPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -120,6 +128,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
   const classes = ratingClassEntries(rating)
   const range = rangeLabel(rating)
   const readingNote = relationshipCases.find(note => note.workId === work.workId)
+  const guide = editionGuides.find(item => item.editions.some(edition => edition.id === work.workId))
   const contentTags = work.publicTags.filter(tag => tag.group !== '评级来源')
   const references = collectWorkReferences(work)
   function referenceMarks(urls: Array<string | undefined>) {
@@ -214,6 +223,8 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
           )}
           <div className="collection-actions">
             <Link className="back-link" href="/works">返回作品列表</Link>
+            <Link className="back-link" href={'/compare?left=' + work.workId} prefetch={false}>与其他作品对比</Link>
+            {guide && <Link className="back-link" href={'/reading-notes/editions#' + guide.slug}>阅读版本导读</Link>}
             {rating.grade ? <Link className="back-link" href={`/works?grade=${rating.grade}`}>查看同级作品</Link> : null}
             {readingNote && <Link className="back-link" href={`/reading-notes#case-${work.workId}`}>阅读本作的评级手记</Link>}
             <Link className="back-link" href={feedbackHref(work.workId, work.title)}>补充或纠错</Link>

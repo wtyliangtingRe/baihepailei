@@ -5,6 +5,7 @@ import { canonicalContentUrl } from '../_lib/content-identity'
 import { relationshipCases } from './relationship-cases'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/reading-notes' },
   title: '评级手记 · 三部漫画里的关系证据',
   description: '从《苹果芭菲》的一段悼词，到伊藤ハチ笔下的婚姻与猫之城的姐妹，逐例查看版本、原作出处，以及哪些剧情决定了本站评级。',
 }
@@ -36,6 +37,8 @@ export default function ReadingNotesPage() {
         </article>
       ))}
       <footer className="library-shortcuts" aria-label="延伸阅读">
+        <Link href="/reading-notes/editions">接着读《动画看完，原作从哪读起？》</Link>
+        <Link href="/compare">并排查看两部作品</Link>
         <Link href="/rules">查阅评级细则</Link>
         <Link href="/feedback">补充版本或指出错误</Link>
       </footer>
