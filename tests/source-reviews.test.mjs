@@ -7,7 +7,8 @@ import { createHash } from 'node:crypto'
 const { resolveReview, matchesReviewEdition, mergeSourceReviewDeltas } = loadPublicModule(process.cwd(), 'src/lib/sourceReview.ts')
 const { PUBLIC_GRADES, getPublicWorkById, getPublicWorkList, getPublicReleaseManifest, getPublicRecentWorks } = loadPublicRelease(process.cwd())
 const finding = (kind, grade, code) => ({ kind, grade, classes: [code], urls: [`https://example.org/${kind}`] })
-const resolve = findings => resolveReview({workId:'1', rationale:'test', findings}, {state:'not_assessed',classes:[]}, PUBLIC_GRADES)
+const resolveRow = review => resolveReview(review, {state:'not_assessed',classes:[]}, PUBLIC_GRADES)
+const resolve = findings => resolveRow({workId:'1', rationale:'test', findings})
 const official = finding('official', 'S', 'S-RELATIONSHIP')
 const community = finding('community', 'E', 'E-PAST-MALE-ROMANCE')
 test('a lower supported grade intercepts from either source, independently of input order', () => {
@@ -96,7 +97,7 @@ test('every reviewed source identity resolves to a visible grade at least as con
   }
   for (const { workId, edition } of newlyListed) {
     const work = getPublicWorkById(workId)
-    const expected = resolve(edition.review.findings)
+    const expected = resolveRow(edition.review)
     assert.equal(work.rating.grade, expected.grade, edition.title)
     assert.equal(work.rating.decidingSource, expected.decidingSource, edition.title)
     assert.deepEqual(work.publicTags.filter(t => t.group === '评级来源').map(t => t.key),
@@ -109,9 +110,13 @@ test('every reviewed source identity resolves to a visible grade at least as con
   const allCollectionReviews = [...discoveryReviews, ...collectionReviews('world-arts')]
   for (const review of allCollectionReviews) {
     const work = getPublicWorkById(review.workId)
-    const expected = resolve(review.findings)
+    const expected = resolveRow(review)
     assert.equal(work.rating.grade, expected.grade)
     assert.equal(work.rating.decidingSource, expected.decidingSource)
+    assert.deepEqual(work.rating.continuity, expected.continuity, review.workId)
+    for (const { workId } of expected.continuity || []) {
+      assert.ok(['E', 'F'].includes(getPublicWorkById(workId)?.rating.grade), review.workId)
+    }
     grades[expected.grade]++
   }
   const pending = getPublicWorkList({ collection: 'discovery', status: 'not_assessed', limit: 5 })
