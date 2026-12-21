@@ -59,21 +59,20 @@ For rollback, check out the previous approved website merge commit and repeat
 the build, start, and health-check commands. The bundled snapshot makes the
 application rollback independent from database state.
 
-## Google AdSense
+## Homepage banner
 
-Deploy the site and check that `/ads.txt` on the public domain returns HTTP 200
-and the Google publisher line. In AdSense, choose the Ads.txt verification option
-or the Meta tag option, then verify and request review. Both work with the
-advertising script disabled. [Google's site verification guide](https://support.google.com/adsense/answer/7584263)
+Set `NEXT_PUBLIC_ADSTERRA_ENABLED=true` at build time for the approved
+`https://baihepailei.com` origin. Run `docker compose up --detach --build web`
+to apply the change. Set it to `false` and rebuild to disable ads. Keep it
+disabled for development, mirrors and offline exports.
 
-Keep Auto ads off for this site in AdSense and configure any applicable consent
-messages in the dashboard. The homepage and the recommendations page each have
-one responsive placement using unit `3201932616`. A catalogue page can use the
-same placement when every result shows a sourced, work-specific assessment.
-Keyword search results and pages with only catalogue information omit ads.
-Set
-`NEXT_PUBLIC_ADSENSE_ENABLED=true` in `.env` and rebuild with
-`docker compose up --detach --build web` to enable the unit. Use the same
-build command with the setting set to `false` to disable it.
-[Auto ads settings](https://support.google.com/adsense/answer/9261307) ·
-[Google consent settings](https://support.google.com/adsense/answer/13554116)
+The homepage has one position below the S/A picks. It loads only after consent
+and near the viewport. It uses the supplied 728×90 or 320×50 tag at its
+native size. Other pages do not load ads. A visitor can change their choice at
+`/privacy#advertising`. Test with a local stand-in, never with generated ad
+traffic. Follow the [publisher terms](https://adsterra.com/publishers-terms-managed/)
+and use the exact tag issued for this site.
+
+The Google account meta tag and `/ads.txt` entry remain for verification.
+No Google ad script is loaded. Do not add seller IDs without confirmation
+from the publisher dashboard.

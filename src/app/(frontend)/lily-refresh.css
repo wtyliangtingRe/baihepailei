@@ -180,26 +180,56 @@ body,
 .release-home-guide h2 { margin-top: 0; }
 .release-display-ad {
   min-inline-size: 0;
+  justify-self: center;
+  width: min(100vw, max(320px, 100%));
 }
 
-.release-display-ad:has(.adsbygoogle:is([data-ad-status="filled"], [data-ad-status="unfill-optimized"])) {
-  padding-block: 0.75rem;
+.release-display-ad:empty { display: none; }
+.banner-choice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .85rem 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--library-paper);
+  border: 1px solid var(--library-line);
+  border-radius: .65rem;
+  color: var(--library-ink);
+  font-size: .94rem;
+}
+.banner-choice > :first-child { flex: 1 1 30rem; }
+.banner-choice p { margin: 0; line-height: 1.75; color: var(--library-muted); }
+.banner-choice strong { display: block; margin-bottom: .25rem; }
+.banner-choice a { color: var(--library-accent); text-decoration: underline; text-underline-offset: .2em; }
+.banner-actions { display: flex; gap: .65rem; flex-wrap: wrap; }
+.banner-actions button {
+  min-inline-size: 5.25rem;
+  min-block-size: 2.75rem;
+  padding: .5rem 1rem;
+  font: inherit;
+  border-radius: .5rem;
+  border: 1px solid var(--library-line);
+  color: var(--library-ink);
+  background: var(--library-field);
+  cursor: pointer;
+}
+.banner-actions button:hover { border-color: var(--library-accent); }
+.banner-actions [aria-pressed="true"] {
+  color: var(--library-button-ink);
+  background: var(--library-button);
+}
+
+.banner-placement { text-align: center; }
+.banner-placement > span { display: none; color: var(--library-muted); font-size: .75rem; }
+.banner-content { line-height: 0; }
+.banner-content iframe { display: block; margin-inline: auto; border: 0; }
+.banner-placement:has(.banner-content :is(iframe, img, a[href])) {
+  padding-block: .75rem;
   border-block: 1px solid var(--library-line);
 }
-
-.release-display-ad-label {
-  display: none;
-  margin-block-end: 0.5rem;
-  color: var(--library-muted);
-  font-size: 0.75rem;
-}
-
-.release-display-ad:has(.adsbygoogle:is([data-ad-status="filled"], [data-ad-status="unfill-optimized"])) .release-display-ad-label {
+.banner-placement:has(.banner-content :is(iframe, img, a[href])) > span {
   display: block;
-}
-
-.release-display-ad[data-empty="true"]:has(.adsbygoogle[data-ad-status="unfilled"]) {
-  display: none;
+  margin-bottom: .5rem;
 }
 
 .library-disclaimer { padding-block: 1rem; border-block-start: 1px solid var(--library-line); }

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
+import AdPreferences from '../_components/AdPreferences'
+
 export const metadata: Metadata = { title: '隐私政策' }
 
 export default function PrivacyPage() {
@@ -15,10 +17,12 @@ export default function PrivacyPage() {
         <p>网站将你选择的日间或夜间主题保存在当前浏览器中。通过邮件或第三方表单提交反馈时，收件方会收到你主动填写的资料。外部服务按各自的隐私政策处理数据。</p>
       </section>
 
-      <section className="detail-card">
-        <h2>Google AdSense 广告</h2>
-        <p>启用广告后，Google 及其他广告合作伙伴可能在你的浏览器中写入或读取 Cookie，并使用网络信标、IP 地址或其他标识符来投放广告、衡量效果和识别无效流量。广告合作伙伴可能根据你过往访问本站或其他网站的记录投放个性化广告。</p>
-        <p>你可以在 <a href="https://myadcenter.google.com/">Google 我的广告中心</a>关闭 Google 个性化广告，也可以在 <a href="https://optout.aboutads.info/">Digital Advertising Alliance</a> 管理参与计划的其他广告商设置。<a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN">查看 Google 如何处理合作网站的数据</a>。</p>
+      <section className="detail-card" id="advertising">
+        <h2>首页广告与隐私设置</h2>
+        <p>首页的横幅广告由 Adsterra 提供。只有你允许后，浏览器才会向广告服务商请求广告。拒绝不影响阅读、搜索和筛选。</p>
+        <p>加载广告时，Adsterra 及其合作方可能接收你的 IP 地址、浏览器和设备信息、本站域名，并使用 Cookie 等技术投放广告、统计展示和识别无效流量。详见 <a href="https://adsterra.com/privacy-policy/">Adsterra 隐私政策</a>和 <a href="https://adsterra.com/cookies/">Cookie 政策</a>。</p>
+        <p>选择保存在当前浏览器中。改为不允许后，本站将停止请求新广告。你可以通过浏览器设置清除已保存的 Cookie 和网站数据。</p>
+        {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' ? <AdPreferences /> : <p>本站当前未启用广告。</p>}
       </section>
 
       <section className="detail-card">

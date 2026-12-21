@@ -1,97 +1,75 @@
 'use client'
 
-import Script from 'next/script'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 
-import { adsenseAccount } from '../_lib/adsense'
+import { publicOrigin } from '../_lib/discovery'
+import AdPreferences from './AdPreferences'
 
-type AdSenseWindow = Window & {
-  adsbygoogle?: { push: (options: Record<string, never>) => unknown }
-}
+const desktop = { key: '2e3ca42da7c7051f86b8b0c4359be108', format: 'iframe', height: 90, width: 728, params: {} }
+const mobile = { key: '4703270898c910a5b5553c23585ef872', format: 'iframe', height: 50, width: 320, params: {} }
 
-const unfilledGraceMs = 5_000
-let loaderFailed = false
-
-export default function DisplayAd() {
-  const slotRef = useRef<HTMLModElement>(null)
-  const requestedSlot = useRef<HTMLModElement | null>(null)
-  const [unavailable, setUnavailable] = useState(loaderFailed)
-  const [emptyConfirmed, setEmptyConfirmed] = useState(false)
+function Banner() {
+  const slot = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    const slot = slotRef.current
-    if (!slot) return
+    const host = slot.current
+    if (!host || window.location.origin !== publicOrigin || window.location.pathname !== '/') return
 
-    let emptyTimer: number | undefined
-    const checkStatus = () => {
-      if (slot.dataset.adStatus !== 'unfilled') {
-        window.clearTimeout(emptyTimer)
-        emptyTimer = undefined
-        setEmptyConfirmed(false)
-        return
-      }
+    // Load just one correctly sized banner. Do not refresh ads on scroll or when the
+    // window grows. If it shrinks past the current size, never crop the creative.
+    let current: typeof desktop | undefined
+    let near = !('IntersectionObserver' in window)
+    function show(container: HTMLElement) {
+      if (!container.isConnected) return
+      const width = container.clientWidth
+      if (current && width >= current.width) return
+      const unit = !near || width < mobile.width ? undefined : width >= desktop.width ? desktop : mobile
+      if (current === unit) return
+      current = unit
+      container.replaceChildren()
+      if (!unit) return
 
-      if (emptyTimer === undefined) {
-        emptyTimer = window.setTimeout(() => {
-          setEmptyConfirmed(slot.dataset.adStatus === 'unfilled')
-        }, unfilledGraceMs)
+      // Keep both parts of the publisher tag together in the page body. The
+      // provider creates its own iframe and uses the current script's parent.
+      const options = document.createElement('script')
+      options.text = 'atOptions = ' + JSON.stringify(unit) + ';'
+      const loader = document.createElement('script')
+      loader.async = false
+      loader.setAttribute('data-cfasync', 'false')
+      loader.src = 'https://bauval.org/22/' + unit.key
+      loader.onerror = () => {
+        if (loader.parentNode === container) container.replaceChildren()
       }
+      container.append(options, loader)
     }
 
-    const observer = new MutationObserver(checkStatus)
-    observer.observe(slot, { attributes: true, attributeFilter: ['data-ad-status'] })
-    checkStatus()
+    const resize = new ResizeObserver(() => show(host))
+    resize.observe(host)
+    const viewport = near ? null : new IntersectionObserver(([entry]) => {
+      near = entry.isIntersecting
+      if (near) show(host)
+    }, { rootMargin: '180px 0px' })
+    viewport?.observe(host)
 
     return () => {
-      observer.disconnect()
-      window.clearTimeout(emptyTimer)
+      resize.disconnect()
+      viewport?.disconnect()
+      host.replaceChildren()
     }
-  }, [unavailable])
-
-  function requestAd() {
-    const slot = slotRef.current
-    if (!slot || requestedSlot.current === slot) return
-    if (loaderFailed) {
-      setUnavailable(true)
-      return
-    }
-    requestedSlot.current = slot
-
-    try {
-      const adWindow = window as AdSenseWindow
-      const queue = (adWindow.adsbygoogle ??= Array<Record<string, never>>())
-      queue.push({})
-    } catch {
-      setUnavailable(true)
-    }
-  }
-
-  if (unavailable) return null
+  }, [])
 
   return (
-    <aside aria-label="广告" className="release-display-ad" data-empty={emptyConfirmed ? 'true' : undefined}>
-      <span className="release-display-ad-label">广告</span>
-      <ins
-        ref={slotRef}
-        className="adsbygoogle"
-        style={{ display: 'block' }}
-        data-ad-client={adsenseAccount}
-        data-ad-slot="3201932616"
-        data-ad-format="auto"
-        data-full-width-responsive="true"
-      />
-      <Script
-        id="site-display-adsense"
-        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseAccount}`}
-        crossOrigin="anonymous"
-        strategy="afterInteractive"
-        onLoad={requestAd}
-        onReady={requestAd}
-        onError={() => {
-          loaderFailed = true
-          setUnavailable(true)
-        }}
-      />
+    <div className="banner-placement">
+      <span>广告</span>
+      <div className="banner-content" ref={slot} />
+    </div>
+  )
+}
+
+export default function DisplayAd() {
+  return (
+    <aside aria-label="广告" className="release-display-ad" data-ad-provider="adsterra">
+      <AdPreferences><Banner /></AdPreferences>
     </aside>
   )
 }

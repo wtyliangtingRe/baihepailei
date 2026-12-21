@@ -95,32 +95,28 @@ try {
   const homepage = await (await response('/')).text()
   const head = homepage.match(/<head>(.*?)<\/head>/s)?.[1] || ''
   assert.match(head, /<meta name="google-adsense-account" content="ca-pub-3988080014945439"/)
-  const adSlot = /<ins [^>]*class="adsbygoogle"[^>]*>/
-  const loader = /<script [^>]*src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js/
-  const adsEnabled = process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true'
-  assert.doesNotMatch(head, loader)
+  const adSlot = /<aside [^>]*data-ad-provider="adsterra"[^>]*>/
+  const loader = /<script [^>]*src="https:\/\/(?:pagead2\.googlesyndication\.com|bauval\.org)\//
+  const adsEnabled = process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true'
+  assert.doesNotMatch(homepage, /adsbygoogle|3201932616/)
+  assert.doesNotMatch(homepage, loader, 'no third-party script before consent')
+  const privacy = await (await response('/privacy')).text()
+  assert.match(privacy, /id="advertising"/)
+  assert.match(privacy, /Adsterra/)
+  assert.equal(privacy.includes('本站当前未启用广告'), !adsEnabled)
 
   const recommendations = await (await response('/recommendations')).text()
   const works = await (await response('/works?perPage=100')).text()
   const emptyWorks = await (await response('/works?q=nonexistent-baihe-smoke-20')).text()
   const unassessed = await (await response('/works?status=not_assessed')).text()
-  const adPosition = (html, path) => {
-    const slots = [...html.matchAll(new RegExp(adSlot.source, 'g'))]
-    assert.equal(slots.length, adsEnabled ? 1 : 0, path)
-    if (!slots.length) return -1
-    const [slot] = slots
-    assert.match(slot[0], /data-ad-client="ca-pub-3988080014945439"/, path)
-    assert.match(slot[0], /data-ad-slot="3201932616"/, path)
-    assert.match(slot[0], /data-ad-format="auto"/, path)
-    assert.match(slot[0], /data-full-width-responsive="true"/, path)
-    return slot.index
-  }
-  const homeAd = adPosition(homepage, '/')
-  for (const html of [recommendations, works, unassessed, emptyWorks]) {
-    assert.ok(!adSlot.test(html) && !loader.test(html), 'no ad on browsing, search or queue pages')
+  const slots = [...homepage.matchAll(new RegExp(adSlot.source, 'g'))]
+  assert.equal(slots.length, adsEnabled ? 1 : 0, 'single homepage banner')
+  for (const html of [privacy, recommendations, works, unassessed, emptyWorks]) {
+    assert.ok(!adSlot.test(html) && !loader.test(html), 'no ad on privacy, browsing, search or queue pages')
   }
   if (adsEnabled) {
     const featuredHeading = homepage.indexOf('安心向作品')
+    const homeAd = slots[0].index
     assert.ok(featuredHeading >= 0 && featuredHeading < homeAd)
     assert.ok(homeAd < homepage.indexOf('资料完善进度'))
   }

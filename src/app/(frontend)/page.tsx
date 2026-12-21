@@ -169,7 +169,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true' && <DisplayAd />}
+        {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && <DisplayAd />}
 
         <section className="release-method-note release-method-note-public">
           <div>

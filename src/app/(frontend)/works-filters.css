@@ -99,10 +99,6 @@
   cursor: pointer;
 }
 
-.release-works-page > .release-display-ad:has(.adsbygoogle:is([data-ad-status='filled'], [data-ad-status='unfill-optimized'])) {
-  margin-block-start: 4rem;
-}
-
 @media (max-width: 680px) {
   .works-page-jump {
     justify-content: center;
