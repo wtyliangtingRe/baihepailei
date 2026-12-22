@@ -73,6 +73,12 @@ native size. Other pages do not load ads. A visitor can change their choice at
 traffic. Follow the [publisher terms](https://adsterra.com/publishers-terms-managed/)
 and use the exact tag issued for this site.
 
+Consent and delivery have separate states. Check the notice after allowing
+the banner with an empty response, a blocked script and a delayed banner.
+After ten seconds, only the notice changes. A late banner replaces the notice
+without another request. The browser observes layout only. For billable
+impressions, use the publisher report.
+
 The Google account meta tag and `/ads.txt` entry remain for verification.
 No Google ad script is loaded. Do not add seller IDs without confirmation
 from the publisher dashboard.
