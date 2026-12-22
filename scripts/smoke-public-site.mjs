@@ -104,6 +104,9 @@ try {
   assert.match(privacy, /id="advertising"/)
   assert.match(privacy, /Adsterra/)
   assert.equal(privacy.includes('本站当前未启用广告'), !adsEnabled)
+  assert.match(privacy, /屏幕底部会询问/)
+  assert.equal(homepage.includes('href="/privacy#advertising"'), adsEnabled)
+  assert.doesNotMatch(homepage, /<aside [^>]*class="[^"]*consent-notice/, 'read the saved choice before offering consent')
 
   const recommendations = await (await response('/recommendations')).text()
   const works = await (await response('/works?perPage=100')).text()

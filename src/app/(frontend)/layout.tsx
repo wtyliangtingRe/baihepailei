@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import React from 'react'
 
+import { AdConsentProvider } from './_components/AdPreferences'
 import ThemeToggle from './_components/ThemeToggle'
 import { adsenseAccount } from './_lib/adsense'
 import { publicOrigin } from './_lib/discovery'
@@ -57,6 +58,7 @@ const navItems = [
 ]
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const adsEnabled = process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true'
   return (
     <html data-content-scope="ordinary" data-scroll-behavior="smooth" lang="zh-CN">
       <body>
@@ -81,7 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <strong>AI 综合，待复核</strong>
             <span>评级与资料会随核验结果更新；请结合具体警示、依据与资料完整度阅读。</span>
           </div>
-          {children}
+          {adsEnabled ? <AdConsentProvider>{children}</AdConsentProvider> : children}
           <footer className="site-footer">
             <div>
               <strong>百合排雷</strong>
@@ -97,7 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/organizations">创作机构</Link>
               <Link href="/feedback">补充纠错</Link>
               <Link href="/privacy">隐私政策</Link>
-              {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && <Link href="/privacy#advertising">广告设置</Link>}
+              {adsEnabled && <Link href="/privacy#advertising">广告设置</Link>}
             </nav>
           </footer>
         </div>

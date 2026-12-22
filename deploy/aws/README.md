@@ -73,9 +73,11 @@ markers. The narrow placement shares the existing unit with small homepages,
 so the provider's placement report combines those views.
 
 Only request a tag on a visible page near its position and within the scope
-the visitor selected. A legacy approval covers the homepage alone. A previous
-refusal covers both positions. Skipping the prompt leaves ads off for that
-scope and suppresses further prompts in the tab. Choices can be changed at
+the visitor selected. One first-visit notice sits at the bottom of the screen,
+independent of the ad slots. The privacy page shows the settings instead.
+Closing it, pressing Escape or skipping the prompt leaves ads off and
+suppresses further prompts in the tab. A legacy approval still covers only
+the homepage. A previous refusal covers both positions. Choices can be changed at
 `/privacy#advertising`. Test with a local stand-in, never with generated ad
 traffic. Follow the [publisher terms](https://adsterra.com/publishers-terms-managed/)
 and use the exact tag issued for this site.
