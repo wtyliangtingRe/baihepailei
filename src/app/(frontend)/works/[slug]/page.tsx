@@ -19,8 +19,10 @@ import {
   ratingModeLabel,
 } from '@/lib/radar/publicPresentation'
 
+import DisplayAd from '../../_components/DisplayAd'
 import { canonicalContentUrl, recordIdFromContentRoute } from '../../_lib/content-identity'
 import { browseOnly, hasPublishedAssessment } from '../../_lib/discovery'
+import { canShowVerdictBanner } from '../../_lib/verdict-banner'
 import { editionGuides } from '../../reading-notes/editions/guides'
 import { relationshipCases } from '../../reading-notes/relationship-cases'
 
@@ -301,6 +303,10 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
         <h2>{work.summary.kind === 'identity_summary' ? '作品识别信息' : '简短介绍'}</h2>
         <p className="release-source-summary">{work.summary.text}{referenceMarks([work.summary.sourceUrl])}</p>
       </section>}
+
+      {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && canShowVerdictBanner(work) && (
+        <DisplayAd workId={work.workId} />
+      )}
 
       <section id="work-verdict" className="detail-card release-conclusion-card">
         <div className="release-section-heading release-section-heading-top">

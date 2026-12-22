@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 
+import { canonicalContentUrl } from '../_lib/content-identity'
 import { publicOrigin } from '../_lib/discovery'
 import AdPreferences from './AdPreferences'
 
@@ -16,13 +17,14 @@ const notices = {
   narrow: '当前窗口宽度不足，无法显示横幅',
 }
 
-function Banner() {
+function Banner({ workId }: { workId?: string }) {
   const slot = useRef<HTMLDivElement>(null)
-  const [status, setStatus] = useState<keyof typeof notices | 'shown'>('ready')
+  const [status, setStatus] = useState<keyof typeof notices | 'shown' | 'divider'>('ready')
 
   useEffect(() => {
     const host = slot.current
-    if (!host || window.location.origin !== publicOrigin || window.location.pathname !== '/') return
+    const path = workId ? canonicalContentUrl('works', workId) : '/'
+    if (!host || window.location.origin !== publicOrigin || window.location.pathname !== path) return
 
     // Load just one correctly sized banner. Do not refresh ads on scroll or when the
     // window grows. If it shrinks past the current size, never crop the creative.
@@ -35,14 +37,20 @@ function Banner() {
     // occupied by the banner, without inspecting the cross-origin frame.
     function measure(container: HTMLElement) {
       const shown = current && container.clientHeight >= current.height
-      setStatus(shown ? 'shown' : pending)
+      // When the verdict is in view, keep the reader's line steady at the
+      // timeout. Reclaim the space off screen, without re-opening an empty slot.
+      const next = shown ? 'shown' : pending
+      const hold = workId && near && next === 'empty'
+      setStatus(previous => hold && previous !== 'empty' ? 'divider' : next)
     }
 
     function show(container: HTMLElement) {
-      if (!container.isConnected) return
+      if (!container.isConnected || window.location.pathname !== path) return
       const width = container.clientWidth
       if (current && width >= current.width) return measure(container)
-      const unit = !near || width < mobile.width ? undefined : width >= desktop.width ? desktop : mobile
+      const unit = !near || width < mobile.width || document.hidden
+        ? undefined
+        : !workId && width >= desktop.width ? desktop : mobile
       window.clearTimeout(timer)
       current = unit
       container.replaceChildren()
@@ -76,26 +84,30 @@ function Banner() {
       container.append(options, loader)
     }
 
-    const resize = new ResizeObserver(() => show(host))
+    const update = () => show(host)
+    const resize = new ResizeObserver(update)
     resize.observe(host)
     const viewport = near ? null : new IntersectionObserver(([entry]) => {
       near = entry.isIntersecting
       if (near) show(host)
+      else if (current && pending === 'empty') measure(host)
     }, { rootMargin: '180px 0px' })
     viewport?.observe(host)
+    document.addEventListener('visibilitychange', update)
 
     return () => {
       window.clearTimeout(timer)
       resize.disconnect()
       viewport?.disconnect()
+      document.removeEventListener('visibilitychange', update)
       host.replaceChildren()
     }
-  }, [])
+  }, [workId])
 
   return (
     <div className="banner-placement" data-status={status}>
       <div className="banner-notice" role="status" aria-atomic="true">
-        {status === 'shown' ? '广告' : (
+        {status === 'shown' ? '广告' : status === 'divider' ? <i aria-hidden="true">✿</i> : workId ? null : (
           <>
             <span>已允许首页广告</span>
             {notices[status] && <span>{notices[status]}</span>}
@@ -107,10 +119,13 @@ function Banner() {
   )
 }
 
-export default function DisplayAd() {
+export default function DisplayAd({ workId }: { workId?: string }) {
+  const placement = workId ? 'verdict' : 'home'
   return (
-    <aside aria-label="广告" className="release-display-ad" data-ad-provider="adsterra">
-      <AdPreferences><Banner /></AdPreferences>
+    <aside aria-label="广告" className="release-display-ad" data-ad-provider="adsterra" data-placement={placement}>
+      <AdPreferences key={workId ?? 'home'} placement={placement}>
+        <Banner workId={workId} />
+      </AdPreferences>
     </aside>
   )
 }

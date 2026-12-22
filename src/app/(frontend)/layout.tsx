@@ -97,6 +97,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/organizations">创作机构</Link>
               <Link href="/feedback">补充纠错</Link>
               <Link href="/privacy">隐私政策</Link>
+              {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && <Link href="/privacy#advertising">广告设置</Link>}
             </nav>
           </footer>
         </div>

@@ -123,7 +123,16 @@ try {
   assert.ok(!adSlot.test(emptyWorks), 'no ad on empty catalog results')
   assert.ok(!adSlot.test(unassessed), 'no ad on catalogue-only results')
   const workDetail = await (await response('/works/w-36946')).text()
-  assert.ok(!adSlot.test(workDetail) && !loader.test(workDetail), 'no ad on a work detail')
+  assert.doesNotMatch(workDetail, loader, 'a work never loads a third-party script before consent')
+  assert.equal([...workDetail.matchAll(new RegExp(adSlot.source, 'g'))].length, adsEnabled ? 1 : 0)
+  if (adsEnabled) {
+    assert.match(workDetail, /<aside [^>]*data-placement="verdict"[^>]*><\/aside>\s*<section id="work-verdict"/)
+    assert.match(workDetail, /href="\/privacy#advertising"/)
+    assert.match(privacy, /仅允许首页/)
+    assert.match(privacy, /排雷结论上方/)
+  }
+  const restrictedDetail = await (await response('/works/w-22599')).text()
+  assert.ok(!adSlot.test(restrictedDetail) && !loader.test(restrictedDetail), 'skip adult-marked titles')
   const search = await response('/search?q=yuri', { redirect: 'manual' })
   assert.ok([307, 308].includes(search.status))
   assert.equal(new URL(search.headers.get('location'), base).href, `${base}/works?q=yuri`)
@@ -151,7 +160,9 @@ try {
     assert.ok(!published.has(indexedDomain + path))
     const pendingPage = await response(path)
     assert.equal(pendingPage.status, 200)
-    assert.match(await pendingPage.text(), noIndex)
+    const pendingHtml = await pendingPage.text()
+    assert.match(pendingHtml, noIndex)
+    assert.ok(!adSlot.test(pendingHtml) && !loader.test(pendingHtml), 'skip works without a grade')
   }
   const editionNotes = await (await response('/reading-notes/editions')).text()
   const compare = await (await response('/compare')).text()
@@ -160,7 +171,8 @@ try {
     const page = await (await response(path)).text()
     assert.ok(page.includes('rel="canonical" href="' + indexedDomain + path + '"'))
     assert.doesNotMatch(page, noIndex)
-    assert.doesNotMatch(page, adSlot)
+    assert.doesNotMatch(page, loader)
+    assert.equal(adSlot.test(page), adsEnabled && path === '/works/w-5411', path)
   }
   for (const [id, anchor] of [['5411', 'adachi'], ['29019', 'bloom'], ['23739', 'rose']]) {
     const guide = '/reading-notes/editions#' + anchor

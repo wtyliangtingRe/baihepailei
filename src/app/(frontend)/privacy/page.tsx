@@ -18,10 +18,11 @@ export default function PrivacyPage() {
       </section>
 
       <section className="detail-card" id="advertising">
-        <h2>首页广告与隐私设置</h2>
-        <p>首页的横幅广告由 Adsterra 提供。只有你允许并浏览到广告位附近时，浏览器才会请求广告。如果服务商没有返回广告或加载受阻，首页会提示当前状态。拒绝不影响阅读、搜索和筛选。</p>
+        <h2>横幅广告与隐私设置</h2>
+        <p>首页和部分已评级作品的排雷结论上方可以显示 Adsterra 横幅。你可以拒绝、仅允许首页，或允许首页和作品页。此前只允许首页的选择仍然有效。跳过或拒绝都不影响阅读、搜索和筛选。</p>
+        <p>只有你允许并浏览到广告位附近时，浏览器才会请求广告。如果没有广告或加载受阻，首页会提示当前状态，作品页会收起广告位。为避免正文突然移动，等候超时时，正在阅读的位置会先保留一道花形分隔线，滑远后再收起。</p>
         <p>加载广告时，Adsterra 及其合作方可能接收你的 IP 地址、浏览器和设备信息、本站域名，并使用 Cookie 等技术投放广告、统计展示和识别无效流量。详见 <a href="https://adsterra.com/privacy-policy/">Adsterra 隐私政策</a>和 <a href="https://adsterra.com/cookies/">Cookie 政策</a>。</p>
-        <p>选择保存在当前浏览器中。改为不允许后，本站将停止请求新广告。你可以通过浏览器设置清除已保存的 Cookie 和网站数据。</p>
+        <p>选择保存在当前浏览器中，可随时在这里修改。标签页会记住是否已展示过询问，避免反复打扰。改为不允许后，本站将停止请求新广告。你可以通过浏览器设置清除已保存的 Cookie 和网站数据。</p>
         {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' ? <AdPreferences /> : <p>本站当前未启用广告。</p>}
       </section>
 

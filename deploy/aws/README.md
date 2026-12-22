@@ -59,24 +59,32 @@ For rollback, check out the previous approved website merge commit and repeat
 the build, start, and health-check commands. The bundled snapshot makes the
 application rollback independent from database state.
 
-## Homepage banner
+## Homepage and work banners
 
 Set `NEXT_PUBLIC_ADSTERRA_ENABLED=true` at build time for the approved
 `https://baihepailei.com` origin. Run `docker compose up --detach --build web`
 to apply the change. Set it to `false` and rebuild to disable ads. Keep it
 disabled for development, mirrors and offline exports.
 
-The homepage has one position below the S/A picks. It loads only after consent
-and near the viewport. It uses the supplied 728×90 or 320×50 tag at its
-native size. Other pages do not load ads. A visitor can change their choice at
+The homepage has one position below the S/A picks, using the supplied
+728×90 or 320×50 tag at native size. Eligible graded work pages have one
+320×50 position above the verdict. Skip unrated works and those with adult
+markers. The narrow placement shares the existing unit with small homepages,
+so the provider's placement report combines those views.
+
+Only request a tag on a visible page near its position and within the scope
+the visitor selected. A legacy approval covers the homepage alone. A previous
+refusal covers both positions. Skipping the prompt leaves ads off for that
+scope and suppresses further prompts in the tab. Choices can be changed at
 `/privacy#advertising`. Test with a local stand-in, never with generated ad
 traffic. Follow the [publisher terms](https://adsterra.com/publishers-terms-managed/)
 and use the exact tag issued for this site.
 
 Consent and delivery have separate states. Check the notice after allowing
 the banner with an empty response, a blocked script and a delayed banner.
-After ten seconds, only the notice changes. A late banner replaces the notice
-without another request. The browser observes layout only. For billable
+After ten seconds, the homepage updates its notice and the work page releases
+the reserved space once off screen. A late banner can still render without another request.
+The browser observes layout only. For billable
 impressions, use the publisher report.
 
 The Google account meta tag and `/ads.txt` entry remain for verification.
