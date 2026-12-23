@@ -37,7 +37,7 @@ function Banner({ workId }: { workId?: string }) {
     // occupied by the banner, without inspecting the cross-origin frame.
     function measure(container: HTMLElement) {
       const shown = current && container.clientHeight >= current.height
-      // When the verdict is in view, keep the reader's line steady at the
+      // When the work details are in view, keep the reader's line steady at the
       // timeout. Reclaim the space off screen, without re-opening an empty slot.
       const next = shown ? 'shown' : pending
       const hold = workId && near && next === 'empty'
@@ -50,7 +50,7 @@ function Banner({ workId }: { workId?: string }) {
       if (current && width >= current.width) return measure(container)
       const unit = !near || width < mobile.width || document.hidden
         ? undefined
-        : !workId && width >= desktop.width ? desktop : mobile
+        : width >= desktop.width ? desktop : mobile
       window.clearTimeout(timer)
       current = unit
       container.replaceChildren()

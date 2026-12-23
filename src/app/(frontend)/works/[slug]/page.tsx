@@ -247,6 +247,10 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
         {references.length > 0 && <a href="#work-sources">查看来源</a>}
       </nav>
 
+      {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && canShowVerdictBanner(work) && (
+        <DisplayAd workId={work.workId} />
+      )}
+
       <section id="work-info" className="detail-card release-title-alias-card" aria-label="译名与别名">
         <p className="eyebrow">名称资料</p>
         <h2>译名与别名</h2>
@@ -303,10 +307,6 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
         <h2>{work.summary.kind === 'identity_summary' ? '作品识别信息' : '简短介绍'}</h2>
         <p className="release-source-summary">{work.summary.text}{referenceMarks([work.summary.sourceUrl])}</p>
       </section>}
-
-      {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && canShowVerdictBanner(work) && (
-        <DisplayAd workId={work.workId} />
-      )}
 
       <section id="work-verdict" className="detail-card release-conclusion-card">
         <div className="release-section-heading release-section-heading-top">

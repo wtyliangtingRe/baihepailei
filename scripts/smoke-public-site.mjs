@@ -129,10 +129,10 @@ try {
   assert.doesNotMatch(workDetail, loader, 'a work never loads a third-party script before consent')
   assert.equal([...workDetail.matchAll(new RegExp(adSlot.source, 'g'))].length, adsEnabled ? 1 : 0)
   if (adsEnabled) {
-    assert.match(workDetail, /<aside [^>]*data-placement="verdict"[^>]*><\/aside>\s*<section id="work-verdict"/)
+    assert.match(workDetail, /<nav class="work-section-nav"[^>]*>.*?<\/nav>\s*<aside [^>]*data-placement="verdict"[^>]*><\/aside>\s*<section id="work-info"/s)
     assert.match(workDetail, /href="\/privacy#advertising"/)
     assert.match(privacy, /仅允许首页/)
-    assert.match(privacy, /排雷结论上方/)
+    assert.match(privacy, /目录和「名称资料」之间/)
   }
   const restrictedDetail = await (await response('/works/w-22599')).text()
   assert.ok(!adSlot.test(restrictedDetail) && !loader.test(restrictedDetail), 'skip adult-marked titles')

@@ -66,11 +66,11 @@ Set `NEXT_PUBLIC_ADSTERRA_ENABLED=true` at build time for the approved
 to apply the change. Set it to `false` and rebuild to disable ads. Keep it
 disabled for development, mirrors and offline exports.
 
-The homepage has one position below the S/A picks, using the supplied
-728×90 or 320×50 tag at native size. Eligible graded work pages have one
-320×50 position above the verdict. Skip unrated works and those with adult
-markers. The narrow placement shares the existing unit with small homepages,
-so the provider's placement report combines those views.
+The homepage has one position below the S/A picks. Eligible graded work
+pages have one position between the section navigation and the title details.
+Skip unrated works and those with adult markers. Both pages use the supplied
+728×90 or 320×50 tag at native size according to available space, so each
+unit's report combines homepage and work page views.
 
 Only request a tag on a visible page near its position and within the scope
 the visitor selected. One first-visit notice sits at the bottom of the screen,
