@@ -120,7 +120,21 @@ test('every reviewed source identity resolves to a visible grade at least as con
     grades[expected.grade]++
   }
   const pending = getPublicWorkList({ collection: 'discovery', status: 'not_assessed', limit: 5 })
-  assert.equal(pending.total + discoveryReviews.length, getPublicWorkList({ collection: 'discovery', limit: 1 }).total)
+  // An intake alias can inherit an existing catalog assessment. Count each
+  // visible edition once, even if both source records have their own review.
+  const ratedIds = new Set(discoveryReviews.map(row => getPublicWorkById(row.workId).workId))
+  for (const row of catalog.values()) {
+    if (row.rating.grade || covered.has(row.workId)) ratedIds.add(getPublicWorkById(row.workId).workId)
+  }
+  const discoveryIds = new Set()
+  for (const row of readRows('data/public-release/tag-discovery/works.jsonl')) {
+    const work = getPublicWorkById(row.workId)
+    assert.equal(work.collection, 'discovery', row.workId)
+    assert.equal(Boolean(work.rating.grade), ratedIds.has(work.workId), row.workId)
+    discoveryIds.add(work.workId)
+  }
+  assert.equal(discoveryIds.size, getPublicWorkList({ collection: 'discovery', limit: 1 }).total)
+  assert.equal(pending.total, [...discoveryIds].filter(id => !ratedIds.has(id)).length)
   assert.ok(pending.items.every(work => !work.rating.grade && !work.rating.decidingSource))
   assert.equal(getPublicReleaseManifest().counts.ratedWorks, manifest.ratedSourceRecords - manifest.newlyRatedSourceRecords + effectiveNewlyRated + newlyListed.length + allCollectionReviews.length)
   assert.deepEqual(JSON.parse(JSON.stringify(getPublicReleaseManifest().gradeCounts)), grades)
