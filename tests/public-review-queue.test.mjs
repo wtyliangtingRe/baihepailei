@@ -20,6 +20,22 @@ test('an imported OVA and its earlier record share one searchable edition', () =
   assert.notEqual(api.getPublicWorkById('24955').workId, original.workId)
 })
 
+test('a translation shared by arts and discovery stays in both collections with one rating', () => {
+  const book = api.getPublicWorkById('70000')
+  assert.equal(book.collection, 'arts')
+  assert.equal(api.getPublicWorkById('67138').workId, book.workId)
+  assert.equal(all.filter(work => ['70000', '67138'].includes(work.workId)).length, 1)
+  assert.ok(book.rating.grade)
+  for (const collection of ['arts', 'discovery']) {
+    for (const query of ['鱷魚手記', 'ある鰐の手記', '67138']) {
+      const result = api.getPublicWorkList({ collection, query })
+      assert.equal(result.total, 1)
+      assert.equal(result.items[0].workId, book.workId)
+      assert.equal(list({ collection, query }).total, 0)
+    }
+  }
+})
+
 test('the queue contains every visible ungraded work once, following the saved order across pages', () => {
   const pending = new Set(all.filter(work => !work.rating.grade).map(work => work.workId))
   const { order } = JSON.parse(readFileSync('data/public-release/review-order/order.json', 'utf8'))
@@ -39,7 +55,7 @@ test('the queue contains every visible ungraded work once, following the saved o
 })
 
 test('edition and collection filters preserve the global rank', () => {
-  const works = all.filter(work => work.collection === 'arts')
+  const works = all.filter(work => work.collection === 'arts' || work.collections?.includes('arts'))
   assert.ok(works.some(work => work.media.type === 'musical'))
   assert.ok(works.some(work => work.media.type === 'television'))
   for (const work of works) assert.ok(work.sources.some(source => source.url === work.summary?.sourceUrl))

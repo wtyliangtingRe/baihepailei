@@ -122,14 +122,14 @@ test('every reviewed source identity resolves to a visible grade at least as con
   const pending = getPublicWorkList({ collection: 'discovery', status: 'not_assessed', limit: 5 })
   // An intake alias can inherit an existing catalog assessment. Count each
   // visible edition once, even if both source records have their own review.
-  const ratedIds = new Set(discoveryReviews.map(row => getPublicWorkById(row.workId).workId))
+  const ratedIds = new Set(allCollectionReviews.map(row => getPublicWorkById(row.workId).workId))
   for (const row of catalog.values()) {
     if (row.rating.grade || covered.has(row.workId)) ratedIds.add(getPublicWorkById(row.workId).workId)
   }
   const discoveryIds = new Set()
   for (const row of readRows('data/public-release/tag-discovery/works.jsonl')) {
     const work = getPublicWorkById(row.workId)
-    assert.equal(work.collection, 'discovery', row.workId)
+    assert.ok(work.collection === 'discovery' || work.collections?.includes('discovery'), row.workId)
     assert.equal(Boolean(work.rating.grade), ratedIds.has(work.workId), row.workId)
     discoveryIds.add(work.workId)
   }

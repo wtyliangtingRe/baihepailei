@@ -95,9 +95,13 @@ export type PublicWorkRating = {
   uncertaintyKind?: 'evidence_insufficient'
 }
 
+type PublicCollection = 'discovery' | 'arts'
+
 export type PublicWorkRecord = {
   schemaVersion: 'baihepailei-public-work-view-v2'
-  collection?: 'discovery' | 'arts'
+  collection?: PublicCollection
+  /** All memberships for a reviewed edition shared by more than one collection. */
+  collections?: PublicCollection[]
   reviewPriority?: { rank: number; reason?: PriorityReason }
   workId: string
   title: string
@@ -1076,9 +1080,10 @@ function loadRelease(): PublicReleaseCache {
         throw new Error(`Invalid collection equivalence group ${group.groupId}`)
       }
       const joined = mergeRecordGroup(members, ordinals, titleEvidenceByWorkId, group.resolvedMedia, group.primaryWorkId)
-      const collections = new Set(members.flatMap(work => work.collection ? [work.collection] : []))
-      if (collections.size > 1) throw new Error(`Conflicting collection memberships in ${group.groupId}`)
-      joined.collection = [...collections][0]
+      const collections = [...new Set(members.flatMap(work => work.collections ?? (work.collection ? [work.collection] : [])))]
+      // Keep the primary edition's provenance and make its aliases searchable in each intake.
+      joined.collection ??= collections[0]
+      if (collections.length > 1) joined.collections = collections
       joined.catalogIdentifiers = [...new Map(members.flatMap(work => work.catalogIdentifiers || [])
         .map(id => [id.siteId, id])).values()]
       const memberIds = members.flatMap(work => merged.memberIdsByPrimary.get(work.workId)!)
@@ -1201,6 +1206,10 @@ export function getPublicRecentWorks({ includeCatalogOnly = false } = {}) {
     }))
 }
 
+function belongsToCollection(record: PublicWorkRecord, collection: PublicCollection) {
+  return record.collection === collection || Boolean(record.collections?.includes(collection))
+}
+
 export function getPublicWorkList(input: {
   collection?: string
   queue?: string
@@ -1229,7 +1238,7 @@ export function getPublicWorkList(input: {
   const decidingSource = input.source === 'official' || input.source === 'community' ? input.source : ''
   const matched = source.filter((record) => {
     if (priority && record.rating.grade) return false
-    if ((input.collection === 'discovery' || input.collection === 'arts') && record.collection !== input.collection) return false
+    if ((input.collection === 'discovery' || input.collection === 'arts') && !belongsToCollection(record, input.collection)) return false
     if (decidingSource && record.rating.decidingSource !== decidingSource) return false
     if (grade && record.rating.grade !== grade) return false
     if (status && record.rating.state !== status) return false
@@ -1238,7 +1247,7 @@ export function getPublicWorkList(input: {
     const memberIds = cache.memberIdsByPrimary.get(record.workId) || [record.workId]
     const haystack = [
       record.title,
-      ...(record.collection === 'discovery' ? record.sources.filter(source => source.tier === 'catalog').map(source => source.title) : []),
+      ...(belongsToCollection(record, 'discovery') ? record.sources.filter(source => source.tier === 'catalog').map(source => source.title) : []),
       ...record.aliases,
       ...record.localizedTitles.flatMap((title) => [title.title, title.language || '', title.region || '']),
       ...record.creators.flatMap((credit) => [credit.name, credit.role]),
