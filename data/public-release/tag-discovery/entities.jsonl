@@ -32,7 +32,7 @@
 {"creatorId":"5000031","kind":"person","name":"Sowol","names":["Sowol"],"authorityUrl":"https://mangadex.org/author/2ace3b40-b80d-4239-b9f4-afe9bf627fdb","identityBasis":"external_id"}
 {"creatorId":"5000032","kind":"person","name":"matoba","names":["matoba"],"authorityUrl":"https://bgm.tv/person/8675","identityBasis":"external_id"}
 {"creatorId":"5000033","kind":"person","name":"matoba","names":["matoba"],"authorityUrl":"https://mangadex.org/author/79879741-e966-44c8-9baa-da7a59f8e9b8","identityBasis":"external_id"}
-{"creatorId":"5000034","kind":"person","name":"一迅社","names":["一迅社"],"authorityUrl":"https://bgm.tv/person/7097","identityBasis":"external_id"}
+{"creatorId":"5000034","kind":"organization","name":"一迅社","names":["一迅社"],"authorityUrl":"https://bgm.tv/person/7097","identityBasis":"external_id","canonicalCreatorId":"1002019"}
 {"creatorId":"5000035","kind":"person","name":"皐月陽龍","names":["皐月陽龍"],"authorityUrl":"https://bgm.tv/person/100406","identityBasis":"external_id"}
 {"creatorId":"5000036","kind":"person","name":"Shiori Tani","names":["Shiori Tani"],"authorityUrl":"https://mangadex.org/author/5c9b89f5-bf12-4102-a534-933176db3697","identityBasis":"external_id"}
 {"creatorId":"5000037","kind":"person","name":"Takushi Koide","names":["Takushi Koide"],"authorityUrl":"https://mangadex.org/author/e135a491-c54f-4558-a1d7-a769176b5304","identityBasis":"external_id"}
@@ -67,7 +67,7 @@
 {"creatorId":"5000066","kind":"organization","name":"Morningstar Rush","names":["Morningstar Rush"],"authorityUrl":"https://vndb.org/p603","identityBasis":"external_id"}
 {"creatorId":"5000067","kind":"person","name":"イシグロキョウヘイ","names":["イシグロキョウヘイ"],"authorityUrl":"https://bgm.tv/person/14365","identityBasis":"external_id"}
 {"creatorId":"5000068","kind":"organization","name":"コーエーテクモウェーブ","names":["コーエーテクモウェーブ"],"authorityUrl":"https://bgm.tv/person/5769","identityBasis":"external_id"}
-{"creatorId":"5000069","kind":"person","name":"KADOKAWA","names":["KADOKAWA"],"authorityUrl":"https://bgm.tv/person/19306","identityBasis":"external_id"}
+{"creatorId":"5000069","kind":"organization","name":"KADOKAWA","names":["KADOKAWA"],"authorityUrl":"https://bgm.tv/person/19306","identityBasis":"external_id","canonicalCreatorId":"1001996"}
 {"creatorId":"5000070","kind":"person","name":"言葉遊戯","names":["言葉遊戯"],"authorityUrl":"https://bgm.tv/person/14574","identityBasis":"external_id"}
 {"creatorId":"5000071","kind":"organization","name":"nyaatrap","names":["nyaatrap"],"authorityUrl":"https://bgm.tv/person/14679","identityBasis":"external_id"}
 {"creatorId":"5000072","kind":"person","name":"宮崎夏次系","names":["宮崎夏次系"],"authorityUrl":"https://bgm.tv/person/19387","identityBasis":"external_id"}
@@ -89,7 +89,7 @@
 {"creatorId":"5000088","kind":"person","name":"松居大悟","names":["松居大悟"],"authorityUrl":"https://bgm.tv/person/25673","identityBasis":"external_id"}
 {"creatorId":"5000089","kind":"organization","name":"eRONDO","names":["eRONDO"],"authorityUrl":"https://bgm.tv/person/64996","identityBasis":"external_id"}
 {"creatorId":"5000090","kind":"person","name":"WendyBell","names":["WendyBell"],"authorityUrl":"https://bgm.tv/person/25760","identityBasis":"external_id"}
-{"creatorId":"5000091","kind":"person","name":"新書館","names":["新書館"],"authorityUrl":"https://bgm.tv/person/7658","identityBasis":"external_id"}
+{"creatorId":"5000091","kind":"organization","name":"新書館","names":["新書館"],"authorityUrl":"https://bgm.tv/person/7658","identityBasis":"external_id","canonicalCreatorId":"1002012"}
 {"creatorId":"5000092","kind":"person","name":"丸居まる","names":["丸居まる"],"authorityUrl":"https://bgm.tv/person/32027","identityBasis":"external_id"}
 {"creatorId":"5000093","kind":"person","name":"蒼木雅彦","names":["蒼木雅彦"],"authorityUrl":"https://bgm.tv/person/18521","identityBasis":"external_id"}
 {"creatorId":"5000094","kind":"organization","name":"メディアックス","names":["メディアックス"],"authorityUrl":"https://bgm.tv/person/2377","identityBasis":"external_id"}
@@ -134,16 +134,16 @@
 {"creatorId":"5000133","kind":"person","name":"ぼるぴっか","names":["ぼるぴっか"],"authorityUrl":"https://bgm.tv/person/29502","identityBasis":"external_id"}
 {"creatorId":"5000134","kind":"person","name":"モリコロス","names":["モリコロス"],"authorityUrl":"https://bgm.tv/person/25669","identityBasis":"external_id"}
 {"creatorId":"5000135","kind":"person","name":"むっく","names":["むっく"],"authorityUrl":"https://bgm.tv/person/25717","identityBasis":"external_id"}
-{"creatorId":"5000136","kind":"person","name":"久保書店","names":["久保書店"],"authorityUrl":"https://bgm.tv/person/20010","identityBasis":"external_id"}
+{"creatorId":"5000136","kind":"organization","name":"久保書店","names":["久保書店"],"authorityUrl":"https://bgm.tv/person/20010","identityBasis":"external_id"}
 {"creatorId":"5000137","kind":"person","name":"アサイ","names":["アサイ"],"authorityUrl":"https://bgm.tv/person/25797","identityBasis":"external_id"}
 {"creatorId":"5000138","kind":"person","name":"花野リサ","names":["花野リサ"],"authorityUrl":"https://bgm.tv/person/23838","identityBasis":"external_id"}
-{"creatorId":"5000139","kind":"person","name":"祥伝社","names":["祥伝社"],"authorityUrl":"https://bgm.tv/person/8589","identityBasis":"external_id"}
+{"creatorId":"5000139","kind":"organization","name":"祥伝社","names":["祥伝社"],"authorityUrl":"https://bgm.tv/person/8589","identityBasis":"external_id","canonicalCreatorId":"1002066"}
 {"creatorId":"5000140","kind":"person","name":"きたうみつな","names":["きたうみつな"],"authorityUrl":"https://bgm.tv/person/19190","identityBasis":"external_id"}
 {"creatorId":"5000141","kind":"person","name":"あやね","names":["あやね"],"authorityUrl":"https://bgm.tv/person/26923","identityBasis":"external_id"}
 {"creatorId":"5000142","kind":"person","name":"危天行","names":["危天行"],"authorityUrl":"https://bgm.tv/person/46021","identityBasis":"external_id"}
 {"creatorId":"5000143","kind":"organization","name":"文苑堂","names":["文苑堂"],"authorityUrl":"https://bgm.tv/person/26145","identityBasis":"external_id"}
 {"creatorId":"5000144","kind":"person","name":"しおこんぶ","names":["しおこんぶ"],"authorityUrl":"https://bgm.tv/person/31826","identityBasis":"external_id"}
-{"creatorId":"5000145","kind":"person","name":"司書房","names":["司書房"],"authorityUrl":"https://bgm.tv/person/20009","identityBasis":"external_id"}
+{"creatorId":"5000145","kind":"organization","name":"司書房","names":["司書房"],"authorityUrl":"https://bgm.tv/person/20009","identityBasis":"external_id"}
 {"creatorId":"5000146","kind":"person","name":"琴吹かづき","names":["琴吹かづき"],"authorityUrl":"https://bgm.tv/person/27260","identityBasis":"external_id"}
 {"creatorId":"5000147","kind":"organization","name":"DOLCE","names":["DOLCE"],"authorityUrl":"https://bgm.tv/person/33188","identityBasis":"external_id"}
 {"creatorId":"5000148","kind":"person","name":"雷火剣","names":["雷火剣"],"authorityUrl":"https://bgm.tv/person/2208","identityBasis":"external_id"}
@@ -249,11 +249,11 @@
 {"creatorId":"5000248","kind":"person","name":"ブシロード","names":["ブシロード"],"authorityUrl":"https://bgm.tv/person/10556","identityBasis":"external_id"}
 {"creatorId":"5000249","kind":"person","name":"みら","names":["みら"],"authorityUrl":"https://bgm.tv/person/36645","identityBasis":"external_id"}
 {"creatorId":"5000250","kind":"person","name":"OTOSAMA","names":["OTOSAMA"],"authorityUrl":"https://bgm.tv/person/71295","identityBasis":"external_id"}
-{"creatorId":"5000251","kind":"person","name":"早川書房","names":["早川書房"],"authorityUrl":"https://bgm.tv/person/8297","identityBasis":"external_id"}
+{"creatorId":"5000251","kind":"organization","name":"早川書房","names":["早川書房"],"authorityUrl":"https://bgm.tv/person/8297","identityBasis":"external_id","canonicalCreatorId":"1002043"}
 {"creatorId":"5000252","kind":"organization","name":"サイエンスSARU","names":["サイエンスSARU"],"authorityUrl":"https://bgm.tv/person/26100","identityBasis":"external_id"}
-{"creatorId":"5000253","kind":"person","name":"SBクリエイティブ","names":["SBクリエイティブ"],"authorityUrl":"https://bgm.tv/person/6991","identityBasis":"external_id"}
+{"creatorId":"5000253","kind":"organization","name":"SBクリエイティブ","names":["SBクリエイティブ"],"authorityUrl":"https://bgm.tv/person/6991","identityBasis":"external_id","canonicalCreatorId":"1002022"}
 {"creatorId":"5000254","kind":"person","name":"白鳥士郎","names":["白鳥士郎"],"authorityUrl":"https://bgm.tv/person/8473","identityBasis":"external_id"}
-{"creatorId":"5000255","kind":"person","name":"大洋図書","names":["大洋図書"],"authorityUrl":"https://bgm.tv/person/15576","identityBasis":"external_id"}
+{"creatorId":"5000255","kind":"organization","name":"大洋図書","names":["大洋図書"],"authorityUrl":"https://bgm.tv/person/15576","identityBasis":"external_id","canonicalCreatorId":"1002032"}
 {"creatorId":"5000256","kind":"person","name":"印度カリー","names":["印度カリー"],"authorityUrl":"https://bgm.tv/person/48928","identityBasis":"external_id"}
 {"creatorId":"5000257","kind":"organization","name":"Mobius Digital","names":["Mobius Digital"],"authorityUrl":"https://bgm.tv/person/38852","identityBasis":"external_id"}
 {"creatorId":"5000258","kind":"person","name":"羽田遼亮","names":["羽田遼亮"],"authorityUrl":"https://bgm.tv/person/43600","identityBasis":"external_id"}
@@ -336,7 +336,7 @@
 {"creatorId":"5000335","kind":"person","name":"古野まほろ","names":["古野まほろ"],"authorityUrl":"https://bgm.tv/person/39050","identityBasis":"external_id"}
 {"creatorId":"5000336","kind":"person","name":"柾木政宗","names":["柾木政宗"],"authorityUrl":"https://bgm.tv/person/39194","identityBasis":"external_id"}
 {"creatorId":"5000337","kind":"person","name":"おかざき登","names":["おかざき登"],"authorityUrl":"https://bgm.tv/person/15360","identityBasis":"external_id"}
-{"creatorId":"5000338","kind":"person","name":"エムディエヌコーポレーション","names":["エムディエヌコーポレーション"],"authorityUrl":"https://bgm.tv/person/30319","identityBasis":"external_id"}
+{"creatorId":"5000338","kind":"organization","name":"エムディエヌコーポレーション","names":["エムディエヌコーポレーション"],"authorityUrl":"https://bgm.tv/person/30319","identityBasis":"external_id"}
 {"creatorId":"5000339","kind":"person","name":"歌麿","names":["歌麿"],"authorityUrl":"https://bgm.tv/person/37863","identityBasis":"external_id"}
 {"creatorId":"5000340","kind":"person","name":"かとろく","names":["かとろく"],"authorityUrl":"https://bgm.tv/person/30988","identityBasis":"external_id"}
 {"creatorId":"5000341","kind":"person","name":"辻島もと","names":["辻島もと"],"authorityUrl":"https://bgm.tv/person/50796","identityBasis":"external_id"}
@@ -371,7 +371,7 @@
 {"creatorId":"5000370","kind":"person","name":"原崎","names":["原崎"],"authorityUrl":"https://bgm.tv/person/46351","identityBasis":"external_id"}
 {"creatorId":"5000371","kind":"person","name":"ヒロ","names":["ヒロ"],"authorityUrl":"https://bgm.tv/person/54785","identityBasis":"external_id"}
 {"creatorId":"5000372","kind":"person","name":"RED-ZONE","names":["RED-ZONE"],"authorityUrl":"https://bgm.tv/person/15165","identityBasis":"external_id"}
-{"creatorId":"5000373","kind":"person","name":"トゥーヴァージンズ","names":["トゥーヴァージンズ"],"authorityUrl":"https://bgm.tv/person/55588","identityBasis":"external_id"}
+{"creatorId":"5000373","kind":"organization","name":"トゥーヴァージンズ","names":["トゥーヴァージンズ"],"authorityUrl":"https://bgm.tv/person/55588","identityBasis":"external_id"}
 {"creatorId":"5000374","kind":"organization","name":"羊城晚报出版社","names":["羊城晚报出版社"],"authorityUrl":"https://bgm.tv/person/51701","identityBasis":"external_id"}
 {"creatorId":"5000375","kind":"person","name":"言炎","names":["言炎"],"authorityUrl":"https://bgm.tv/person/59118","identityBasis":"external_id"}
 {"creatorId":"5000376","kind":"person","name":"晴のちsakana","names":["晴のちsakana"],"authorityUrl":"https://bgm.tv/person/106731","identityBasis":"external_id"}
@@ -428,7 +428,7 @@
 {"creatorId":"5000427","kind":"person","name":"ヨシアキ","names":["ヨシアキ"],"authorityUrl":"https://bgm.tv/person/56522","identityBasis":"external_id"}
 {"creatorId":"5000428","kind":"person","name":"佐藤まひろ","names":["佐藤まひろ"],"authorityUrl":"https://bgm.tv/person/17510","identityBasis":"external_id"}
 {"creatorId":"5000429","kind":"person","name":"稲下竹刀","names":["稲下竹刀"],"authorityUrl":"https://bgm.tv/person/60418","identityBasis":"external_id"}
-{"creatorId":"5000430","kind":"person","name":"臉譜出版","names":["臉譜出版"],"authorityUrl":"https://bgm.tv/person/56959","identityBasis":"external_id"}
+{"creatorId":"5000430","kind":"organization","name":"臉譜出版","names":["臉譜出版"],"authorityUrl":"https://bgm.tv/person/56959","identityBasis":"external_id"}
 {"creatorId":"5000431","kind":"person","name":"rebecca sullivan","names":["rebecca sullivan"],"authorityUrl":"https://mangadex.org/author/6b495f1b-d336-45a8-9a87-16fa588446d3","identityBasis":"external_id"}
 {"creatorId":"5000432","kind":"person","name":"TIKKLIL","names":["TIKKLIL"],"authorityUrl":"https://mangadex.org/author/01cef365-f857-4482-acf4-7b37ee6ebaeb","identityBasis":"external_id"}
 {"creatorId":"5000433","kind":"person","name":"前田俊夫","names":["前田俊夫"],"authorityUrl":"https://bgm.tv/person/2173","identityBasis":"external_id"}
@@ -462,7 +462,7 @@
 {"creatorId":"5000461","kind":"organization","name":"Dr.Opah","names":["Dr.Opah"],"authorityUrl":"https://bgm.tv/person/65869","identityBasis":"external_id"}
 {"creatorId":"5000462","kind":"person","name":"羊廷牧","names":["羊廷牧"],"authorityUrl":"https://bgm.tv/person/28321","identityBasis":"external_id"}
 {"creatorId":"5000463","kind":"person","name":"風呂川ツカサ","names":["風呂川ツカサ"],"authorityUrl":"https://bgm.tv/person/66620","identityBasis":"external_id"}
-{"creatorId":"5000464","kind":"person","name":"BookBase","names":["BookBase"],"authorityUrl":"https://bgm.tv/person/68521","identityBasis":"external_id"}
+{"creatorId":"5000464","kind":"organization","name":"BookBase","names":["BookBase"],"authorityUrl":"https://bgm.tv/person/68521","identityBasis":"external_id"}
 {"creatorId":"5000465","kind":"person","name":"月下カグヤ","names":["月下カグヤ"],"authorityUrl":"https://bgm.tv/person/44049","identityBasis":"external_id"}
 {"creatorId":"5000466","kind":"person","name":"イシコ","names":["イシコ"],"authorityUrl":"https://bgm.tv/person/66758","identityBasis":"external_id"}
 {"creatorId":"5000467","kind":"person","name":"天野茶玖","names":["天野茶玖"],"authorityUrl":"https://bgm.tv/person/66874","identityBasis":"external_id"}
@@ -536,7 +536,7 @@
 {"creatorId":"5000535","kind":"person","name":"銀ねづ","names":["銀ねづ"],"authorityUrl":"https://bgm.tv/person/59343","identityBasis":"external_id"}
 {"creatorId":"5000536","kind":"person","name":"皮筋","names":["皮筋"],"authorityUrl":"https://mangadex.org/author/80a87dbe-b395-441d-b571-2e1534292a34","identityBasis":"external_id"}
 {"creatorId":"5000537","kind":"person","name":"rubberband","names":["rubberband"],"authorityUrl":"https://mangadex.org/author/d53184c5-7a20-463e-8ca8-4b2680d36762","identityBasis":"external_id"}
-{"creatorId":"5000538","kind":"person","name":"河出書房新社","names":["河出書房新社"],"authorityUrl":"https://bgm.tv/person/49732","identityBasis":"external_id"}
+{"creatorId":"5000538","kind":"organization","name":"河出書房新社","names":["河出書房新社"],"authorityUrl":"https://bgm.tv/person/49732","identityBasis":"external_id","canonicalCreatorId":"1002061"}
 {"creatorId":"5000539","kind":"organization","name":"Love Every Soul Studio","names":["Love Every Soul Studio"],"authorityUrl":"https://vndb.org/p28563","identityBasis":"external_id"}
 {"creatorId":"5000540","kind":"person","name":"出雲大吉","names":["出雲大吉"],"authorityUrl":"https://bgm.tv/person/74597","identityBasis":"external_id"}
 {"creatorId":"5000541","kind":"person","name":"北川朋哉","names":["北川朋哉"],"authorityUrl":"https://bgm.tv/person/27925","identityBasis":"external_id"}
@@ -556,7 +556,7 @@
 {"creatorId":"5000555","kind":"person","name":"スタジオ春となり","names":["スタジオ春となり"],"authorityUrl":"https://bgm.tv/person/68321","identityBasis":"external_id"}
 {"creatorId":"5000556","kind":"organization","name":"アクセスゲームズ","names":["アクセスゲームズ"],"authorityUrl":"https://bgm.tv/person/9824","identityBasis":"external_id"}
 {"creatorId":"5000557","kind":"organization","name":"可味玩KawayiPlay","names":["可味玩KawayiPlay"],"authorityUrl":"https://bgm.tv/person/94929","identityBasis":"external_id"}
-{"creatorId":"5000558","kind":"person","name":"四川文艺出版社","names":["四川文艺出版社"],"authorityUrl":"https://bgm.tv/person/92275","identityBasis":"external_id"}
+{"creatorId":"5000558","kind":"organization","name":"四川文艺出版社","names":["四川文艺出版社"],"authorityUrl":"https://bgm.tv/person/92275","identityBasis":"external_id","canonicalCreatorId":"1013509"}
 {"creatorId":"5000559","kind":"organization","name":"Baamurin","names":["Baamurin"],"authorityUrl":"https://vndb.org/p29955","identityBasis":"external_id"}
 {"creatorId":"5000560","kind":"organization","name":"ten†cross","names":["ten†cross"],"authorityUrl":"https://bgm.tv/person/31058","identityBasis":"external_id"}
 {"creatorId":"5000561","kind":"person","name":"ナガイシンペイ","names":["ナガイシンペイ"],"authorityUrl":"https://bgm.tv/person/36035","identityBasis":"external_id"}
@@ -5021,3 +5021,54 @@
 {"creatorId":"5005020","kind":"person","name":"ルシヴィオ","names":["ルシヴィオ"],"identityBasis":"name_only"}
 {"creatorId":"5005021","kind":"person","name":"しいはらりゅう","names":["しいはらりゅう"],"identityBasis":"name_only"}
 {"creatorId":"5005022","kind":"person","name":"ちょきんぎょ。","names":["ちょきんぎょ。"],"identityBasis":"name_only"}
+{"creatorId":"5005023","kind":"organization","name":"どろっぷドロップス","names":["どろっぷドロップス"],"identityBasis":"name_only"}
+{"creatorId":"5005024","kind":"person","name":"るなツー","names":["るなツー"],"identityBasis":"name_only"}
+{"creatorId":"5005025","kind":"person","name":"荒木風羽","names":["荒木風羽"],"identityBasis":"name_only"}
+{"creatorId":"5005026","kind":"person","name":"加藤夕清","names":["加藤夕清"],"identityBasis":"name_only"}
+{"creatorId":"5005027","kind":"person","name":"白雪しおん","names":["白雪しおん"],"identityBasis":"name_only"}
+{"creatorId":"5005028","kind":"person","name":"桜みさき","names":["桜みさき"],"identityBasis":"name_only"}
+{"creatorId":"5005029","kind":"person","name":"kodomo兎","names":["kodomo兎"],"identityBasis":"name_only"}
+{"creatorId":"5005030","kind":"person","name":"林 哲也","names":["林 哲也"],"identityBasis":"name_only"}
+{"creatorId":"5005031","kind":"person","name":"風晴流花","names":["風晴流花"],"identityBasis":"name_only"}
+{"creatorId":"5005032","kind":"person","name":"桜宮姫乃","names":["桜宮姫乃"],"identityBasis":"name_only"}
+{"creatorId":"5005033","kind":"person","name":"こずえあかり","names":["こずえあかり"],"identityBasis":"name_only"}
+{"creatorId":"5005034","kind":"person","name":"紫月秋夜","names":["紫月秋夜"],"identityBasis":"name_only"}
+{"creatorId":"5005035","kind":"person","name":"もじゃ毛","names":["もじゃ毛"],"identityBasis":"name_only"}
+{"creatorId":"5005036","kind":"person","name":"森山マイカ","names":["森山マイカ"],"identityBasis":"name_only"}
+{"creatorId":"5005037","kind":"person","name":"大和テクノ","names":["大和テクノ"],"identityBasis":"name_only"}
+{"creatorId":"5005038","kind":"person","name":"伊瀬ネキセ","names":["伊瀬ネキセ"],"identityBasis":"name_only"}
+{"creatorId":"5005039","kind":"person","name":"斧名田マニマニ","names":["斧名田マニマニ"],"identityBasis":"name_only"}
+{"creatorId":"5005040","kind":"person","name":"慶野由志","names":["慶野由志"],"identityBasis":"name_only"}
+{"creatorId":"5005041","kind":"organization","name":"StoryWorks","names":["StoryWorks"],"identityBasis":"name_only"}
+{"creatorId":"5005042","kind":"person","name":"苏笑北","names":["苏笑北"],"identityBasis":"name_only"}
+{"creatorId":"5005043","kind":"person","name":"litteF","names":["litteF"],"identityBasis":"name_only"}
+{"creatorId":"5005044","kind":"person","name":"镜夜优","names":["镜夜优"],"identityBasis":"name_only"}
+{"creatorId":"5005045","kind":"person","name":"木公子","names":["木公子"],"identityBasis":"name_only"}
+{"creatorId":"5005046","kind":"person","name":"uki","names":["uki"],"identityBasis":"name_only"}
+{"creatorId":"5005047","kind":"person","name":"成田空子","names":["成田空子"],"identityBasis":"name_only"}
+{"creatorId":"5005048","kind":"person","name":"Ss侍","names":["Ss侍"],"identityBasis":"name_only"}
+{"creatorId":"5005049","kind":"person","name":".suke","names":[".suke"],"identityBasis":"name_only"}
+{"creatorId":"5005050","kind":"person","name":"かみやまねき","names":["かみやまねき"],"identityBasis":"name_only"}
+{"creatorId":"5005051","kind":"person","name":"shachi","names":["shachi"],"identityBasis":"name_only"}
+{"creatorId":"5005052","kind":"person","name":"那鸡先生","names":["那鸡先生"],"identityBasis":"name_only"}
+{"creatorId":"5005053","kind":"person","name":"忍野佐輔","names":["忍野佐輔"],"identityBasis":"name_only"}
+{"creatorId":"5005054","kind":"person","name":"大熊まい","names":["大熊まい"],"identityBasis":"name_only"}
+{"creatorId":"5005055","kind":"person","name":"nyanya","names":["nyanya"],"identityBasis":"name_only"}
+{"creatorId":"5005056","kind":"person","name":"黒喪ぐら","names":["黒喪ぐら"],"identityBasis":"name_only"}
+{"creatorId":"5005057","kind":"person","name":"タイダ菊彦","names":["タイダ菊彦"],"identityBasis":"name_only"}
+{"creatorId":"5005058","kind":"person","name":"川上未映子","names":["川上未映子"],"identityBasis":"name_only"}
+{"creatorId":"5005059","kind":"person","name":"キャスリーン ケント","names":["キャスリーン ケント"],"identityBasis":"name_only"}
+{"creatorId":"5005060","kind":"person","name":"府川由美恵","names":["府川由美恵"],"identityBasis":"name_only"}
+{"creatorId":"5005061","kind":"organization","name":"フレーベル館","names":["フレーベル館"],"identityBasis":"name_only"}
+{"creatorId":"5005062","kind":"person","name":"村上雅郁","names":["村上雅郁"],"identityBasis":"name_only"}
+{"creatorId":"5005063","kind":"person","name":"カシワイ","names":["カシワイ"],"identityBasis":"name_only"}
+{"creatorId":"5005064","kind":"person","name":"世津路 章","names":["世津路 章"],"identityBasis":"name_only"}
+{"creatorId":"5005065","kind":"person","name":"村上ゆいち","names":["村上ゆいち"],"identityBasis":"name_only"}
+{"creatorId":"5005066","kind":"organization","name":"Project World Witches","names":["Project World Witches"],"identityBasis":"name_only"}
+{"creatorId":"5005067","kind":"person","name":"くーろくろ","names":["くーろくろ"],"identityBasis":"name_only"}
+{"creatorId":"5005068","kind":"person","name":"タカハギケモノ","names":["タカハギケモノ"],"identityBasis":"name_only"}
+{"creatorId":"5005069","kind":"organization","name":"湖南文艺出版社","names":["湖南文艺出版社"],"identityBasis":"name_only"}
+{"creatorId":"5005070","kind":"person","name":"藤田貴美","names":["藤田貴美"],"identityBasis":"name_only"}
+{"creatorId":"5005071","kind":"organization","name":"ソニー・マガジンズ","names":["ソニー・マガジンズ"],"identityBasis":"name_only"}
+{"creatorId":"5005072","kind":"person","name":"山村路","names":["山村路"],"identityBasis":"name_only"}
+{"creatorId":"5005073","kind":"person","name":"小野塚カホリ","names":["小野塚カホリ"],"identityBasis":"name_only"}
