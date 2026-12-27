@@ -102,6 +102,17 @@ const correctedUrls=new Map(currentReview ? readLines(join(identityRoot,'correct
   .map(row=>[row.workId,row]) : [])
 if (currentReview) for (const row of readLines(join(identityRoot,'corrections.jsonl'))) {
   if (row.media) reviewedMedia.set(row.workId,row.media.group)
+  if (row.removedAliases?.length) {
+    const work = current.getPublicWorkById(row.workId)
+    const names = new Set([work.title, ...work.localizedTitles.map(item => item.title)])
+    for (const alias of row.removedAliases) {
+      assert.ok(!names.has(alias), `Obsolete title still displayed on ${row.workId}: ${alias}`)
+      // A corrected spelling can explicitly retain its predecessor for search.
+      if (!row.aliases?.includes(alias)) {
+        assert.ok(!work.aliases.includes(alias), `Removed alias still searchable on ${row.workId}: ${alias}`)
+      }
+    }
+  }
   if (!row.firstPublished) continue
   const work=current.getPublicWorkById(row.workId)
   assert.equal(work.firstPublished,row.firstPublished)

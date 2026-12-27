@@ -300,6 +300,8 @@ export function applyReviewedMetadata(work: PublicWorkRecord, review: IdentityRe
     }
   }
   const keepAlias = (name: string) => !removedAliases.has(name) && name !== fix?.placeholder
+  // A former title is normally searchable, unless it belongs to a different work.
+  const previousTitle = removedAliases.has(work.title) ? [] : [work.title]
   return {
     ...work,
     ...(fix?.title && { title: fix.title }),
@@ -320,7 +322,7 @@ export function applyReviewedMetadata(work: PublicWorkRecord, review: IdentityRe
     ...((fix?.title || fix?.placeholder || fix?.aliases || removedAliases.size) && {
       aliases: [...new Set([
         ...work.aliases.filter(alias => keepAlias(alias) && alias !== fix?.title),
-        ...(fix?.title ? [work.title] : []), ...(fix?.aliases || []),
+        ...(fix?.title ? previousTitle : []), ...(fix?.aliases || []),
       ])],
     }),
     ...((fix?.placeholder || fix?.localizedTitles || removedAliases.size) && {
@@ -331,7 +333,7 @@ export function applyReviewedMetadata(work: PublicWorkRecord, review: IdentityRe
     ...(fix?.summary && { summary: { kind: 'source_summary' as const, text: fix.summary, sourceUrl: fix.url } }),
     ...(fix?.label && {
       title: `${fix.title || work.title}（${fix.label}）`,
-      aliases: [...new Set([work.title, ...work.aliases.filter(keepAlias), ...(fix.aliases || [])])],
+      aliases: [...new Set([...previousTitle, ...work.aliases.filter(keepAlias), ...(fix.aliases || [])])],
       media: { ...work.media, format: fix.format },
     }),
     ...(work.rating.evidenceUrl && correctedUrls.has(work.rating.evidenceUrl) && {
