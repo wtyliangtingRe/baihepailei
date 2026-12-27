@@ -6,8 +6,8 @@
   "files": [
     {
       "file": "groups.jsonl",
-      "rows": 758,
-      "sha256": "a817ec999a82f95f762ae7c48b041c9f60a56fa51ee05316a598e80e353d2846"
+      "rows": 760,
+      "sha256": "e01d9fe08c97e768687e8e473ea759c69d9466d79620ce2bfb926f50fb4c506e"
     },
     {
       "file": "entities.jsonl",
@@ -45,15 +45,15 @@
     "credits": 3814,
     "creditWorks": 2417,
     "newlyCreditedWorks": 1286,
-    "mergeGroups": 758,
-    "duplicateCreditedWorks": 477,
+    "mergeGroups": 760,
+    "duplicateCreditedWorks": 479,
     "removedEntities": 2,
     "recoveredBangumiWorks": 531,
     "releasedTitleMatches": 28,
     "correctedBangumiMedia": 424,
     "correctedBangumiTitles": 20,
     "legacyBangumiBindings": 1065,
-    "mergedSourceRows": 819,
+    "mergedSourceRows": 821,
     "historicalPrintEditions": 341,
     "historicalPrintPublisherCredits": 244,
     "historicalPrintNewlyCreditedWorks": 143,
