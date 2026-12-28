@@ -7,6 +7,41 @@ const api = loadPublicRelease(process.cwd())
 const all = api.getPublicCreatorGraphInput()
 const list = input => api.getPublicWorkList({ queue: 'priority', ...input })
 
+test('legacy publisher URLs point to the right work in every public evidence field', () => {
+  // Read the original query bytes without treating them as UTF-8.
+  const decode = new TextDecoder('euc-jp', { fatal: true })
+  for (const [id, title] of [
+    ['14195', 'いつか私は、君を裏切る'],
+    ['19577', '元アイドルのハロー！ワーク'],
+    ['32625', 'レーカン！'],
+    ['60506', 'ようこそ幻界集落へ！'],
+    ['61095', '謎のリリリス'],
+    ['61182', 'ゆめぐりっ！'],
+  ]) {
+    const work = api.getPublicWorkById(id)
+    const { rating } = work
+    const urls = [
+      work.summary?.sourceUrl,
+      ...work.sources.map(source => source.url),
+      rating.evidenceUrl,
+      ...(rating.evidenceSources || []).map(source => source.url),
+      ...(rating.supportingSources || []).map(source => source.url),
+      ...(rating.sourceFindings || []).flatMap(finding => finding.urls),
+    ].filter(url => url?.startsWith('https://houbunsha.co.jp/comics/detail.php?p='))
+    assert.ok(urls.length > 0, id)
+    for (const url of urls) {
+      const query = new URL(url).search.slice(3)
+      assert.match(query, /^(?:%[A-F0-9]{2})+$/)
+      const bytes = Buffer.from(query.replaceAll('%', ''), 'hex')
+      assert.equal(decode.decode(bytes), title, id)
+    }
+  }
+
+  const episode = api.getPublicWorkById('29575').rating.supportingSources.map(source => source.url)
+  assert.ok(episode.includes('https://www.toei-anim.co.jp/tv/yugioh/story/1_display014.html'))
+  assert.ok(episode.includes('https://lineup.toei-anim.co.jp/ja/tv/yugioh/'))
+})
+
 test('an imported OVA and its earlier record share one searchable edition', () => {
   const original = api.getPublicWorkById('24954')
   const imported = api.getPublicWorkById('62246')

@@ -130,6 +130,34 @@ export type PublicWorkRecord = {
   rating: PublicWorkRating
 }
 
+// Earlier snapshots lost non-UTF-8 bytes in seven publisher links. Repair only those
+// editions in the public view, after checking the original review and merge records.
+// Houbunsha uses EUC-JP. URLSearchParams would corrupt these values a second time.
+const restoredPublisherLinks = new Map<string, string>([
+  ['14195', 'https://houbunsha.co.jp/comics/detail.php?p=%A4%A4%A4%C4%A4%AB%BB%E4%A4%CF%A1%A2%B7%AF%A4%F2%CE%A2%C0%DA%A4%EB'], // いつか私は、君を裏切る
+  ['19577', 'https://houbunsha.co.jp/comics/detail.php?p=%B8%B5%A5%A2%A5%A4%A5%C9%A5%EB%A4%CE%A5%CF%A5%ED%A1%BC%A1%AA%A5%EF%A1%BC%A5%AF'], // 元アイドルのハロー！ワーク
+  ['29575', 'https://www.toei-anim.co.jp/tv/yugioh/story/1_display014.html'],
+  ['32625', 'https://houbunsha.co.jp/comics/detail.php?p=%A5%EC%A1%BC%A5%AB%A5%F3%A1%AA'], // レーカン！
+  ['60506', 'https://houbunsha.co.jp/comics/detail.php?p=%A4%E8%A4%A6%A4%B3%A4%BD%B8%B8%B3%A6%BD%B8%CD%EE%A4%D8%A1%AA'], // ようこそ幻界集落へ！
+  ['61095', 'https://houbunsha.co.jp/comics/detail.php?p=%C6%E6%A4%CE%A5%EA%A5%EA%A5%EA%A5%B9'], // 謎のリリリス
+  ['61182', 'https://houbunsha.co.jp/comics/detail.php?p=%A4%E6%A4%E1%A4%B0%A4%EA%A4%C3%A1%AA'], // ゆめぐりっ！
+])
+
+function restorePublisherLinks(work: PublicWorkRecord) {
+  const canonical = restoredPublisherLinks.get(work.workId)
+  if (!canonical) return
+  const prefix = canonical.startsWith('https://houbunsha.co.jp/') ?
+    'https://houbunsha.co.jp/comics/detail.php?p=' : canonical + '?'
+  const restore = (url: string) => url.startsWith(prefix) && url.includes('%EF%BF%BD') ? canonical : url
+  const { rating, summary } = work
+  if (summary?.sourceUrl) summary.sourceUrl = restore(summary.sourceUrl)
+  if (rating.evidenceUrl) rating.evidenceUrl = restore(rating.evidenceUrl)
+  for (const source of [...work.sources, ...(rating.evidenceSources || []), ...(rating.supportingSources || [])]) {
+    source.url = restore(source.url)
+  }
+  for (const finding of rating.sourceFindings || []) finding.urls = finding.urls.map(restore)
+}
+
 type BasePublicWorkRecord = {
   schemaVersion: 'baihepailei-public-work-v1'
   workId: string
@@ -1105,6 +1133,7 @@ function loadRelease(): PublicReleaseCache {
     }
   }
   for (const work of records) {
+    restorePublisherLinks(work)
     for (const link of work.rating.continuity || []) {
       const anchor = byWorkId.get(link.workId)
       if (!anchor || anchor.workId === work.workId || !['E', 'F'].includes(anchor.rating.grade || '')) {
