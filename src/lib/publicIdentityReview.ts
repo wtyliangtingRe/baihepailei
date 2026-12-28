@@ -314,7 +314,7 @@ export function applyReviewedMetadata(work: PublicWorkRecord, review: IdentityRe
     ...(fix?.media && { media: fix.media }),
     ...(fix?.firstPublished && {
       firstPublished: fix.firstPublished, firstPublishedLabel: fix.firstPublished,
-      firstPublishedPrecision: 'day' as const,
+      firstPublishedPrecision: fix.firstPublished.length === 7 ? 'month' as const : 'day' as const,
     }),
     ...(fix?.withdrawnReleaseDate && {
       firstPublished: undefined, firstPublishedLabel: '播出延期，新日期待定',

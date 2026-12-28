@@ -117,7 +117,8 @@ if (currentReview) for (const row of readLines(join(identityRoot,'corrections.js
   const work=current.getPublicWorkById(row.workId)
   assert.equal(work.firstPublished,row.firstPublished)
   assert.equal(work.firstPublishedLabel,row.firstPublished)
-  assert.equal(work.firstPublishedPrecision,'day')
+  assert.match(row.firstPublished, /^\d{4}-(?:0[1-9]|1[0-2])(?:-\d{2})?$/)
+  assert.equal(work.firstPublishedPrecision,row.firstPublished.length === 7 ? 'month' : 'day')
   assert.ok(work.sources.some(source=>source.url===(row.firstPublishedSource || row.url)), `Missing date source ${row.workId}`)
 }
 const publicWorks=new Map()
