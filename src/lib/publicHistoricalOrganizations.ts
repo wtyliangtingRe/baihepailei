@@ -9,7 +9,7 @@ type Correction = {
   workId: string
   subject?: number
   catalogSource?: string
-  source: 'catalog' | 'staff'
+  source: 'catalog' | 'staff' | 'book'
   person?: number
   oldId: string
   oldName: string
@@ -40,9 +40,11 @@ export function readHistoricalOrganizations(directory: string, enabled: boolean)
   for (const row of data.credits) {
     const key = signature(row.workId, row.oldId, row.oldName, row.oldRole)
     const index = row.source === 'catalog' ? catalog : staff
-    const validSource = row.catalogSource === undefined
-      ? Number.isSafeInteger(row.subject) && (row.subject ?? 0) > 0
-      : row.source === 'catalog' && !row.subject && row.catalogSource.startsWith('https://')
+    const validSource = row.source === 'book'
+      ? !row.subject && !row.person && row.catalogSource?.startsWith('https://www.mangaupdates.com/series/')
+      : row.catalogSource === undefined
+        ? Number.isSafeInteger(row.subject) && (row.subject ?? 0) > 0
+        : row.source === 'catalog' && !row.subject && row.catalogSource.startsWith('https://')
     if (index.has(key) || !validSource ||
         !row.urls.length || row.urls.some(url => !url.startsWith('https://')) ||
         (row.source === 'staff' && (!Number.isSafeInteger(row.person) || !row.person || row.person < 1))) {
@@ -58,13 +60,16 @@ export function readHistoricalOrganizations(directory: string, enabled: boolean)
     const row = index.get(key)
     if (!row) return edge
     const subjectUrl = catalogSource(row)
-    const signed = index === catalog ? edge.sourceUrls.includes(subjectUrl) :
-      edge.sourceUrls.includes(subjectUrl + '/persons') && edge.sourceUrls.includes('https://bgm.tv/person/' + row.person)
+    const signed = row.source === 'staff'
+      ? edge.sourceUrls.includes(subjectUrl + '/persons') && edge.sourceUrls.includes('https://bgm.tv/person/' + row.person)
+      : edge.sourceUrls.includes(subjectUrl) && (row.source === 'catalog' ||
+        (row.source === 'book' && edge.bindingBasis === 'book_bibliography' && edge.creditKind === 'organization'))
     if (!signed) throw new Error('Historical organization source changed: ' + row.workId)
     index.delete(key)
     return { ...edge, creatorId: row.creatorId, name: row.name, displayName: row.name, creditKind: 'organization', role: row.role,
       bindingBasis: 'historical_organization_' + row.source + '_' + row.oldId,
-      sourceUrls: [...new Set([...edge.sourceUrls, ...row.urls])] }
+      // The superseded publisher profile must not be credited to the corrected imprint.
+      sourceUrls: row.source === 'book' ? [...new Set([...row.urls, subjectUrl])] : [...new Set([...edge.sourceUrls, ...row.urls])] }
   }
   function applyStaff(review: NonNullable<IdentityReview>) {
     for (const id of redirects.keys()) review.removedCreatorIds.add(id)

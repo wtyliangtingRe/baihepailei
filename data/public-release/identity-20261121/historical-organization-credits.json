@@ -974,6 +974,22 @@
         "https://booklive.jp/product/index/title_id/718728/vol_no/001",
         "https://thetv.jp/news/detail/1240412/"
       ]
+    },
+    {
+      "workId": "26626",
+      "source": "book",
+      "catalogSource": "https://www.mangaupdates.com/series/mgc8ntt/tenseishita-moto-maou-konzedewa-moto-yuusha-ni-tsukushimasu",
+      "oldId": "1002063",
+      "oldName": "宙出版",
+      "oldRole": "原版出版社",
+      "creatorId": "890001160001",
+      "name": "ブライト出版",
+      "role": "原版出版社",
+      "urls": [
+        "https://bpilz.com/line-up/motomaou/",
+        "https://books.rakuten.co.jp/rb/18172477/",
+        "https://ymall.jp/books/9784867871348/"
+      ]
     }
   ]
 }
