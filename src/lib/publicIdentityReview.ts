@@ -132,7 +132,10 @@ export function readIdentityReview(directory: string, identities: Map<string, st
   }
   const entities = read<PublicCreator>('entities.jsonl')
   const corrections = new Map(read<Correction>('corrections.jsonl').map(row => {
-    if (identities.get(row.workId) !== row.siteId || (row.siteId === null && !row.edition)) {
+    const restored = row.siteId === null ? undefined : recovered.get(row.workId)
+    const expectedSiteId = restored?.siteId ?? identities.get(row.workId)
+    if (expectedSiteId !== row.siteId || (restored && row.catalogTitle !== restored.title) ||
+        (row.siteId === null && !row.edition)) {
       throw new Error(`Correction identity drift: ${row.workId}`)
     }
     if (row.title && (!row.catalogTitle ||
@@ -274,7 +277,9 @@ export function applyReviewedMetadata(work: PublicWorkRecord, review: IdentityRe
     if (correction?.wrongUrl) correctedUrls.set(correction.wrongUrl, correction.url)
   }
   if (!fix && !edges.length && !correctedUrls.size && !editionSources.length && !unrelated.size) return work
-  const editionTitle = fix?.edition?.catalogTitle || fix?.catalogTitle
+  // A recovered title is applied after these credits. At this point the work still has its catalog title.
+  const editionTitle = fix?.edition?.catalogTitle ||
+    (fix?.siteId && review.recovered.get(work.workId)?.catalogTitle) || fix?.catalogTitle
   if (editionTitle && work.title !== editionTitle) throw new Error(`Edition title drift: ${work.workId}`)
   if (fix?.withdrawnReleaseDate && work.firstPublished !== fix.withdrawnReleaseDate) {
     throw new Error(`Withdrawn release date drift: ${work.workId}`)
