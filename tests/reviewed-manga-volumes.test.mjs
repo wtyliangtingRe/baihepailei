@@ -52,7 +52,38 @@ test('an inconsistent volume identity, source, title or medium prevents the enti
   }
 })
 
-test('Houseki no Kuni keeps its manga identity and all four volume identifiers', () => {
+test('a legacy volume needs a matching local key, series, catalogue and print record', () => {
+  const group = example()
+  group.workIds.pop()
+  delete group.reviewedVolumes.editions.C
+  group.reviewedVolumes.seriesSiteId = 'catalog-bangumi-3'
+  const printEdition = { isbn: '9784832242289', url: 'https://www.books.or.jp/book-details/9784832242289' }
+  group.sources.push('https://bgm.tv/subject/3', printEdition.url)
+  const rows = samples.slice(0, 2).map(row => ({
+    ...row, identity: { state: 'partial', provider: 'other', siteId: 'work:mgv2-' + row.workId },
+  }))
+  const bindings = new Map(rows.map(({ workId, identity, media, title }, index) => [workId, {
+    workId, media, catalogSiteId: identity.siteId, catalogTitle: title, originalTitle: title,
+    url: 'https://bgm.tv/subject/' + (index ? 1 : 3), siteId: 'catalog-bangumi-' + (index ? 1 : 3),
+    ...(index && { printEdition }),
+  }]))
+  const resolve = map => reviewedProviderAliases([group], rows, undefined, undefined, map)
+  assert.deepEqual([...resolve(bindings)], [['B', 'work:mgv2-A']])
+  for (const mutate of [
+    map => map.delete('A'), map => map.delete('B'),
+    map => { map.get('B').originalTitle = 'Another (1)' },
+    map => { map.get('A').catalogSiteId = 'work:mgv2-B' },
+    map => { delete map.get('B').printEdition },
+    map => { delete map.get('B').printEdition.isbn },
+    map => { map.get('B').printEdition.url = 'https://publisher.test/99' },
+  ]) {
+    const map = structuredClone(bindings)
+    mutate(map)
+    assert.throws(() => resolve(map), /volume/)
+  }
+})
+
+test('reviewed series retain their volume identities and keep adaptations separate', () => {
   const { getPublicWorkById } = loadPublicRelease(process.cwd())
   const manga = getPublicWorkById('13380')
   assert.equal(manga.media.group, 'manga')
@@ -60,5 +91,18 @@ test('Houseki no Kuni keeps its manga identity and all four volume identifiers',
   for (const [id, source] of [['33028', '111592'], ['33029', '111593'], ['33036', '134892'], ['32910', '152265']]) {
     assert.equal(getPublicWorkById(id).workId, '13380')
     assert.ok(manga.catalogIdentifiers.some(row => row.siteId === `catalog-bangumi-${source}`))
+  }
+  const bamboo = getPublicWorkById('6907')
+  assert.equal(bamboo.media.group, 'manga')
+  assert.equal(getPublicWorkById('6906').media.group, 'anime')
+  for (const [id, source] of [['32746', '8569'], ['32747', '8571']]) {
+    assert.equal(getPublicWorkById(id).workId, '6907')
+    assert.ok(bamboo.catalogIdentifiers.some(row => row.siteId === `catalog-bangumi-${source}`))
+  }
+  const sekai = getPublicWorkById('3840')
+  assert.equal(sekai.workId, '4037')
+  assert.ok(sekai.printEditions.some(book => book.isbn === '9784832242289'))
+  for (const source of ['61558', '61559']) {
+    assert.ok(sekai.catalogIdentifiers.some(row => row.siteId === `catalog-bangumi-${source}`))
   }
 })

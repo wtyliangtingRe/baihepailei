@@ -684,6 +684,7 @@ function deduplicateCatalog(
   titleEvidenceByWorkId: Map<string, CatalogTitleEvidence>,
   stablePrimaryByWorkId?: Map<string, string>,
   recovered?: ReadonlyMap<string, RecoveredBangumiWork>,
+  legacyBindings?: NonNullable<IdentityReview>['legacyBindings'],
 ) {
   const parent = records.map((_, index) => index)
   const find = (index: number): number => {
@@ -736,7 +737,7 @@ function deduplicateCatalog(
       .map(([key]) => key),
   )
 
-  const duplicateSiteIds = reviewedProviderAliases(equivalenceGroups, baseRecords, records, recovered)
+  const duplicateSiteIds = reviewedProviderAliases(equivalenceGroups, baseRecords, records, recovered, legacyBindings)
   const identityClaimsByRoot = new Map<number, Map<string, string>>()
   records.forEach((_, index) => {
     const base = baseRecords[index]
@@ -1030,6 +1031,7 @@ function loadRelease(): PublicReleaseCache {
     titleEvidenceByWorkId,
     stablePrimaryByWorkId,
     recovered,
+    identityReview?.legacyBindings,
   )
   const metadata = readPublicMetadata(directory, identities)
   const historicalOrganizations = readHistoricalOrganizations(directory, Boolean(identityReview))

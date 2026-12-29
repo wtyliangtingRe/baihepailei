@@ -3,9 +3,10 @@
  * @param {{workId: string, title: string, identity: {state: string, provider: string, siteId: string}}[]} records
  * @param {{workId: string, media: {group: string}}[]} [mediaRecords]
  * @param {ReadonlyMap<string, {media: {group: string}}>} [recovered]
+ * @param {NonNullable<import('./publicIdentityReview').IdentityReview>['legacyBindings']} [legacyBindings]
  * @returns {Map<string, string>}
  */
-function reviewedProviderAliases(groups, records, mediaRecords, recovered) {
+function reviewedProviderAliases(groups, records, mediaRecords, recovered, legacyBindings) {
   const aliases = new Map()
   const reviewed = groups.filter(group => group.providerDuplicate || group.reviewedVolumes)
   if (!reviewed.length) return aliases
@@ -19,21 +20,40 @@ function reviewedProviderAliases(groups, records, mediaRecords, recovered) {
       const { seriesSiteId, title, editions } = group.reviewedVolumes
       const [series, ...ids] = group.workIds
       const anchor = byId.get(series)?.identity
-      if (group.providerDuplicate || group.primaryWorkId !== series || !title ||
-          anchor?.state !== 'exact' || anchor.provider !== 'anilist' || !seriesSiteId ||
-          anchor.siteId !== seriesSiteId || media.get(series) !== 'manga' ||
-          ids.length < 2 || Object.keys(editions).length !== ids.length) {
+      // Earlier manga imports carry a local key. Trust a Bangumi ID only if
+      // the independently checked catalogue binding and original title agree.
+      const legacy = legacyBindings?.get(series)
+      const matchesLegacy = (record, binding, originalTitle, siteId) => {
+        const match = /^catalog-bangumi-([1-9]\d*)$/.exec(siteId)
+        return match && record?.identity.state === 'partial' && record.identity.provider === 'other' &&
+          binding && binding.catalogSiteId === record.identity.siteId && binding.catalogSiteId.startsWith('work:mgv2-') &&
+          binding.workId === record.workId && binding.catalogTitle === record.title &&
+          binding.siteId === siteId && binding.originalTitle === originalTitle &&
+          binding.media?.group === 'manga' && binding.url === `https://bgm.tv/subject/${match[1]}` &&
+          group.sources?.includes(binding.url)
+      }
+      const validSeries = legacy
+        ? matchesLegacy(byId.get(series), legacy, title, seriesSiteId) && !legacy.printEdition && ids.length >= 1
+        : anchor?.state === 'exact' && anchor.provider === 'anilist' &&
+          anchor.siteId === seriesSiteId && media.get(series) === 'manga' && ids.length >= 2
+      if (group.providerDuplicate || group.primaryWorkId !== series || !title || !seriesSiteId ||
+          !validSeries || Object.keys(editions).length !== ids.length) {
         throw new Error(`Invalid volume group: ${group.groupId}`)
       }
       const numbers = new Set()
       const links = new Set()
-      const sites = new Set()
+      const sites = new Set([seriesSiteId])
       for (const id of ids) {
         const record = byId.get(id)
         const { siteId, volume, publisherUrl } = editions[id] || {}
         const match = /^catalog-bangumi-([1-9]\d*)$/.exec(siteId)
-        if (!match || record?.identity.state !== 'exact' || record.identity.provider !== 'bangumi-subject' ||
-            record.identity.siteId !== siteId || media.get(id) !== 'manga' ||
+        const binding = legacyBindings?.get(id)
+        const validEdition = legacy
+          ? matchesLegacy(record, binding, `${title} (${volume})`, siteId) && binding.printEdition?.isbn && binding.printEdition.url &&
+            group.sources?.includes(binding.printEdition.url)
+          : record?.identity.state === 'exact' && record.identity.provider === 'bangumi-subject' &&
+            record.identity.siteId === siteId && media.get(id) === 'manga'
+        if (!match || !validEdition ||
             !Number.isSafeInteger(volume) || volume < 1 || record.title !== `${title} (${volume})` ||
             !group.sources?.includes(`https://bgm.tv/subject/${match[1]}`) ||
             !publisherUrl?.startsWith('https://') || !group.sources.includes(publisherUrl) ||
@@ -43,7 +63,7 @@ function reviewedProviderAliases(groups, records, mediaRecords, recovered) {
         numbers.add(volume)
         links.add(publisherUrl)
         sites.add(siteId)
-        aliases.set(id, editions[ids[0]].siteId)
+        aliases.set(id, legacy ? anchor.siteId : editions[ids[0]].siteId)
       }
     }
   }

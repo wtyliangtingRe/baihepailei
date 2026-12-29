@@ -90,7 +90,7 @@ export function readIdentityReview(directory: string, identities: Map<string, st
     return rows
   }
   const groups = read<ReviewedGroup>('groups.jsonl')
-  const legacyBindings = new Map<string, BangumiCorrection>()
+  const legacyBindings = new Map<string, BangumiCorrection & { catalogSiteId: string }>()
   for (const row of read<BangumiCorrection & { catalogSiteId: string }>('legacy-bindings.jsonl')) {
     const match = /^catalog-bangumi-([1-9]\d*)$/.exec(row.siteId)
     if (!match || row.url !== `https://bgm.tv/subject/${match[1]}` || !row.catalogSiteId.startsWith('work:mgv2-') ||
