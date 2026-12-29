@@ -7,6 +7,19 @@ const api = loadPublicRelease(process.cwd())
 const all = api.getPublicCreatorGraphInput()
 const list = input => api.getPublicWorkList({ queue: 'priority', ...input })
 
+test('an exact work title precedes substring hits across search pages', () => {
+  const first = api.getPublicWorkList({ query: '  kYrIe  ', limit: 1 })
+  const rest = api.getPublicWorkList({ query: 'Kyrie', offset: 1, limit: 4 })
+  const together = api.getPublicWorkList({ query: 'kyrie', limit: 5 })
+  assert.equal(first.items[0].workId, '17344')
+  assert.ok(first.total > 5)
+  assert.equal(rest.total, first.total)
+  assert.deepEqual([...first.items, ...rest.items], together.items)
+  assert.ok(rest.items.every(work => work.workId !== '17344'))
+  assert.equal(api.getPublicWorkList({ query: 'work 17344' }).total, 1)
+  assert.equal(list({ query: 'Kyrie' }).items.some(work => work.workId === '17344'), false)
+})
+
 test('legacy publisher URLs point to the right work in every public evidence field', () => {
   // Read the original query bytes without treating them as UTF-8.
   const decode = new TextDecoder('euc-jp', { fatal: true })

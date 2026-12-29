@@ -1309,6 +1309,19 @@ export function getPublicWorkList(input: {
     ].join('\n').toLocaleLowerCase('zh-CN')
     return haystack.includes(query)
   })
+  // Keep the saved order within each group. Rank before paginating so a short
+  // title such as "Kyrie" cannot be buried under pages of "Valkyrie" matches.
+  if (query && !exactRecord && matched.length > 1) {
+    const isExact = (title: string) => title.trim().toLocaleLowerCase('zh-CN') === query
+    const rank = new Map<PublicWorkRecord, number>()
+    for (const work of matched) {
+      if (isExact(work.title)) rank.set(work, 0)
+      else if (work.aliases.some(isExact) || work.localizedTitles.some(name => isExact(name.title))) {
+        rank.set(work, 1)
+      }
+    }
+    if (rank.size) matched.sort((a, b) => (rank.get(a) ?? 2) - (rank.get(b) ?? 2))
+  }
   return {
     items: matched.slice(offset, offset + limit),
     total: matched.length,
