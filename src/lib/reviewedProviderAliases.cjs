@@ -17,12 +17,26 @@ function reviewedProviderAliases(groups, records, mediaRecords, recovered, legac
   if (volumes.length) {
     const media = new Map((mediaRecords || records).map(row => [row.workId, recovered?.get(row.workId)?.media.group ?? row.media?.group]))
     for (const group of volumes) {
-      const { seriesSiteId, title, editions } = group.reviewedVolumes
-      const [series, ...ids] = group.workIds
+      const { seriesSiteId, title, editions, seriesPeer } = group.reviewedVolumes
+      const [series, ...members] = group.workIds
       const anchor = byId.get(series)?.identity
       // Earlier manga imports carry a local key. Trust a Bangumi ID only if
       // the independently checked catalogue binding and original title agree.
       const legacy = legacyBindings?.get(series)
+      // A previously matched AniList series is still a full series, not a
+      // numbered Bangumi volume. Keep its independent provider claim intact.
+      if (seriesPeer) {
+        const peer = byId.get(seriesPeer.workId)
+        const match = /^catalog-anilist-([1-9]\d*)$/.exec(seriesPeer.siteId)
+        if (!legacy || !match || !members.includes(seriesPeer.workId) || seriesPeer.workId === series ||
+            !seriesPeer.title || peer?.title !== seriesPeer.title || peer.identity.state !== 'exact' ||
+            peer.identity.provider !== 'anilist' || peer.identity.siteId !== seriesPeer.siteId ||
+            media.get(seriesPeer.workId) !== 'manga' || legacyBindings?.has(seriesPeer.workId) ||
+            !group.sources?.includes(`https://anilist.co/manga/${match[1]}`)) {
+          throw new Error(`Invalid volume series peer: ${group.groupId}`)
+        }
+      }
+      const ids = seriesPeer ? members.filter(id => id !== seriesPeer.workId) : members
       const matchesLegacy = (record, binding, originalTitle, siteId) => {
         const match = /^catalog-bangumi-([1-9]\d*)$/.exec(siteId)
         return match && record?.identity.state === 'partial' && record.identity.provider === 'other' &&
@@ -48,13 +62,17 @@ function reviewedProviderAliases(groups, records, mediaRecords, recovered, legac
         const { siteId, volume, publisherUrl } = editions[id] || {}
         const match = /^catalog-bangumi-([1-9]\d*)$/.exec(siteId)
         const binding = legacyBindings?.get(id)
+        // Some historical book titles use two digits, e.g. "(02)".
+        // Both the catalogue and its original-title binding must retain that exact spelling.
+        const editionTitle = legacy && volume < 10 && record?.title === `${title} (0${volume})`
+          ? record.title : `${title} (${volume})`
         const validEdition = legacy
-          ? matchesLegacy(record, binding, `${title} (${volume})`, siteId) && binding.printEdition?.isbn && binding.printEdition.url &&
+          ? matchesLegacy(record, binding, editionTitle, siteId) && binding.printEdition?.isbn && binding.printEdition.url &&
             group.sources?.includes(binding.printEdition.url)
           : record?.identity.state === 'exact' && record.identity.provider === 'bangumi-subject' &&
             record.identity.siteId === siteId && media.get(id) === 'manga'
         if (!match || !validEdition ||
-            !Number.isSafeInteger(volume) || volume < 1 || record.title !== `${title} (${volume})` ||
+            !Number.isSafeInteger(volume) || volume < 1 || record.title !== editionTitle ||
             !group.sources?.includes(`https://bgm.tv/subject/${match[1]}`) ||
             !publisherUrl?.startsWith('https://') || !group.sources.includes(publisherUrl) ||
             numbers.has(volume) || links.has(publisherUrl) || sites.has(siteId) || aliases.has(id)) {

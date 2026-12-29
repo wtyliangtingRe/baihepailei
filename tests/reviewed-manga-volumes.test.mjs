@@ -69,6 +69,27 @@ test('a legacy volume needs a matching local key, series, catalogue and print re
   }]))
   const resolve = map => reviewedProviderAliases([group], rows, undefined, undefined, map)
   assert.deepEqual([...resolve(bindings)], [['B', 'work:mgv2-A']])
+  const peer = { workId: 'D', title: 'Series', identity: samples[0].identity, media: { group: 'manga' } }
+  const shared = structuredClone(group)
+  shared.workIds.push('D')
+  shared.sources.push('https://anilist.co/manga/3')
+  shared.reviewedVolumes.seriesPeer = { workId: 'D', siteId: 'catalog-anilist-3', title: 'Series' }
+  const resolveShared = (g, r) => reviewedProviderAliases([g], [...rows, r], undefined, undefined, bindings)
+  assert.deepEqual([...resolveShared(shared, peer)], [['B', 'work:mgv2-A']])
+  for (const mutate of [
+    g => { delete g.reviewedVolumes.seriesPeer },
+    g => { g.sources.pop() },
+    g => { g.reviewedVolumes.seriesPeer.workId = 'B' },
+    g => { g.reviewedVolumes.seriesPeer.siteId = 'catalog-anilist-9' },
+    g => { g.reviewedVolumes.seriesPeer.title = 'Another manga' },
+    (_, r) => { r.media.group = 'anime' },
+    (_, r) => { r.identity.state = 'partial' },
+  ]) {
+    const g = structuredClone(shared)
+    const r = structuredClone(peer)
+    mutate(g, r)
+    assert.throws(() => resolveShared(g, r), /volume/)
+  }
   for (const mutate of [
     map => map.delete('A'), map => map.delete('B'),
     map => { map.get('B').originalTitle = 'Another (1)' },
@@ -80,6 +101,16 @@ test('a legacy volume needs a matching local key, series, catalogue and print re
     const map = structuredClone(bindings)
     mutate(map)
     assert.throws(() => resolve(map), /volume/)
+  }
+  for (const suffix of ['01', '001', '02']) {
+    const title = `Example (${suffix})`
+    rows[1].title = title
+    const map = structuredClone(bindings)
+    map.get('B').catalogTitle = title
+    assert.throws(() => resolve(map), /volume/)
+    map.get('B').originalTitle = title
+    if (suffix === '01') assert.equal(resolve(map).get('B'), 'work:mgv2-A')
+    else assert.throws(() => resolve(map), /volume/)
   }
 })
 
@@ -104,5 +135,16 @@ test('reviewed series retain their volume identities and keep adaptations separa
   assert.ok(sekai.printEditions.some(book => book.isbn === '9784832242289'))
   for (const source of ['61558', '61559']) {
     assert.ok(sekai.catalogIdentifiers.some(row => row.siteId === `catalog-bangumi-${source}`))
+  }
+  const sorani = getPublicWorkById('4398')
+  assert.equal(sorani.workId, '3860')
+  assert.equal(getPublicWorkById('29453').workId, '3860')
+  // The primary snapshot already has its exact AniList identity. Only
+  // recovered catalogue bindings live in catalogIdentifiers.
+  assert.ok(sorani.sources.some(source => source.url === 'https://anilist.co/manga/87032'))
+  assert.ok(sorani.aliases.includes('Yorumori no Kuni no Sora ni'))
+  assert.ok(sorani.printEditions.some(book => book.isbn === '9784832243026'))
+  for (const source of ['68273', '78983']) {
+    assert.ok(sorani.catalogIdentifiers.some(row => row.siteId === `catalog-bangumi-${source}`))
   }
 })

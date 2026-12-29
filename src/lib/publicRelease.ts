@@ -238,6 +238,7 @@ export type CatalogEquivalenceGroup = {
   reviewedVolumes?: {
     seriesSiteId: string
     title: string
+    seriesPeer?: { workId: string; siteId: string; title: string }
     editions: Record<string, { siteId: string; volume: number; publisherUrl: string }>
   }
   resolvedMedia?: {
