@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { gunzipSync } from 'node:zlib'
 import { loadPublicModule, loadPublicRelease } from './lib/load-public-release.mjs'
 import { reviewedProviderAliases } from '../src/lib/reviewedProviderAliases.cjs'
 
@@ -150,6 +151,7 @@ function runMerge({
   explicitGroups = [],
   protectAllIdentityClaims = false,
   recovered = new Map(),
+  legacyBindings = new Map(),
   reviewedMedia = new Map(),
   reviewedRatings = new Map(),
 }) {
@@ -185,7 +187,7 @@ function runMerge({
     else if (union(owner, index)) exactIdentityLinks += 1
   })
 
-  const duplicateSiteIds = reviewedProviderAliases(explicitGroups, records)
+  const duplicateSiteIds = reviewedProviderAliases(explicitGroups, records, records, recovered, legacyBindings)
   const identityClaimsByRoot = new Map()
   if (protectAllIdentityClaims) {
     records.forEach((record, index) => {
@@ -451,8 +453,14 @@ if (recovered.size) {
   }
 }
 const reviewedRatings = new Map()
+let legacyBindings
 if (!process.env.BAIHEPAILEI_RELEASE_DIR?.trim()) {
   const { matchesReviewEdition, resolveReview } = loadPublicModule(repoRoot, 'src/lib/sourceReview.ts')
+  const { readIdentityReview } = loadPublicModule(repoRoot, 'src/lib/publicIdentityReview.ts')
+  const identities = new Map(sourceRecords.map(record => [record.workId, record.identity.siteId]))
+  const baseline = JSON.parse(gunzipSync(readFileSync(join(releaseDir, manifest.displayIdentityBaseline))).toString('utf8'))
+  const canonicalIds = new Map(baseline.map(row => [row.sourceWorkId, row.primaryWorkId]))
+  legacyBindings = readIdentityReview(releaseDir, identities, canonicalIds).legacyBindings
   const originals = new Map(sourceRecords.map(record => [record.workId, record]))
   const reviews = readFileSync(join(releaseDir, '..', 'review-20261121', 'reviews.jsonl'), 'utf8')
     .trimEnd().split('\n').map(JSON.parse)
@@ -467,6 +475,7 @@ if (!process.env.BAIHEPAILEI_RELEASE_DIR?.trim()) {
 const currentIdentitySafe = runMerge({
   reviewedRatings,
   recovered,
+  legacyBindings,
   reviewedMedia,
   normalizeTitle: normalizeIdentitySafeTitle,
   rejectAmbiguousTitleKeys: true,
