@@ -6,13 +6,13 @@
   "files": [
     {
       "file": "groups.jsonl",
-      "rows": 846,
-      "sha256": "bd5ca311b3ac53241425d159c4cf35d80530b9c1d132c8d1f824701aa715a2d8"
+      "rows": 847,
+      "sha256": "66b0c94915ce7a2a2b8728477f5bb9cdcf2cfdae17d2dc9d26fc82ead8716e30"
     },
     {
       "file": "entities.jsonl",
-      "rows": 2879,
-      "sha256": "87a297d96fc5d6e524afca7064c5f24dbbdd57b2bd5d5b77e46e9a4056be920c"
+      "rows": 2892,
+      "sha256": "4233f377623bf13662079b742155160d35d27eb1b11d1133f2b4c60aa52c4d39"
     },
     {
       "file": "credits.jsonl",
@@ -21,8 +21,8 @@
     },
     {
       "file": "corrections.jsonl",
-      "rows": 1759,
-      "sha256": "d07ceae1998358a500a19438d39bcc860227dd0838b045ab10bed9580f5d728b"
+      "rows": 1768,
+      "sha256": "77a19220ffc237b7c0a1e80b7850ba21928f29a131ba465ffcdcf0806b10d5ff"
     },
     {
       "file": "recovered-bangumi.jsonl",
@@ -41,19 +41,19 @@
     }
   ],
   "counts": {
-    "extraEntities": 2879,
-    "credits": 6474,
-    "creditWorks": 3968,
-    "newlyCreditedWorks": 2302,
-    "mergeGroups": 846,
-    "duplicateCreditedWorks": 510,
+    "extraEntities": 2892,
+    "credits": 6497,
+    "creditWorks": 3977,
+    "newlyCreditedWorks": 2306,
+    "mergeGroups": 847,
+    "duplicateCreditedWorks": 511,
     "removedEntities": 2,
     "recoveredBangumiWorks": 531,
     "releasedTitleMatches": 28,
     "correctedBangumiMedia": 424,
     "correctedBangumiTitles": 20,
     "legacyBangumiBindings": 1065,
-    "mergedSourceRows": 929,
+    "mergedSourceRows": 930,
     "historicalPrintEditions": 342,
     "historicalPrintPublisherCredits": 244,
     "historicalPrintNewlyCreditedWorks": 143,
