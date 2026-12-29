@@ -233,6 +233,13 @@ export type CatalogEquivalenceGroup = {
   decision: 'merge'
   workIds: string[]
   providerDuplicate?: { provider: string; siteIds: Record<string, string> }
+  primaryWorkId?: string
+  sources?: string[]
+  reviewedVolumes?: {
+    seriesSiteId: string
+    title: string
+    editions: Record<string, { siteId: string; volume: number; publisherUrl: string }>
+  }
   resolvedMedia?: {
     group: PublicMediaGroup
     type: string
@@ -729,7 +736,7 @@ function deduplicateCatalog(
       .map(([key]) => key),
   )
 
-  const duplicateSiteIds = reviewedProviderAliases(equivalenceGroups, baseRecords)
+  const duplicateSiteIds = reviewedProviderAliases(equivalenceGroups, baseRecords, records, recovered)
   const identityClaimsByRoot = new Map<number, Map<string, string>>()
   records.forEach((_, index) => {
     const base = baseRecords[index]
