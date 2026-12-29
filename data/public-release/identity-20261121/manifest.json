@@ -11,8 +11,8 @@
     },
     {
       "file": "entities.jsonl",
-      "rows": 2401,
-      "sha256": "9bd61372e5e00d19eea1a725861c4c8ec9304299fbf771bffd79e1da7dee80d3"
+      "rows": 2453,
+      "sha256": "614c76e087d8b7c21689851b64d1d0cb1d97724665ee07c67a16031b027e9578"
     },
     {
       "file": "credits.jsonl",
@@ -21,8 +21,8 @@
     },
     {
       "file": "corrections.jsonl",
-      "rows": 1272,
-      "sha256": "d285d48042c30a58b1ca578688b1c43a3aa548a58cd0217a5822d210ae05baca"
+      "rows": 1331,
+      "sha256": "4b393b0f6c80726c61c1d4402f2ff42f7b94dbddc5708ed1577298326074b85f"
     },
     {
       "file": "recovered-bangumi.jsonl",
@@ -41,10 +41,10 @@
     }
   ],
   "counts": {
-    "extraEntities": 2401,
-    "credits": 5594,
-    "creditWorks": 3481,
-    "newlyCreditedWorks": 1980,
+    "extraEntities": 2453,
+    "credits": 5690,
+    "creditWorks": 3540,
+    "newlyCreditedWorks": 2005,
     "mergeGroups": 845,
     "duplicateCreditedWorks": 510,
     "removedEntities": 2,
