@@ -1,19 +1,21 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import type { ReactNode } from 'react'
 
 import {
   getPublicCatalogMergeStats,
-  getPublicReleaseManifest,
   getPublicRecentWorks,
   getPublicWorkById,
   getPublicWorkList,
+  type PublicWorkRecord,
 } from '@/lib/publicRelease'
 import { mediaLabel } from '@/lib/radar/publicPresentation'
 
 import DisplayAd from './_components/DisplayAd'
 import { canonicalContentUrl } from './_lib/content-identity'
-import { relationshipCases } from './reading-notes/relationship-cases'
+import styles from './home.module.css'
 import { editionGuides } from './reading-notes/editions/guides'
+import { relationshipCases } from './reading-notes/relationship-cases'
 
 export const dynamic = 'force-dynamic'
 
@@ -26,20 +28,38 @@ function number(value: number): string {
   return value.toLocaleString('zh-CN')
 }
 
-// The copy describes a particular edition. Hide a pick if its record is merged
-// or leaves the S/A shelf rather than transferring the note to a new edition.
+// Each caption describes one specific edition. Don't transfer it to another
+// edition after a merge, or keep it on this shelf if the rating changes.
 const readingPicks = [
-  ['4116', '想做料理的她与爱吃美食的她', '想读相爱以后的日常，可以从一顿饭跟到两人一起找房子。第 5 卷也写到了同性伴侣租房时碰到的阻力。'],
-  ['6548', '牵牛花与加濑同学。', '适合想跳过漫长猜心、直接看交往日常的人。毕业将近，山田和加濑要把对方放进自己的升学计划里。'],
-  ['70013', '电报俱乐部的最后一夜', '想读校园之外的故事，跟莉莉走进 1954 年的旧金山。唐人街的家与俱乐部里的新生活，牵动着她和凯丝的选择。'],
-  ['23669', '恋语轻唱', '两个人都说自己一见钟情，一个说的是舞台上的憧憬，另一个已经心动。喜欢看误会慢慢解开的读者，可以从迎新演出看起。'],
-  ['31583', '她的眼泪曾是我的光芒', '适合想玩短篇的人。时间可以一再回到遇见空间的那一刻。重来几次之后，再看看第三个人在这段相遇里失去了什么。'],
-  ['32309', '愿你幸福', '想自己选路线，可以陪咪狐逛逛惠灵顿。喜欢听旧故事，去朱丽叶的图书馆。想看故事如何写成，去认识立志当作家的艾丝潘。'],
+  ['4116', '想做料理的她与爱吃美食的她', '从一起吃饭，到一起找房子。'],
+  ['6548', '牵牛花与加濑同学。', '毕业后，还能在同一座城市吗？'],
+  ['70013', '电报俱乐部的最后一夜', '跟莉莉走进 1954 年的旧金山。'],
+  ['23669', '恋语轻唱', '同是一见钟情，她们却会错了意。'],
+  ['31583', '她的眼泪曾是我的光芒', '让时间倒流，再和她相遇。'],
+  ['32309', '愿你幸福', '陪咪狐在惠灵顿邂逅爱情。'],
 ]
 
+function ShelfEntry({ work, title, children }: {
+  work: PublicWorkRecord
+  title: string
+  children: ReactNode
+}) {
+  return (
+    <li>
+      <Link href={canonicalContentUrl('works', work.workId)} className={styles.entry}>
+        <span className={`rating-chip grade-${work.rating.grade}`}>{work.rating.grade}</span>
+        <span className={styles.entryCopy}>
+          <strong>{title}</strong>
+          <span>{mediaLabel(work.media.group, work.media.type)} · {children}</span>
+        </span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg>
+      </Link>
+    </li>
+  )
+}
+
 export default function HomePage() {
-  const manifest = getPublicReleaseManifest()
-  const recent = getPublicRecentWorks().slice(0, 4)
+  const recent = getPublicRecentWorks().slice(0, 6)
   const merge = getPublicCatalogMergeStats()
   const ratedVisible = merge.ratedVisibleWorks
   const safeVisible =
@@ -53,140 +73,114 @@ export default function HomePage() {
   })
 
   return (
-    <main className="home release-home">
-      <div className="home-stack">
-        <section aria-labelledby="library-title" className="library-cover">
-          <div className="library-intro">
-            <h1 id="library-title">百合排雷资料库</h1>
-            <p>查关系走向，避开在意的情节。遇到同名作品，还可以对比动画、原作和不同卷次。</p>
-            <form action="/search" className="library-search" role="search">
-              <label htmlFor="home-search-input">搜索作品、作者、机构或警示</label>
-              <div>
-                <input id="home-search-input" name="q" placeholder="作品名、别名或关键词" type="search" />
-                <button type="submit">搜索</button>
-              </div>
-            </form>
-            <nav aria-label="浏览资料库" className="library-shortcuts">
-              <Link href="/works">全部作品</Link>
-              <Link href="/works?status=rated">已有评级</Link>
-              <Link href="/compare">作品对比</Link>
-              <Link href="/rules">警示细则</Link>
-            </nav>
-          </div>
-          <div aria-hidden="true" className="library-art" />
-        </section>
+    <main className={styles.home}>
+      <section aria-labelledby="library-title" className={styles.cover}>
+        <div className={styles.art} aria-hidden="true" />
+        <div className={styles.intro}>
+          <h1 id="library-title">百合排雷资料库</h1>
+          <p>查关系走向，避开你在意的情节。</p>
+          <form action="/search" className={styles.search} role="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="7.5" /><path d="m16 16 5 5" />
+            </svg>
+            <input
+              id="home-search-input"
+              aria-label="搜索作品、别名、作者、机构或警示"
+              name="q"
+              placeholder="作品名、作者、机构或警示"
+              type="search"
+            />
+            <button type="submit">搜索</button>
+          </form>
+          <nav aria-label="浏览资料库" className={styles.stats}>
+            <Link href="/works">全部作品 <b>{number(merge.visibleWorks)}</b></Link>
+            <Link href="/works?status=rated">已评级 <b>{number(ratedVisible)}</b></Link>
+            <Link href="/recommendations">S / A 级 <b>{number(safeVisible)}</b></Link>
+          </nav>
+        </div>
+      </section>
 
-        <section className="release-section" aria-labelledby="home-editions">
-          <div className="release-section-heading">
-            <h2 id="home-editions">版本导读</h2>
-            <Link className="back-link" href="/reading-notes/editions">阅读三组导读</Link>
-          </div>
-          <div className="reading-previews">
-            {editionGuides.map(item => (
-              <article key={item.slug}>
-                <p className="reading-edition">{item.title}</p>
-                <h3><Link href={'/reading-notes/editions#' + item.slug}>{item.question}</Link></h3>
-                <p>{item.teaser}</p>
-                <Link className="edition-jump" href={'/compare?left=' + item.pair[0] + '&right=' + item.pair[1]}>{item.action} →</Link>
-              </article>
-            ))}
-          </div>
-        </section>
+      <aside className={styles.notice} aria-labelledby="rating-reminder" role="note">
+        <strong id="rating-reminder">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M10 4a2 2 0 0 1 4 0m-4 16a2.3 2.3 0 0 0 4 0M5 11a7 7 0 0 1 14 0c0 4 2 4 2 6H3c0-2 2-2 2-6Z" />
+          </svg>
+          排雷提醒
+        </strong>
+        <p>
+          <span>本站借助 AI 整理资料，也参考社区反馈，评级可能有误或遗漏。</span>
+          <span>连载作品可能出现意外转折，最新剧情未必已计入评级。</span>
+        </p>
+        <Link href="/feedback">补充纠错 <span aria-hidden="true">→</span></Link>
+      </aside>
 
-        <section className="release-section" aria-labelledby="home-reading-notes">
-          <div className="release-section-heading">
-            <h2 id="home-reading-notes">评级手记</h2>
-            <Link className="back-link" href="/reading-notes">阅读全文与出处</Link>
-          </div>
-          <div className="reading-previews">
-            {relationshipCases.map(note => (
-              <article key={note.workId}>
-                <p className="reading-edition">{note.title}</p>
-                <h3><Link href={`/reading-notes#case-${note.workId}`}>{note.question}</Link></h3>
-                <p>{note.teaser}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="release-stat-grid release-stat-grid-public" aria-label="公开资料概览">
-          <article>
-            <span>已有评级</span>
-            <strong>{number(ratedVisible)}</strong>
-            <small>S–F 评级作品</small>
-          </article>
-          <article>
-            <span>S / A 级</span>
-            <strong>{number(safeVisible)}</strong>
-            <small>安心向优先入口</small>
-          </article>
-          <article>
-            <span>可浏览作品</span>
-            <strong>{number(merge.visibleWorks)}</strong>
-            <small>动画、漫画、小说与游戏等</small>
-          </article>
-          <article>
-            <span>已有来源简介</span>
-            <strong>{number(merge.sourcedPlotSummaries)}</strong>
-            <small>附有来源的剧情简介</small>
-          </article>
-        </section>
-
-        {recent.length > 0 && <section className="release-section" aria-labelledby="home-recent-title">
-          <div className="release-section-heading">
-            <div><h2 id="home-recent-title">新作评级</h2></div>
-            <Link className="back-link" href="/updates#recent-works">查看本期新作</Link>
-          </div>
-          <div className="release-featured-grid">
-            {recent.map(({ work, releasedOn, title }) => (
-              <Link className="release-featured-card" href={canonicalContentUrl('works', work.workId)} key={work.workId}>
-                <span className={`rating-chip grade-${work.rating.grade}`}>{work.rating.grade}</span>
-                <div><h3>{title}</h3><p><time dateTime={releasedOn}>{releasedOn}</time> · {mediaLabel(work.media.group, work.media.type)}</p></div>
-              </Link>
-            ))}
-          </div>
-        </section>}
-
-        <section className="release-section">
-          <div className="release-section-heading">
-            <div>
-              <h2>安心向作品</h2>
+      <div className={styles.shelves}>
+        {featured.length > 0 && (
+          <section aria-labelledby="home-picks">
+            <div className={styles.heading}>
+              <h2 id="home-picks">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4-7 4Z" />
+                  <path d="M12 13s-3.6-2.4-3.6-4.3A1.97 1.97 0 0 1 12 7.6a1.97 1.97 0 0 1 3.6 1.1c0 1.9-3.6 4.3-3.6 4.3Z" fill="currentColor" stroke="none" />
+                </svg>
+                安心向作品
+              </h2>
+              <Link href="/recommendations">更多推荐 <span aria-hidden="true">→</span></Link>
             </div>
-            <Link className="back-link" href="/recommendations">浏览全部 S / A 级作品</Link>
-          </div>
-          <div className="release-featured-grid">
-            {featured.map(({ work, title, note }) => {
-              return (
-                <Link className="release-featured-card" href={canonicalContentUrl('works', work.workId)} key={work.workId}>
-                  <span className={`rating-chip grade-${work.rating.grade}`}>{work.rating.grade}</span>
-                  <div>
-                    <h3>{title}</h3>
-                    <p>{mediaLabel(work.media.group, work.media.type)} · {note}</p>
-                  </div>
-                </Link>
-              )
-            })}
-          </div>
-        </section>
+            <ul>
+              {featured.map(({ work, title, note }) => (
+                <ShelfEntry key={work.workId} work={work} title={title}>{note}</ShelfEntry>
+              ))}
+            </ul>
+          </section>
+        )}
 
-        {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && <DisplayAd />}
-
-        <section className="release-method-note release-method-note-public">
-          <div>
-            <h2>资料完善进度</h2>
-          </div>
-          <p>
-            目前有 {number(notAssessedVisible)} 部作品尚未评级。目录标签只用于发现作品，评级另查原作、出版资料和社区记录。有争议时按证据支持的较低等级标注，并保留出处。
-            {manifest.counts.dUnclearRatings > 0 && `另有 ${number(manifest.counts.dUnclearRatings)} 条早期记录的具体雷点仍待核实。`}
-          </p>
-          <Link className="result-link" href="/works?queue=priority">查看待评顺序</Link>
-        </section>
-        <details className="library-disclaimer">
-          <summary>评级说明与免责声明</summary>
-          <p>本站借助 AI 收集资料、辅助评级，可能出现误判或遗漏。评级以已核实的版本和剧情为准，连载进展、改编和新资料都可能改变结论。尚未评级或缺少警示的作品仍需核验。</p>
-          <p>如发现错误，可在<Link href="/feedback">补充纠错页</Link>提交作品名、版本与相关依据。</p>
-        </details>
+        {recent.length > 0 && (
+          <section aria-labelledby="home-recent-title">
+            <div className={styles.heading}>
+              <h2 id="home-recent-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M10 4C9 10 8 11 2 12c6 1 7 2 8 8 1-6 2-7 8-8-6-1-7-2-8-8Zm8-2v6m-3-3h6m-2 11v5m-2.5-2.5h5" />
+                </svg>
+                新作评级
+              </h2>
+              <Link href="/updates#recent-works">全部新作 <span aria-hidden="true">→</span></Link>
+            </div>
+            <ul>
+              {recent.map(({ work, releasedOn, title }) => (
+                <ShelfEntry key={work.workId} work={work} title={title}>
+                  <time dateTime={releasedOn}>{releasedOn}</time> 发行
+                </ShelfEntry>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
+
+      {process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true' && <DisplayAd />}
+
+      <section className={styles.progress} aria-labelledby="catalog-progress">
+        <h2 id="catalog-progress">资料完善进度</h2>
+        <progress aria-label="已评级作品占比" value={ratedVisible} max={merge.visibleWorks} />
+        <p>已评级 {number(ratedVisible)} 部，另有 {number(notAssessedVisible)} 部待评。</p>
+        <Link href="/works?queue=priority">查看待评顺序 <span aria-hidden="true">→</span></Link>
+      </section>
+
+      <details className={styles.index}>
+        <summary>按作品查看版本导读与评级手记</summary>
+        <nav aria-label="导读与手记索引">
+          <div>
+            {editionGuides.map(({ slug, title, question }) => (
+              <Link key={slug} href={`/reading-notes/editions#${slug}`}>《{title}》{question}</Link>
+            ))}
+          </div>
+          <div>
+            {relationshipCases.map(({ workId, title, question }) => (
+              <Link key={workId} href={`/reading-notes#case-${workId}`}>《{title}》{question}</Link>
+            ))}
+          </div>
+        </nav>
+      </details>
     </main>
   )
 }

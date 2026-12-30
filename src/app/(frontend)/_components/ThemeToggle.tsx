@@ -4,26 +4,22 @@ import { useEffect, useState } from 'react'
 
 type Theme = 'dark' | 'light'
 
-function readInitialTheme(): Theme {
-  if (typeof window === 'undefined') return 'dark'
-  const saved = window.localStorage.getItem('baihepailei-theme')
-  return saved === 'light' ? 'light' : 'dark'
-}
-
 export default function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>('dark')
 
   useEffect(() => {
-    const initial = readInitialTheme()
-    setTheme(initial)
-    document.documentElement.dataset.theme = initial
+    setTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark')
   }, [])
 
   function toggleTheme() {
     const next = theme === 'dark' ? 'light' : 'dark'
     setTheme(next)
     document.documentElement.dataset.theme = next
-    window.localStorage.setItem('baihepailei-theme', next)
+    try {
+      window.localStorage.setItem('baihepailei-theme', next)
+    } catch {
+      // The current page can still change themes when storage is disabled.
+    }
   }
 
   const label =

@@ -108,15 +108,6 @@ body {
   color: #fff;
 }
 
-.release-home {
-  place-items: start center;
-}
-
-.release-home .home-stack {
-  width: min(1120px, 100%);
-  gap: 24px;
-}
-
 .release-hero {
   position: relative;
   width: 100%;
@@ -861,10 +852,6 @@ body {
     padding: 9px 11px;
   }
 
-  .release-home {
-    padding: 24px 14px 54px;
-  }
-
   .release-hero {
     border-radius: 22px;
   }
@@ -1489,14 +1476,6 @@ body {
   margin: 0;
   color: var(--release-muted);
   line-height: 1.65;
-}
-
-.release-home-guide {
-  margin: 0;
-}
-
-.release-method-note-public {
-  align-items: center;
 }
 
 .release-grade-row-detailed {

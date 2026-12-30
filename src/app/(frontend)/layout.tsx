@@ -49,8 +49,8 @@ export const metadata: Metadata = {
 }
 
 const navItems = [
-  { href: '/works', label: '作品' },
-  { href: '/compare', label: '对比' },
+  { href: '/works', label: '作品', fullLabel: '作品资料库' },
+  { href: '/compare', label: '对比', fullLabel: '作品对比' },
   { href: '/ratings', label: '评级原则' },
   { href: '/recommendations', label: '安心向' },
   { href: '/updates', label: '最近更新' },
@@ -60,7 +60,11 @@ const navItems = [
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const adsEnabled = process.env.NEXT_PUBLIC_ADSTERRA_ENABLED === 'true'
   return (
-    <html data-content-scope="ordinary" data-scroll-behavior="smooth" lang="zh-CN">
+    <html data-content-scope="ordinary" data-scroll-behavior="smooth" lang="zh-CN" suppressHydrationWarning>
+      <head>
+        {/* Apply the saved theme before the browser chooses the homepage illustration. */}
+        <script>{`try{document.documentElement.dataset.theme=localStorage.getItem('baihepailei-theme')==='light'?'light':'dark'}catch{}`}</script>
+      </head>
       <body>
         <div className="site-shell">
           <header className="site-header">
@@ -72,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
             <nav className="site-nav" aria-label="主导航">
               {navItems.map((item) => (
-                <Link href={item.href} key={item.href}>
+                <Link href={item.href} key={item.href} aria-label={item.fullLabel}>
                   {item.label}
                 </Link>
               ))}

@@ -46,8 +46,6 @@
 .compare-page .collection-heading .library-shortcuts, .reading-notes .collection-heading .library-shortcuts { margin-top: 0; }
 .compare-page .compare-picker { padding: clamp(1rem, 2.5vw, 1.5rem); margin-bottom: 1.25rem; }
 .reading-notes > .reading-case { margin-block: 1.3rem; }
-.reading-previews article { display: flex; flex-direction: column; align-items: flex-start; }
-.reading-previews .edition-jump { margin-top: auto; }
 .compare-page .library-search { width: 100%; max-width: 42rem; margin: 0; }
 .compare-picker, .compare-slot, .compare-results li > div { min-width: 0; overflow-wrap: anywhere; }
 .compare-picker input, #pair, #matches { scroll-margin-block-start: 7rem; }

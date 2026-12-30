@@ -93,6 +93,20 @@ try {
   assert.equal(await publisherFile.text(), 'google.com, pub-3988080014945439, DIRECT, f08c47fec0942fa0\n')
 
   const homepage = await (await response('/')).text()
+  const homeContent = homepage.match(/<main\b[^>]*>(.*?)<\/main>/s)?.[1] || ''
+  const reminder = homeContent.match(/<aside\b[^>]*aria-labelledby="rating-reminder"[^>]*>(.*?)<\/aside>/s)?.[1] || ''
+  assert.match(homeContent, /<form\b[^>]*action="\/search"[^>]*>.*?id="home-search-input"[^>]*name="q"/s)
+  assert.match(reminder, /社区反馈.*可能有误.*连载作品.*意外转折.*最新剧情/s)
+  assert.match(reminder, /href="\/feedback"/)
+  assert.ok(homeContent.indexOf('</form>') < homeContent.indexOf(reminder))
+  assert.ok(homeContent.indexOf(reminder) < homeContent.indexOf('安心向作品'))
+  assert.doesNotMatch(homeContent.split(reminder)[0], /<details\b/, 'rating reminder must be visible without expanding a section')
+  for (const mode of ['day', 'night']) {
+    const illustration = await response(`/ui/lily-reading-${mode}.webp`)
+    assert.equal(illustration.status, 200)
+    assert.match(illustration.headers.get('content-type') || '', /^image\/webp\b/)
+    await illustration.body?.cancel()
+  }
   const head = homepage.match(/<head>(.*?)<\/head>/s)?.[1] || ''
   assert.match(head, /<meta name="google-adsense-account" content="ca-pub-3988080014945439"/)
   const adSlot = /<aside [^>]*data-ad-provider="adsterra"[^>]*>/
