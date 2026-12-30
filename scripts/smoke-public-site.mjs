@@ -108,6 +108,9 @@ try {
     await illustration.body?.cancel()
   }
   const head = homepage.match(/<head>(.*?)<\/head>/s)?.[1] || ''
+  const favicon = await response('/favicon.ico')
+  assert.equal(favicon.status, 200)
+  assert.deepEqual(Buffer.from(await favicon.arrayBuffer()), readFileSync('src/app/favicon.ico'))
   assert.match(head, /<meta name="google-adsense-account" content="ca-pub-3988080014945439"/)
   const adSlot = /<aside [^>]*data-ad-provider="adsterra"[^>]*>/
   const loader = /<script [^>]*src="https:\/\/(?:pagead2\.googlesyndication\.com|bauval\.org)\//
