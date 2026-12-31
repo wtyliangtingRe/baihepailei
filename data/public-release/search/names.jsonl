@@ -5221,7 +5221,7 @@
 {"id":"9591","title":"Doraemon: Treasure of the Shinugumi Mountain","reading":["どらえもん しにがみやまのたからもの","doraemon shinigamiyamanotakaramono"],"site":{"zh":"哆啦A梦 死神山的宝物"},"labels":{"ja":"ドラえもん 死神山の宝物","en":"Doraemon: Treasure of the Shinigami Mountain"},"people":["のび太","ドラえもん"],"clues":["受到寻宝冒险故事启发 男孩在储藏间寻找藏宝图 机械猫拿出寻宝游戏套装"]}
 {"id":"9592","title":"Dorami & Doraemon: Robot Gakkou Nanafushigi?!","people":["ドラミ","Dorami","ドラ ザ キッド","Dora the Kid"],"reading":["どらみ&どらえもんず ろぼっとがっこうななふしぎ!?","dorami&doraemonzu robottogakkounanafushigi!?"],"chinese":"哆啦美与哆啦A梦七小子 机器人学校七不思议","labels":{"en":"Dorami & Doraemons: Robot School's Seven Mysteries"},"topics":["机器人","毕业典礼"]}
 {"id":"9593","title":"Dorami & Doraemons: Space Land Kiki Ippatsu!","people":["ドラミ","Dorami"],"reading":["どらみ&どらえもんず うちゅう(すぺーす)らんどききいっぱつ!","dorami&doraemonzu uchuu(supeesu)randokikiippatsu!"],"chinese":"哆啦美与哆啦A梦七小子 宇宙乐园之千钧一发","labels":{"ja":"ドラミ&ドラえもんズ 宇宙（スペース）ランド危機イッパツ！","zh":"哆啦美与哆啦A梦七小子 宇宙乐园之千钧一发"}}
-{"id":"9594","title":"Dorami-chan: Aoi Straw Hat","reading":["どらみちゃん あおいすとろーはっと","doramichan aoisutoroohatto"],"names":[["哆啦美 青色的稻草人","zh","https://bgm.tv/subject/121744"]],"chinese":"哆啦美 青色的稻草人","labels":{"en":"Dorami-chan: A Blue Straw Hat"},"people":["ドラミ","クロウ"],"clues":["未来东京 稻草人形的机器人 落下东西 送失物 跟进怪屋 误入另一个世界 被拒绝参加公主舞会"]}
+{"id":"9594","title":"Dorami-chan: Aoi Straw Hat","reading":["どらみちゃん あおいすとろーはっと","doramichan aoisutoroohatto"],"names":[["哆啦美 青色的稻草人","zh","https://bgm.tv/subject/121744"]],"chinese":"哆啦美 青色的稻草人","labels":{"en":"Dorami-chan: A Blue Straw Hat"},"people":["ドラミ","クロウ"],"clues":["未来东京 稻草 机器人 稻草人造型 落下东西 送失物 跟进怪屋 误入另一个世界 公主舞会 被拒之门外 前往城堡"]}
 {"id":"9595","title":"Dorami-chan: Arara Shounen Sanzoku-dan!","people":["ドラミ","Dorami"],"reading":["どらみちゃん あらら♥しょうねんさんぞくだん!","doramichan arara♥shounensanzokudan!"],"labels":{"en":"The Kid Gang of Bandits","ja":"ドラミちゃん アララ♥少年山賊団!"}}
 {"id":"9596","title":"Dorami-chan: Hello Kyouryuu Kids!!","reading":["どらみちゃん はろーきょうりゅうきっず","doramichan harookyouryuukizzu"],"chinese":"哆啦美与哈啰小恐龙","labels":{"ja":"ドラミちゃん ハロー恐竜キッズ","zh":"哆啦美与哈啰小恐龙","en":"Dorami-chan: Hello Dino Kids!!"},"people":["Dorami"],"clues":["二十二世纪的伙伴乘时光机回到史前 验证鸟类是否由恐龙演化而来"]}
 {"id":"9597","title":"Dorami-chan: Mini-Dora SOS","reading":["どらみちゃん みにどらSOS!!!","doramichan minidoraSOS!!!"],"names":[["哆啦美 迷你哆啦SOS!!!","zh","https://bgm.tv/subject/121740"]],"chinese":"哆啦美 迷你哆啦SOS!!!","site":{"en":"Dorami: Mini-Dora SOS!!!"},"people":["哆啦美","野比大雄","雄助"],"clues":["订购单字迹潦草 送货机器人把迷你哆啦错送到二十二年后大雄儿子家"]}
@@ -5638,7 +5638,7 @@
 {"id":"10032","title":"ELEMON","reading":["えれもん","eremon"],"site":{"zh":"埃尔梅隆"}}
 {"id":"10033","title":"Elena Evoy Gwanchal Ilji","people":["일레나 에보이","Elena Evoy"],"site":{"ja":"エレナ・エボイ 觀察日記"}}
 {"id":"10034","title":"Elf Ban Kakyuusei: Anata Dake o Mitsumete...","reading":["えるふはんしたきゅうなま あなただけをみつめて...","erufuhanshitakyuunama anatadakewomitsumete..."],"chinese":"下级生 OVA","topics":["寄宿"]}
-{"id":"10035","title":"Elf ni Inmon wo Tsukeru Hon The Animation","site":{"zh":"给精灵取名字的书 动画","ja":"elfにインモンをつくる本 アニメーション"}}
+{"id":"10035","title":"Elf ni Inmon wo Tsukeru Hon The Animation","site":{"zh":"给精灵刻上淫纹的书 动画版","en":"A Book About Marking Elves: The Animation"},"names":[["エルフに淫紋を付ける本 The Animation","ja","https://www.suruga-ya.jp/product/detail/128087434"]],"clues":["Ninokoya同人作品的动画版 第一卷LEVEL 1由Showten于二〇二四年十一月发行"]}
 {"id":"10036","title":"Elf no Futagohime: Willan to Arsura","site":{"en":"The Two Princesses: Willan and Arsura"},"topics":["公主","双胞胎","精灵"]}
 {"id":"10037","title":"Elf no Wakaokusama","site":{"en":"The Elf's Wakaokusama"},"topics":["精灵"]}
 {"id":"10038","title":"Elf no Yomeiri","reading":["えるふのよめいり","erufunoyomeiri"]}
@@ -5774,7 +5774,7 @@
 {"id":"10190","title":"Escape","reading":["えすけーぷ","esukeepu"],"topics":["旅行"]}
 {"id":"10192","title":"Escape Journey","reading":["えすけーぷじゃーにー","esukeepujaanii"],"chinese":"爱的逃避之旅","topics":["大学","女高中生"]}
 {"id":"10193","title":"Escha Chron","reading":["えすかくろん","esukakuron"],"site":{"zh":"埃斯卡克隆"},"labels":{"ja":"エスカクロン"}}
-{"id":"10194","title":"Esper Bishoujo Manami","site":{"en":"Esper Beauty Manami"}}
+{"id":"10194","title":"Esper Bishoujo Manami","site":{"zh":"超能力美少女真奈美"},"names":[["Beautiful Esper Girl Manami","en","https://www.mymanga.fr/anime/esper-bishoujo-manami-3839"],["エスパー美少女まなみ","ja","https://anime2.hamaken.site/ja/anime/10970"]],"people":["まなみ"],"clues":["女主角用超能力惩治邪恶 争做最出色的超能力战士"]}
 {"id":"10195","title":"Esper Mami","reading":["えすぱーまび","esupaamabi"],"site":{"zh":"ESP魔美"},"topics":["超能力"]}
 {"id":"10196","title":"Esper Mami Pilot Film","people":["佐倉魔美","Mami Sakura"],"reading":["えすぱーまび ぱいろっとふぃるむ","esupaamabi pairottofirumu"],"site":{"zh":"ESP魔美 航空员电影"}}
 {"id":"10197","title":"Esper na Watashi ga Joushi to Kekkon Suru Koto ni Narimashite","reading":["えすぱーなわたしがじょうしとけっこんすることになりまして","esupaanawatashigajoushitokekkonsurukotoninarimashite"]}
@@ -5982,7 +5982,7 @@
 {"id":"10416","title":"FLCL","reading":["ふりくり","furikuri"],"labels":{"ja":"フリクリ"}}
 {"id":"10417","title":"FLCL","reading":["ふりくり","furikuri"]}
 {"id":"10418","title":"FLCL: Shoegaze","reading":["ふりくり Shoegaze","furikuri Shoegaze"],"labels":{"ja":"フリクリ Shoegaze"},"topics":["异世界"]}
-{"id":"10419","title":"Fleur The Animation","site":{"zh":"Fleur 电视动画","ja":"フラール The Animation"},"labels":{"en":"Fleur The Animation"}}
+{"id":"10419","title":"Fleur The Animation","site":{"zh":"花朵 动画版","ja":"フルール アニメ版"},"labels":{"en":"Fleur The Animation"},"names":[["Fleur The Animation","en","https://theanimelist.net/anime/fleur-the-animation"]],"clues":["二〇二四年冬季推出的漫画改编双集OVA"]}
 {"id":"10420","title":"Flip Flappers","reading":["ふりっぷふらっぱーず","furippufurappaazu"],"chinese":"轻拍翻转小魔女","labels":{"ja":"フリップフラッパーズ"}}
 {"id":"10421","title":"Flip Flip Slowly","reading":["ふりっぷ・ふりっぷ・すろーりー","furippu・furippu・suroorii"],"site":{"zh":"弗里普·弗里普·斯洛里"},"topics":["乡村","图书管理员"]}
 {"id":"10422","title":"Flipper","reading":["ふりっぱー","furippaa"]}
@@ -5998,7 +5998,7 @@
 {"id":"10432","title":"Flowers","reading":["ふらわーず","furawaazu"],"chinese":"花心同棲愛","topics":["邻居"]}
 {"id":"10433","title":"FLOWERS: Le volume sur printemps","reading":["FLOWERS ―Le volume sur printemps- ふらわーず〈はるへん〉","FLOWERS  Le volume sur printemps- furawaazu<haruhen>"],"site":{"zh":"FLOWERS——春篇"},"topics":["女校"]}
 {"id":"10434","title":"flutter of birds II: Tenshi-tachi no Tsubasa","reading":["flutter of birds II てんしたちのつばさ","flutter of birds II tenshitachinotsubasa"],"site":{"zh":"鸟翼轻扬Ⅱ 天使之翼","en":"Flutter of Birds II: Angels' Wings"},"people":["Shin'ya"],"clues":["英日混血青年从英国到白雪覆盖的小镇 探访亡母故乡 父母相识结婚的地方"]}
-{"id":"10435","title":"flutter of birds: Tori-tachi no Habataki","site":{"ja":"鳥のふわり:トリタチノハバタキ"}}
+{"id":"10435","title":"flutter of birds: Tori-tachi no Habataki","site":{"zh":"群鸟振翅","en":"Flutter of Birds: The Flapping of Wings"},"names":[["flutter of birds～鳥達の羽ばたき～","ja","https://anime2.hamaken.site/ja/anime/9426"]],"people":["Yusaku"],"clues":["医学生 离乡八年后回乡 到叔叔的乡村诊所暑期实习 火车上遇到心动的女子"]}
 {"id":"10437","title":"Fly High","chinese":"為愛高飛"}
 {"id":"10438","title":"FOCUS ON YOU","reading":["ふぉーかす・おん・ゆー","fookasu・on・yuu"],"site":{"zh":"焦点在你"},"topics":["大学","模特"]}
 {"id":"10439","title":"Focusing","reading":["Focusing:ふぉーかしんぐ","Focusing:fookashingu"],"site":{"zh":"聚焦:聚焦"},"topics":["摄影","重逢"]}
@@ -6091,10 +6091,10 @@
 {"id":"10533","title":"Fujoshi, Rikai no Aru Kare-kun to Kekkon shita.","names":[["腐女子、理解のある彼くんと結婚した。","ja","https://booklive.jp/product/index/title_id/20124344/vol_no/001"]],"reading":["ふじょし、りかいのあるかれくんとけっこんした。","fujoshi,rikainoarukarekuntokekkonshita."],"site":{"zh":"腐女子与有理解的他结婚了"}}
 {"id":"10534","title":"Fujou wo Nuguu Hito","reading":["ふじょうをぬぐうひと","fujouwonuguuhito"],"site":{"zh":"拭去污秽的人"}}
 {"id":"10535","title":"Fujouri na Atashitachi","reading":["ふじょうりなあたしとおる","fujourinaatashitooru"],"chinese":"不合理的我们"}
-{"id":"10536","title":"Fujun Isei Kouyuu: Taisetsu na Kimi e","site":{"en":"Fujun Isei Kouyuu: A Precious You"}}
+{"id":"10536","title":"Fujun Isei Kouyuu: Taisetsu na Kimi e","site":{"en":"Improper Relations: To My Dearest","zh":"不纯异性交往 致珍贵的你"},"names":[["不純異性交遊 ～大切な君へ～","ja","https://myanimeshelf.com/anime/11531_Fujun_Isei_Kouyuu%3A_Taisetsu_na_Kimi_e"]],"clues":["Milky制作的两集录像动画 二〇〇二年十一月和十二月分卷发行"]}
 {"id":"10537","title":"Fujunna Renai","reading":["ふじゅんなれんあい","fujunnaren'ai"],"chinese":"不洁之爱"}
 {"id":"10538","title":"Fukai Nemuri no Hana","reading":["ふかいねむりのはな","fukainemurinohana"],"chinese":"深眠花"}
-{"id":"10539","title":"Fukai ni Nemuru Oujo no Abaddon THE ANIMATION","site":{"zh":"藏在暗处的公主的阿邦多 ANIMATION"}}
+{"id":"10539","title":"Fukai ni Nemuru Oujo no Abaddon THE ANIMATION","site":{"zh":"沉眠于腐界的公主之阿巴顿 动画版","en":"Abaddon: Princess of the Decay, The Animation"},"names":[["腐界に眠る王女のアバドーン THE ANIMATION","ja","https://theanimelist.net/anime/fukai-ni-nemuru-oujo-no-abaddon-the-animation"]],"people":["山之辺"],"clues":["大学教授和助手获准探索古老的绫小路宅邸 恐怖游戏衍生单集OVA"]}
 {"id":"10540","title":"Fukai no to, Atsui no. Toshishita Futari no Kyuu Ai Koui","reading":["ふかいのと、あついの。―とししたふたりのきゅうあいこうい―","fukainoto,atsuino..toshishitafutarinokyuuaikouii"]}
 {"id":"10541","title":"Fukakai na Boku no Subete wo","reading":["ふかかいなぼくのすべてを","fukakainabokunosubetewo"],"chinese":"不可解的我的一切","topics":["咖啡馆"]}
 {"id":"10542","title":"Fukigen na Koushaku-sama wa Uso Hakkenki Tsuki Reijou no Torisetsu wo Goshomou desu: Ophelia ni wa Uso wa Tsukenai","reading":["ふきげんなこうしゃくさまはうそはっけんうつわつきれいじょうのとりせつをごしょもうです ―おふぃーりあにはうそはつけない―","fukigennakoushakusamahausohakkenutsuwatsukireijounotorisetsuwogoshomoudesu  ofiirianihausohatsukenaii"],"site":{"zh":"闹脾气的公爵想要测谎千金的使用说明书 没人能骗过奥菲莉娅"},"people":["Ophelia"],"clues":["伯爵千金 能识破谎言 不愿与人相处 过着隐居生活"]}
@@ -6313,7 +6313,7 @@
 {"id":"10761","title":"Futatabime no Koi wa, Amakute Abunai: Cool na Moto Kare no to Ai Sex Kara wa Nigerarenai","reading":["にどめのこいは、あまくてあぶない~くーるなもとかれのしつあいせっくすからはにげられない~","nidomenokoiha,amakuteabunai~kuurunamotokarenoshitsuaisekkusukarahanigerarenai~"],"topics":["编辑"]}
 {"id":"10763","title":"Futatsu no Spica","people":["鴨川アスミ","Asumi Kamogawa","ライオンさん","Lion-san","宇喜多万里香","Marika Ukita","府中野新之介","Shinnosuke Fuchuuya","近江圭","Kei Oumi","鈴木秋","Shuu Suzuki"],"reading":["ふたつのすぴか","futatsunosupika"],"chinese":"我要上太空","topics":["幽灵"]}
 {"id":"10764","title":"Futatsu no Spica","people":["鴨川アスミ","Asumi Kamogawa","ライオンさん","Lion-san","宇喜多万里香","Marika Ukita","府中野新之介","Shinnosuke Fuchuuya","近江圭","Kei Oumi","鈴木秋","Shuu Suzuki"],"reading":["ふたつのすぴか","futatsunosupika"],"chinese":"我要上太空","topics":["夏日祭","太空服"]}
-{"id":"10765","title":"Futei with… The Animation: Hitozuma Nanpa NTR Onsen - Ryokousaki de Nakayoku Tanetsuke Saremashita","site":{"ja":"フェテイwith... アニメ:ひとづまなんぱNTR温泉 - ロケーションでなかやくたねすけさめした"}}
+{"id":"10765","title":"Futei with… The Animation: Hitozuma Nanpa NTR Onsen - Ryokousaki de Nakayoku Tanetsuke Saremashita","site":{"zh":"不贞相伴 动画版 温泉旅行中的搭讪与背叛","en":"Infidelity With… The Animation: Hot Spring Betrayal"},"names":[["不貞 with... THE ANIMATION","ja","https://www.suruga-ya.jp/product/detail/141006724"]],"clues":["Pink Pineapple于二〇二三年三月发行的温泉旅行篇"]}
 {"id":"10766","title":"Futeki ni Romance","reading":["ふてきにろまんす","futekiniromansu"],"topics":["女高中生"]}
 {"id":"10767","title":"Futometic Love","reading":["futomechikkurabu"]}
 {"id":"10768","title":"Futsal Boys!!!!! Short Anime","reading":["Futsal Boys!!!!! しょーとあにめ","Futsal Boys!!!!! shootoanime"],"site":{"zh":"Futsal Boys!!!!! 短篇动画"},"labels":{"en":"Futsal Boys!!!!! Specials"},"clues":["动画第六卷 蓝光附赠 特典短片"]}
@@ -6464,7 +6464,7 @@
 {"id":"10925","title":"Gakuen no Hime Kouryaku Hajimetara Shuraba ni Natteta Ken","reading":["がくえんのひめこうりゃくはじめたらしゅらばになってたけん","gakuennohimekouryakuhajimetarashurabaninattetaken"],"site":{"zh":"攻略学园大小姐后陷入修罗场"}}
 {"id":"10927","title":"Gakuen Ouji","reading":["がくえんおうじ","gakuenouji"],"romanized":"Gakuen Prince","chinese":"学园王子","site":{"en":"School Prince"}}
 {"id":"10928","title":"Gakuen Police","reading":["がくえんぽりーちぇ","gakuenporiiche"],"romanized":"Gakuen Polizi","chinese":"校园卧底","topics":["女校"]}
-{"id":"10929","title":"Gakuen Saimin Reido","site":{"en":"School of Saimin Reido"}}
+{"id":"10929","title":"Gakuen Saimin Reido","site":{"en":"Hypnotized at School","zh":"学园催眠隶奴","ja":"学園催眠隷奴"},"clues":["利用装置催眠他人改变意愿 学园背景三集动画"]}
 {"id":"10930","title":"Gakuen Senki Muryou","people":["村田始","Hajime Murata","統原無量","Muryou Subaru","守山那由多","Nayuta Moriyama","守機瞬","Shun Morihata"],"reading":["がくえんせんきむりょう","gakuensenkimuryou"],"chinese":"学园战记无量","topics":["校服","超能力","转学生"]}
 {"id":"10932","title":"Gakuen Sodom","site":{"en":"School of Sodom"},"topics":["教师","校园"]}
 {"id":"10933","title":"Gakuen Sousei Nekoten!","reading":["がくえんそうせいねこてん!","gakuensouseinekoten!"],"chinese":"學園創世貓天!"}
@@ -7292,7 +7292,7 @@
 {"id":"11820","title":"Guutara Kitsune","reading":["guutarakitsune"]}
 {"id":"11821","title":"Guuzen ga Nokosu Mono - Kioku Senmei II","reading":["ぐうぜんがのこすもの きおくせんめい2","guuzenganokosumono kiokusenmei2"],"site":{"zh":"偶然留下之物 记忆鲜明2"}}
 {"id":"11822","title":"Guuzen Tasuketa Bishoujo ga Naze ka Ore ni Natsuite Shimatta Ken ni Tsuite","names":[["偶然助けた美少女がなぜか俺に懐いてしまった件について","ja","https://www.cmoa.jp/title/364466/"]],"reading":["ぐうぜんたすけたびしょうじょがなぜかおれにふところいてしまったけんについて","guuzentasuketabishoujoganazekaorenifutokoroiteshimattakennitsuite"],"site":{"zh":"关于偶然帮助了我的美少女不知为何竟对我产生了依赖的事","en":"About the Incident Where the Pretty Girl I Accidentally Helped Unexpectedly Became Attached to Me"}}
-{"id":"11823","title":"Guy","site":{"ja":"ギー"}}
+{"id":"11823","title":"Guy","site":{"zh":"盖伊 妖魔觉醒","en":"Guy: Awakening of the Demon"},"names":[["ガイ 妖魔覚醒","ja","https://www.allcinema.net/cinema/88413"]],"people":["Guy","Raina"],"clues":["关联动画书中 宇宙海盗与搭档在漂流船遭袭随后前往监狱星球"]}
 {"id":"11824","title":"Guzhu Ta Yao Baozhe Cai Neng Shuijiao","chinese":"雇主她要抱着才能睡觉","site":{"ja":"雇主は抱かれてこそ眠れる"}}
 {"id":"11825","title":"Guzu na Onna Bakari ja Nai Ze","reading":["ぐずなおんなばかりじゃないぜ","guzunaonnabakarijanaize"]}
 {"id":"11826","title":"GW to Kase-san.","reading":["GWとかせさん。","GWtokasesan."],"topics":["生日"]}
@@ -7340,7 +7340,7 @@
 {"id":"11876","title":"Gyutte Motto, Tsunaide","reading":["gyutte motto,tsunaide"],"site":{"zh":"紧紧地 更多、连在一起","en":"Hug and Connect More"}}
 {"id":"11877","title":"H na Ane to NEET na Boku to","reading":["Hなあねとにーとなぼくと","Hnaanetoniitonabokuto"],"chinese":"花癡姊姊與尼特族的我"}
 {"id":"11878","title":"H na Fuushuu ga Aru Inaka kara Kita Tatashi wa, Tokai no Hou ga H Dai to Omotta.","reading":["Hなふうしゅうがあるいなかからきたわたしは、 とかいのほうがHだとおもった。","Hnafuushuugaaruinakakarakitawatashiha, tokainohougaHdatoomotta."],"site":{"zh":"我来自一个有H风俗的乡下地方,后来觉得城市才更H。"}}
-{"id":"11879","title":"H na Gishi Series The Animation","site":{"ja":"Hなギシシリーズ ザ アニメーション"},"labels":{"en":"H na Gishi Series The Animation"}}
+{"id":"11879","title":"H na Gishi Series The Animation","site":{"zh":"性感义姐系列 动画版","en":"The Naughty Stepsister Series: The Animation"},"romanized":"H na Gishi Series The Animation","names":[["Hな義姉シリーズ The Animation","ja","https://anime2.hamaken.site/ja/anime/23839"]],"clues":["SHOW-TEN出品的义姐题材动画系列 二〇二五年十月与十二月两卷"]}
 {"id":"11880","title":"H na...","reading":["Hna..."]}
 {"id":"11881","title":"H.P. Lovecraft no Dunwich Horror Sonohoka no Monogatari","reading":["H・P・らゔくらふとの だにっち・ほらー そのほかのものがたり","H・P・ravukurafutono danitchi・horaa sonohokanomonogatari"],"names":[["H·P·洛夫克拉夫特的邓维奇恐怖故事","zh","https://bgm.tv/subject/219904"]],"chinese":"H·P·洛夫克拉夫特的邓维奇恐怖故事","site":{"en":"H.P. Lovecraft's The Dunwich Horror and Other Stories"},"clues":["黏土木偶和微缩场景改编三篇恐怖小说 屋中画 邓维奇恐怖事件 节日"]}
 {"id":"11883","title":"H2","people":["国見比呂","Hiro Kunimi","橘英雄","Hideo Tachibana","雨宮ひかり","Hikari Amamiya","古賀春華","Haruka Koga"],"reading":["H2[えいち・つー]","H2[eichi・tsuu]"],"topics":["棒球","足球","青梅竹马"]}
@@ -7570,7 +7570,7 @@
 {"id":"12124","title":"Hana Nite Sourou","reading":["はなにてそうろう","hananitesourou"],"romanized":"Hana nite Sourou"}
 {"id":"12125","title":"Hana no Asuka-gumi!","reading":["はなのあすかくみ!","hananoasukakumi!"],"romanized":"Hana no Asukagumi!","chinese":"花之飞鸟组!"}
 {"id":"12126","title":"Hana no Iro","reading":["はなのいろ","hananoiro"],"site":{"zh":"花的颜色"}}
-{"id":"12127","title":"Hana no Joshi Ana: Newscaster Etsuko","site":{"en":"Girl with Flowers Ana: News Anchor Etsuko"}}
+{"id":"12127","title":"Hana no Joshi Ana: Newscaster Etsuko","site":{"en":"Star Announcer: Newscaster Etsuko","zh":"花样女主播 新闻播音员悦子"},"names":[["花の女子アナ ニュースキャスター・悦子","ja","https://trackgeek.net/anime/2955"]],"people":["悦子"],"clues":["新闻女主播题材 二〇〇四年发行的两集Discovery系列动画"]}
 {"id":"12128","title":"Hana no Ko Lunlun","reading":["はなのこるんるん","hananokorunrun"],"topics":["旅行"]}
 {"id":"12129","title":"Hana no Koe","names":[["はなのこえ","ja","https://mangadex.org/title/01939907-5f6e-4007-8a6f-220085de3d96"],["花情曲(はなのこえ)","ja","https://mangadex.org/title/01939907-5f6e-4007-8a6f-220085de3d96"]],"people":["宋 貴祥","待春"],"reading":["かじょうきょく","kajoukyoku"],"chinese":"花情曲","topics":["公主","婚礼"]}
 {"id":"12130","title":"Hana no Kouji","reading":["はなのこうじ","hananokouji"],"site":{"zh":"花的小路","en":"Path of Flowers"}}
@@ -8732,7 +8732,7 @@
 {"id":"13340","title":"Houkago Kitaku Biyori","people":["佐藤直希","Naoki Satou","佐藤瞬","Shun Satou"],"reading":["ほうかごきたくびより","houkagokitakubiyori"],"topics":["初中","学姐","校园","足球"]}
 {"id":"13341","title":"Houkago Knife","reading":["ほうかごないふ","houkagonaifu"],"site":{"zh":"放学后刀"},"topics":["教师","编辑"]}
 {"id":"13342","title":"Houkago Kotsukuri Seikyouiku: Pure de Sukebe na Hatsuiku Iiko ni Man to Man Nakadashi","reading":["ほうかごこつくりせいきょういく-ぴゅあですけべなはついくよいこにまんつーまんなかでし-","houkagokotsukuriseikyouiku-pyuadesukebenahatsuikuyoikonimantsuumannakadeshi-"]}
-{"id":"13343","title":"Houkago Mania Club: Koi no Hoshii no - THE ANIMATION","site":{"zh":"花之梦动漫俱乐部:想恋爱的那年 - THE ANIMATION","ja":"ほっかごマニアクラブ:恋のほしみの - THE ANIMATION"}}
+{"id":"13343","title":"Houkago Mania Club: Koi no Hoshii no - THE ANIMATION","site":{"zh":"放学后的狂热俱乐部 想要浓烈的爱 动画版"},"names":[["After School Mania Club The Animation","en","https://www.animecharactersdatabase.com/fr/source.php?id=111504"],["放課後マニア倶楽部 -濃いの欲しいの- The Animation","ja","https://www.animecharactersdatabase.com/fr/source.php?id=111504"]],"clues":["放学后的社团鼓励成员通过聊天相互了解 促成约会"]}
 {"id":"13344","title":"Houkago Meeting","reading":["ほうかごみーてぃんぐ","houkagomiiteingu"],"site":{"zh":"放学后会议","en":"After School Meeting"}}
 {"id":"13345","title":"Houkago Nijigenme!","reading":[" じげんめ!"," jigenme!"],"site":{"zh":"放学后真厉害!"}}
 {"id":"13346","title":"Houkago no Breath","people":["クワッス","Kuwassu","ホゲータ","Hogator","ホーマ","Houma","オハラ","Ohara","アリキス","Aliquis","マスカーニャ","Masquernya"],"reading":["ほうかごのぶれす","houkagonoburesu"],"site":{"zh":"放学后的呼吸"},"topics":["旅行"]}
@@ -8997,7 +8997,7 @@
 {"id":"13627","title":"Idol-i Naege Jipchakanda","reading":["あいどるがわたしにしゅうちゃくします","aidorugawatashinishuuchakushimasu"],"site":{"zh":"偶像执着于我"},"topics":["偶像","搬家","邻居"]}
 {"id":"13628","title":"Idol-sama no Yoru no Okao","reading":["あいどるようのよるのおかお","aidoruyounoyorunookao"],"chinese":"偶像男友的假面","topics":["偶像"]}
 {"id":"13629","title":"IDOL×IDOL STORY!","site":{"zh":"偶像×偶像故事!(IDOL×IDOL STORY!)","ja":"アイドル×アイドルストーリー!(IDOL×IDOL STORY!)"},"topics":["偶像","选秀"]}
-{"id":"13630","title":"Idol☆Sister","site":{"zh":"偶像☆姐姐","ja":"アイドル☆シスター"},"labels":{"en":"Idol☆Sister"}}
+{"id":"13630","title":"Idol☆Sister","site":{"zh":"偶像☆妹妹"},"labels":{"en":"Idol☆Sister"},"names":[["アイドル☆シスター","ja","https://www.animecharactersdatabase.com/jp/animeni.php?id=110459"]],"people":["Ayaka Takano","Maina Ooizumi","Maki Kamii"],"clues":["三人偶像组合 Platinum Kiss 由其中一名成员的哥哥担任经纪人"]}
 {"id":"13631","title":"IDOLiSH7: First BEAT! Gekijou Soushuuhen - Kouhen","reading":["あいどりっしゅせぶん First BEAT! げきじょうそうしゅうへん こうへん","aidorisshusebun First BEAT! gekijousoushuuhen kouhen"],"site":{"zh":"心动七人组 First BEAT! 电影总集篇 下篇"},"labels":{"en":"IDOLiSH7: First BEAT! Theatrical Compilation - Part II"},"topics":["偶像"]}
 {"id":"13632","title":"IDOLiSH7: First BEAT! Gekijou Soushuuhen - Zenpen","reading":["あいどりっしゅせぶん First BEAT! げきじょうそうしゅうへん ぜんぺん","aidorisshusebun First BEAT! gekijousoushuuhen zenpen"],"site":{"zh":"心动七人组 First BEAT! 电影总集篇 前篇"},"labels":{"en":"IDOLiSH7: First BEAT! Theatrical Compilation"},"topics":["寄宿"]}
 {"id":"13633","title":"IDOLiSH7: Kikkou no Quarter","people":["亥清悠","Haruka Isumi","狗丸トウマ","Touma Inumaru","御堂虎於","Torao Midou","棗巳波","Minami Natsume"],"reading":["あいどりっしゅせぶん: きっこうのくぉーたー","aidorisshusebun: kikkounokuootaa"]}
@@ -9218,7 +9218,7 @@
 {"id":"13864","title":"Inbi","reading":["inbi"]}
 {"id":"13865","title":"Inbo","names":[["淫母 -いんぼ-","ja","https://anilist.co/anime/3896"],["The Sleazy Family (1)","en","https://anilist.co/anime/3896"]],"reading":["いんはは -いんぼ-","inhaha -inbo-"]}
 {"id":"13866","title":"Inbound Mura no Christie","reading":["いんばうんどむらのくりすてぃ","inbaundomuranokurisutei"],"site":{"en":"Christy of the Porn Bound Village"}}
-{"id":"13867","title":"InCha Couple ga You Gal-tachi to SEX Training Suru Hanashi","site":{"ja":"インチャ・カウプルがYOUギャルたちとSEXトレーニングする話"}}
+{"id":"13867","title":"InCha Couple ga You Gal-tachi to SEX Training Suru Hanashi","site":{"zh":"内向情侣和外向辣妹的性爱特训","en":"An Introverted Couple's Intimacy Training With Outgoing Gals"},"names":[["陰キャカップルが陽ギャル達とSEXトレーニングする話","ja","https://acteaminfo.hu/projektek/anime-ova/incha-couple-ga-you-gal-tachi-to-sex-training-suru-hanashi/"]],"clues":["二〇二四年九月开始的两集OVA 内向情侣与外向辣妹题材"]}
 {"id":"13869","title":"Incubus","reading":["いんきゅばす","inkyubasu"]}
 {"id":"13870","title":"Incubus-kun wa Manpuku wo Shiranai","reading":["いんきゅばすくんはまんぷくをしらない","inkyubasukunhamanpukuwoshiranai"],"site":{"zh":"incubus君是不知饱腹的"}}
 {"id":"13872","title":"Indigo Blue","reading":["いんでぃご・ぶるー","indigo・buruu"],"topics":["小说家","画家","编辑"]}
@@ -9236,12 +9236,12 @@
 {"id":"13885","title":"Initial D FOURTH STAGE","reading":["かしらもじ[いにしゃる]D FOURTH STAGE","kashiramoji[inisharu]D FOURTH STAGE"],"chinese":"頭文字D Fourth Stage","labels":{"ja":"頭文字[イニシャル]D FOURTH STAGE"},"site":{"zh":"头文字D 第四阶段"}}
 {"id":"13886","title":"Initial D SECOND STAGE","reading":["かしらもじ[いにしゃる]D SECOND STAGE","kashiramoji[inisharu]D SECOND STAGE"],"chinese":"头文字D第二部","labels":{"ja":"頭文字[イニシャル]D SECOND STAGE"},"site":{"zh":"头文字D 第二阶段"},"topics":["匿名信"]}
 {"id":"13887","title":"Initial D THIRD STAGE","reading":["かしらもじ[いにしゃる]D THIRD STAGE","kashiramoji[inisharu]D THIRD STAGE"],"chinese":"頭文字D Third Stage","site":{"zh":"头文字D 第三阶段"}}
-{"id":"13892","title":"Injuu Gakuen La☆Blue Girl","site":{"zh":"茵久学园La☆Blue Girl","ja":"インジュウ学園ラ☆ブルガール"}}
-{"id":"13893","title":"Injuu Gakuen La☆Blue Girl: Fukkatsu-hen","site":{"zh":"茵久学园La☆Blue女孩:复兴篇","ja":"インジュウ学園ラ☆ブルガール:復活篇"}}
-{"id":"13897","title":"Injuu Nerawareta Idol","site":{"zh":"被诅咒的偶像"}}
+{"id":"13892","title":"Injuu Gakuen La☆Blue Girl","site":{"zh":"淫兽学园 蓝色少女"},"names":[["La Blue Girl","en","https://en.wikipedia.org/wiki/La_Blue_Girl"],["淫獣学園 La☆Blue Girl","ja","https://en.wikipedia.org/wiki/La_Blue_Girl"]],"people":["Miko"],"clues":["铃鹿一族突袭 夺走契约 女主成为家族血脉唯一守护者"]}
+{"id":"13893","title":"Injuu Gakuen La☆Blue Girl: Fukkatsu-hen","site":{"zh":"淫兽学园 蓝色少女 复活篇"},"names":[["La Blue Girl Returns","en","https://animesc.com/en/details/3SecGL/injuu-gakuen-la-blue-girl-fukkatsu-hen"],["淫獣学園 La☆Blue Girl 復活篇","ja","https://www.animecharactersdatabase.com/animeone.php?id=100302"]],"people":["Miko Mido"],"clues":["蝴蝶妖族盯上姐妹俩 企图抢走控制魔物的封印盒"]}
+{"id":"13897","title":"Injuu Nerawareta Idol","site":{"zh":"淫兽 被盯上的偶像"},"names":[["Idol of Darkness","en","https://www.mirailist.com/anime/4732/idol-of-darkness"],["淫獣 ねらわれたアイドル","ja","https://www.mirailist.com/anime/4732/idol-of-darkness"]],"clues":["外景拍摄时 另一位演员因嫉妒 借废寺里发现的木制偶像召唤恶魔复仇"]}
 {"id":"13898","title":"Injuu no Jikan","reading":["いんしゅうのじかん","inshuunojikan"]}
-{"id":"13900","title":"Injuu Seisen XX","site":{"ja":"インジュウ セイセン XX"}}
-{"id":"13901","title":"Injuu Seisen: Twin Angels","site":{"zh":"Injuu Seisen:双天使","ja":"インジュウセイセン:ツインエンジェル"}}
+{"id":"13900","title":"Injuu Seisen XX","site":{"zh":"淫兽圣战 XX","en":"Twin Angels 2"},"names":[["淫獣聖戦XX","ja","https://www.mymanga.fr/anime/injuu-seisen-xx-6663"]],"people":["Onimaro","Ai","Mai"],"clues":["领主被绑架 双胞胎巫女与恶魔交战 一九九七年续作"]}
+{"id":"13901","title":"Injuu Seisen: Twin Angels","site":{"zh":"淫兽圣战 双天使"},"names":[["Twin Angels","en","https://www.animecharactersdatabase.com/animesan.php?id=107639"],["淫獣聖戦 ツインエンジェル","ja","https://www.animecharactersdatabase.com/animesan.php?id=107639"]],"people":["Ai","Mai"],"clues":["魔王复活 打算奴役人类 双胞胎战士姐妹遭到昔日好友背叛"]}
 {"id":"13904","title":"Inko-Sensei","reading":["いんこせんせい","inkosensei"],"topics":["漫画家"]}
 {"id":"13905","title":"Inkou no Yado","reading":["いんこうのやど","inkounoyado"]}
 {"id":"13906","title":"Inkya Gyaru Demo Ikigaritai!","reading":["いんきゃぎゃるでもいきがりたい!","inkyagyarudemoikigaritai!"],"chinese":"阴角辣妹也想要出风头"}
@@ -9328,7 +9328,7 @@
 {"id":"13991","title":"Inuyasha: Kuroi Tessaiga","people":["犬夜叉","Inuyasha"],"reading":["いぬやしゃ くろいてつさいきば","inuyasha kuroitetsusaikiba"],"chinese":"犬夜叉","labels":{"en":"It's a Rumic World"},"site":{"zh":"犬夜叉 黑铁碎牙"}}
 {"id":"13992","title":"Inuyasha: Tenka Hadou no Ken","reading":["いぬやしゃ てんかはどうのつるぎ","inuyasha tenkahadounotsurugi"],"chinese":"犬夜叉 天下霸道之剑"}
 {"id":"13993","title":"Inuyasha: Toki wo Koeru Omoi","reading":["いぬやしゃ じだいをこえるおもい","inuyasha jidaiwokoeruomoi"],"chinese":"犬夜叉 跨越时代的思念","labels":{"zh":"犬夜叉 跨越时代的思念"}}
-{"id":"13999","title":"Inyutsu no Yakata THE ANIMATION","site":{"zh":"异世界之屋 THE ANIMATION","ja":"インユツノヤカタ THE ANIMATION"}}
+{"id":"13999","title":"Inyutsu no Yakata THE ANIMATION","site":{"zh":"淫术之馆 动画版"},"names":[["The Residence of Erotic Art","en","https://animezone.pl/en/series/injutsu-no-yakata-the-animation"],["淫術の館 THE ANIMATION","ja","https://anime.icotaku.com/anime/3131/Inyutsu-no-Yakata-The-Animation.html"]],"people":["Sylphy"],"clues":["二〇一四年宅邸题材单集动画 登场角色希尔菲"]}
 {"id":"14000","title":"Inzai Aru Aru Monogatari","people":["アル","Aru","Shiraishi"],"reading":["いんざいあるあるものがたり","inzaiaruarumonogatari"],"topics":["太空"]}
 {"id":"14001","title":"IO","names":[["伊奥","ja","https://mangadex.org/title/fc3ddc3c-9195-472d-b47b-eeb87d8a412b"]],"people":["Nagisa Miyara","Taiyo Nakabaru","Shibuki Miyara","Mio Miyara"],"reading":["いお","io"],"chinese":"伊奥冲绳潜水日志","topics":["日记","潜水"]}
 {"id":"14002","title":"Iolite","reading":["あいおらいと","aioraito"]}
@@ -9346,7 +9346,7 @@
 {"id":"14015","title":"Irekawatte shimatta Akogare no Onnanoko ga Yabakatta","reading":["いれかわってしまったあこがれのおんなのこがやばかった","irekawatteshimattaakogarenoonnanokogayabakatta"],"site":{"zh":"交换了憧憬的女孩子却很危险"}}
 {"id":"14017","title":"Ireon Ge Sarangilli Eopseo","site":{"zh":"这根本不是爱情","ja":"こんなもの愛なんてない"}}
 {"id":"14018","title":"Ireumpyoreul Butyeo","site":{"ja":"名前を貼る"}}
-{"id":"14020","title":"Iribitari Gal ni Manko Tsukawasete Morau Hanashi Animation","site":{"zh":"在伊里比特ариgal里用抱怨交换故事 动画"}}
+{"id":"14020","title":"Iribitari Gal ni Manko Tsukawasete Morau Hanashi Animation","site":{"zh":"常来我家的辣妹与我的亲密约定 动画版","en":"An Intimate Arrangement With the Gal Who Hangs Out at My Place"},"names":[["入り浸りギャルにま〇こ使わせて貰う話 Animation","ja","https://anime.hamaken.site/ja/anime/22996"]],"people":["Hikari Kuroda"],"clues":["辣妹同学经常跑到班上不起眼的宅男家看漫画"]}
 {"id":"14022","title":"IRIS OUT","people":["レゼ","Reze"],"reading":["れぜだんす","rezedansu"],"site":{"zh":"莱泽丹斯"},"topics":["舞蹈","音乐"]}
 {"id":"14023","title":"Iriya no Sora, UFO no Natsu","reading":["いりやのそら、UFOのなつ","iriyanosora,UFOnonatsu"],"chinese":"UFO之夏","labels":{"en":"Iriya's Sky, Summer of the UFOs"},"site":{"zh":"伊利亚的天空,UFO的夏天"},"topics":["游泳"]}
 {"id":"14024","title":"Iriya no Sora, UFO no Natsu","reading":["いりやのそら、UFOのなつ","iriyanosora,UFOnonatsu"],"romanized":"Iriya no Sora, UFO no Natsu","chinese":"伊里野的天空 UFO之夏","site":{"en":"Eria's Sky, the Summer of UFOs"}}
@@ -10063,7 +10063,7 @@
 {"id":"14790","title":"Kae Dama","reading":["かえれい~かえ・だま~","kaerei~kae・dama~"],"site":{"zh":"替灵~卡埃·达马~","en":"Replacement Spirit~Kae Dama~"}}
 {"id":"14791","title":"Kaede New Town","reading":["もみじにゅーたうん","momijinyuutaun"],"site":{"zh":"枫新镇"},"topics":["搬家"]}
 {"id":"14792","title":"Kaede to Suzu","people":["Kaede","Suzu","ハヤト","Hayato"],"reading":["もみじとすず","momijitosuzu"],"site":{"zh":"枫与铃"},"topics":["双胞胎","学生会"]}
-{"id":"14793","title":"Kaede to Suzu THE ANIMATION","site":{"ja":"秋月とすず THE ANIMATION"},"labels":{"en":"Kaede to Suzu THE ANIMATION"}}
+{"id":"14793","title":"Kaede to Suzu THE ANIMATION","site":{"zh":"恋我 枫与铃 动画版","en":"Love Me: Kaede and Suzu, The Animation"},"romanized":"Kaede to Suzu THE ANIMATION","names":[["らぶみー『楓と鈴』 THE ANIMATION","ja","https://www.animecharactersdatabase.com/source.php?id=109592"]],"people":["Kaede","Suzu","Hayato"],"clues":["学生会长和双胞胎妹妹同时喜欢上同一个男生"]}
 {"id":"14794","title":"Kaede Typhoon","reading":["かえでたいふう","kaedetaifuu"],"romanized":"Kaede Taifuu","topics":["大小姐","异世界"]}
 {"id":"14795","title":"Kaeraji no Utage Kazoku Tantei to Shosei Joshu","reading":["かえらじのうたげ かぞくたんていとしょせいじょしゅ","kaerajinoutage kazokutanteitoshoseijoshu"],"topics":["侦探"]}
 {"id":"14796","title":"Kaerenaindayo","reading":["かえれないんだよ","kaerenaindayo"],"romanized":"Kaerenaindayo","site":{"zh":"回不去呢","en":"You Can't Come Back"},"topics":["重逢"]}
@@ -12744,7 +12744,7 @@
 {"id":"17540","title":"Lilim Holic","reading":["りりむほりっく","ririmuhorikku"],"site":{"zh":"莉莉姆狂热","en":"Ririmu Holic"}}
 {"id":"17541","title":"Lilim Kiss","people":["Lilim","Takaya Saiki"],"reading":["りりむきっす","ririmukissu"],"chinese":"亲亲小魔女","topics":["恶魔"]}
 {"id":"17542","title":"Liling-Po","reading":["りりん-ぽ","ririn-po"],"chinese":"少盜秘寶綺譚"}
-{"id":"17543","title":"Lilitales","site":{"ja":"リリタレス"}}
+{"id":"17543","title":"Lilitales","site":{"ja":"リリテイルズ","zh":"莉莉传说"},"names":[["Lilitales","en","https://en.wikipedia.org/wiki/List_of_anime_based_on_video_games"]],"people":["Lunalie El Blanca","Jill Grantz"],"clues":["新任皇家女骑士护送青梅竹马的公主 前往古代遗迹朝圣 途中遭遇袭击"]}
 {"id":"17544","title":"Lilith","reading":["Lilith:りりす","Lilith:ririsu"],"site":{"zh":"莉莉丝:莉莉斯"}}
 {"id":"17545","title":"Lilium Terrarium","reading":["りりうむ・てらりうむ","ririumu・terariumu"],"site":{"zh":"利利乌姆·特拉里乌姆","en":"Lirium Terrarium"}}
 {"id":"17546","title":"Lilliputian Bravery","reading":["かんぜんばん","kanzenban"]}
@@ -13787,7 +13787,7 @@
 {"id":"18645","title":"Master Mosquiton","people":["アルカード・フォン・モスキートン","Alucard von Mosquiton","イナホ・ヒトメボレ","Inaho Hitomebore"],"reading":["ますたーもすきーとん","masutaamosukiiton"],"chinese":"爆笑吸血鬼","topics":["吸血鬼"]}
 {"id":"18646","title":"Master Mosquiton '99","people":["アルカード・フォン・モスキートン","Alucard von Mosquiton","イナホ・ヒトメボレ","Inaho Hitomebore"],"reading":["ますたーもすきーとん’99","masutaamosukiiton’99"],"topics":["吸血鬼"]}
 {"id":"18647","title":"Master of Epic: The Animation Age","reading":["ますたー おぶ えぴっく The Animation Age","masutaa obu epikku The Animation Age"],"chinese":"史诗创造者年代记","labels":{"en":"Master of Epic The Animation Age"},"names":[["史诗创造者年代纪","zh","https://bgm.tv/subject/40543"]],"clues":["游戏世界 四个种族 分段式搞笑冒险"]}
-{"id":"18648","title":"Master Piece THE ANIMATION","site":{"ja":"マスターピース THE ANIMATION"},"labels":{"en":"Master Piece THE ANIMATION"}}
+{"id":"18648","title":"Master Piece THE ANIMATION","site":{"zh":"杰作 动画版"},"labels":{"en":"Master Piece THE ANIMATION"},"names":[["マスターピース THE ANIMATION","ja","https://www.animecharactersdatabase.com/jp/animesan.php?id=106560"]],"clues":["ななお原作 雷火剑执导 T-REX制作 Pink Pineapple发行"]}
 {"id":"18649","title":"Master Plan","reading":["ますたーぷらん","masutaapuran"],"site":{"zh":"主计划"}}
 {"id":"18650","title":"Master School Olympus","site":{"ja":"マスタースクール オリュンプス","zh":"大师学校奥林匹斯"},"topics":["恶魔"]}
 {"id":"18651","title":"Masuda Kousuke Gekijou Gag Manga Biyori","people":["聖徳太子","Taishi Shoutoku","小野妹子","Imoko Onono","Usami-chan","河合曽良","Sora Kawai","クマ吉","Kumakichi","松尾芭蕉","Bashou Matsuo"],"reading":["ますだこうすけげきじょう ぎゃぐまんがひより","masudakousukegekijou gyagumangahiyori"],"chinese":"增田幸助剧场 搞笑漫画日和"}
@@ -14013,7 +14013,7 @@
 {"id":"18881","title":"Melty Chocolate ni Amagami","names":[["メルティショコラに甘噛み","ja","https://anilist.co/manga/210812"]],"reading":["めるてぃしょこらにかんかみ","meruteishokoranikankami"],"site":{"zh":"蜜桃巧克力轻咬"}}
 {"id":"18882","title":"Melty Lancer THE ANIMATION","people":["神城潤","Jun Kamishiro","ナナイ・ナタレシオン・ナインハルテン","Nany Nataresion Neinhalten","メルビナ・マクガーレン","Melvina MacGarlen","アンジェラ","Angela","シルビア・ニムロッド","Sylvia Nimrod"],"reading":["めるてぃらんさー THE ANIMATION","meruteiransaa THE ANIMATION"],"site":{"zh":"梅尔蒂兰萨 THE ANIMATION"},"topics":["侦探","太空","警察"]}
 {"id":"18883","title":"Melty Poker Face","reading":["めるてぃ・ぽーかーふぇいす","merutei・pookaafeisu"],"site":{"zh":"梅尔蒂·波卡弗脸"}}
-{"id":"18884","title":"Meltys Quest","site":{"ja":"メルティスの冒険"}}
+{"id":"18884","title":"Meltys Quest","site":{"zh":"梅尔蒂的冒险"},"names":[["Meltys Quest","en","https://www.madinfinite.com/anime/meltys-quest/"],["メルティス・クエスト","ja","https://www.madinfinite.com/anime/meltys-quest/"]],"clues":["Remtairy角色扮演游戏改编 二〇二〇年二月上线的两集网络动画"]}
 {"id":"18885","title":"Mem Mem","reading":["せみめい","semimei"]}
 {"id":"18886","title":"Meme to Mori","reading":["めめともり","memetomori"],"site":{"zh":"梅梅和莫里"},"topics":["主唱","吉他"]}
 {"id":"18887","title":"Mememe no Mememe","reading":["めめめのめつめつめつっ!","mememenometsumetsumetsutsu!"],"site":{"en":"Meme-me no Metsu-metsu-metsu!"},"topics":["初中","校园"]}
@@ -15826,7 +15826,7 @@
 {"id":"20791","title":"Nuigurimi no Harawata","reading":["nuiguruminoharawata"],"topics":["人偶"]}
 {"id":"20792","title":"Nuiguru Mix","names":[["Nuiguru Mikkusu","ro","https://mangadex.org/title/79aab3fa-67c1-4da6-87de-7d9d604c2546"],["ぬいぐるみっくす","ja","https://mangadex.org/title/79aab3fa-67c1-4da6-87de-7d9d604c2546"]],"reading":["nuigurumikkusu"],"chinese":"玩偶大作战","topics":["青梅竹马"]}
 {"id":"20793","title":"Nukazuke no Uta","reading":["ぬかつけのうた","nukatsukenouta"],"site":{"zh":"醋渍菜的歌"}}
-{"id":"20794","title":"Nuki Doki! Revolution: Tenshi to Akuma no Sakusei Battle","site":{"en":"Nuki Doki! Revolution: Angel and Devil's Birth Battle"}}
+{"id":"20794","title":"Nuki Doki! Revolution: Tenshi to Akuma no Sakusei Battle","site":{"en":"Nuki Doki! Revolution: The Battle Between Angel and Demon","zh":"出击时刻 革命 天使与恶魔的榨精之战"},"names":[["ヌキどきッ！Revolution～天使と悪魔の搾精バトル～","ja","https://anime2.hamaken.site/en/anime/13453"]],"clues":["Grand Cru Bourgeois原作 Collaboration Works于二〇一七年推出的四集天使恶魔题材录像动画"]}
 {"id":"20795","title":"Nuki Nuki ♡ Zupposism","names":[["ヌきヌき♡ずっぽしイズム","ja","https://anilist.co/anime/208749"]],"reading":["ぬきぬき♡ずっぽしいずむ","nukinuki♡zupposhiizumu"],"topics":["精灵","邻居"]}
 {"id":"20796","title":"Nukisashi Naranai Futari","reading":["ぬきさしならないふたり","nukisashinaranaifutari"],"site":{"zh":"毫不逊色的两人"}}
 {"id":"20797","title":"Nukitashi R: Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii desu ka? R","names":[["ぬきたしR 抜きゲーみたいな島に住んでるわたしはどうすりゃいいですか?R","ja","https://mangadex.org/title/c8100f3a-d21c-48e8-9524-51aa110ce61a"],["ぬきたしR 単行本版","ja","https://mangadex.org/title/c8100f3a-d21c-48e8-9524-51aa110ce61a"],["Nukitashi R: I Live on an Island Straight from a Fap Game, What on Earth Should I do? R","en","https://mangadex.org/title/c8100f3a-d21c-48e8-9524-51aa110ce61a"]],"reading":["ぬきたしR ぬきげーみたいなしまにすんでるわたしはどうすりゃいいですか?R","nukitashiR nukigeemitainashimanisunderuwatashihadousuryaiidesuka?R"],"topics":["小岛"]}
@@ -35172,7 +35172,7 @@
 {"id":"62598","title":"しらゆきひめ","reading":["shirayukihime"],"labels":{"ja":"しらゆきひめ"}}
 {"id":"62599","title":"海底xxmのお姫様","reading":["かいていxxmのおひめさま","kaiteixxmnoohimesama"],"labels":{"ja":"海底xxmのお姫様"},"topics":["人鱼","公主","科学家"]}
 {"id":"62600","title":"魔女狂花　マシロ・ネフィーラ追加編","reading":["まじょきょうか ましろ・ねふぃーらついかへん","majokyouka mashiro・nefiiratsuikahen"],"site":{"zh":"魔女狂花 马西罗·涅菲拉追加编","en":"Demon Witch Mad Bloom Additional Chapter"},"labels":{"ja":"魔女狂花　マシロ・ネフィーラ追加編"},"topics":["校园","魔女"]}
-{"id":"62601","title":"うみねこのなく頃に 新作","reading":["うみねこのなくごろに しんさく","uminekononakugoroni shinsaku"],"chinese":"海猫鸣泣之时 新作","labels":{"ja":"うみねこのなく頃に 新作"}}
+{"id":"62601","title":"うみねこのなく頃に 新作","reading":["うみねこのなくごろに しんさく","uminekononakugoroni shinsaku"],"chinese":"海猫鸣泣之时 新作","labels":{"ja":"うみねこのなく頃に 新作"},"site":{"en":"Umineko When They Cry: New Animation"},"clues":["龙骑士07宣布制作新动画 07th Expansion视觉小说原作 继二〇〇九年版之后的新企划"]}
 {"id":"62602","title":"チェス盤の鏡","reading":["ちぇすばんのかがみ","chesubannokagami"],"site":{"zh":"棋盘的镜","en":"The Chessboard Mirror"},"labels":{"ja":"チェス盤の鏡"}}
 {"id":"62603","title":"あなたの好きな百合カップルを診断します！","reading":["あなたのすきなゆりかっぷるをしんだんします!","anatanosukinayurikappuruwoshindanshimasu!"],"site":{"zh":"您的喜欢的百合情侣测试!","en":"Diagnose Your Favorite Shoujo Couple!"},"labels":{"ja":"あなたの好きな百合カップルを診断します！"},"topics":["青梅竹马"]}
 {"id":"62604","title":"糾える縄の如し - 壱","reading":["きゅうえるなわのごとし - いち","kyuuerunawanogotoshi - ichi"],"site":{"zh":"如绳般纠葛 - 壱","en":"Like a Rope That Punishes - I"},"labels":{"ja":"糾える縄の如し - 壱"},"topics":["女高中生","学园祭","怪物"]}
@@ -42065,3 +42065,45 @@
 {"id":"17045","title":"Kugutsu Ai: Doura Gaiden","site":{"zh":"傀儡哀 瞳裸外传","en":"Puppet Sorrow: A Naked Eyes Side Story"},"names":[["傀儡哀～瞳裸外伝～","ja","https://traku.moe/en/details/2cNIH5/kugutsu-ai-doura-gaiden"]],"clues":["二〇〇一年夏季发行的瞳裸衍生外传 由视觉小说改编"]}
 {"id":"18757","title":"MEE","site":{"zh":"米依","ja":"ミー"},"names":[["MEE","en","https://anilist.co/anime/154341"]],"clues":["Studio Bulldog两人手工创作的实验动画 制作资料集收录原画和背景设计"]}
 {"id":"21323","title":"Onna Kyoushi: Nikutai Jugyou","site":{"zh":"女教师 肉体授课","en":"Female Teacher: Physical Lessons"},"names":[["女教師 ―肉体授業―","ja","https://traku.moe/en/details/4DiLGi/onna-kyoushi-nikutai-jugyou"]],"clues":["日本Home Video二〇〇四年冬季发行的两集校园题材OVA"]}
+{"id":"10085","title":"Enbi","site":{"zh":"艳美","en":"Alluring Beauty"},"names":[["艶美","ja","https://www.animecharactersdatabase.com/source.php?id=106694"]],"people":["Kentarou","Shizue"],"clues":["数年未归的女性回来探访 男孩陪她参加当地夏日祭典"]}
+{"id":"10171","title":"Ero Ishi","site":{"zh":"好色医生","en":"The Lustful Doctor"},"names":[["エロ医師","ja","https://animecentrum.pl/anime/ero-doctor"]],"clues":["Blue Gale Light同名游戏改编的医生题材动画"]}
+{"id":"10182","title":"Eromanga Mitai na Koi Shiyo: LET'S FALL IN LOVE THE ERO-MANGA","site":{"zh":"来谈一场像成人漫画般的恋爱"},"names":[["Let's Fall in Love the Ero-Manga","en","https://my.worldacg.com/encyclopedia/anime.php?id=10006"],["エロマンガみたいな恋しよう","ja","https://anime2.hamaken.site/en/anime/11114"]],"clues":["二〇〇八年夏季OVA 片名简称LFLEM"]}
+{"id":"10201","title":"Etches","site":{"zh":"小色鬼们"},"names":[["Etches","en","https://aniflow.net/anime/etches"],["えっちーず","ja","https://aniflow.net/anime/etches"]],"clues":["女孩喜欢上男生 带着对亲密关系的好奇 向父母提出请求 KSS与AIC参与"]}
+{"id":"10267","title":"Fairy Forest Remi-chan","site":{"zh":"妖精森林的蕾米"},"names":[["Fairy in the Forest","en","https://www.animeka.com/animes/detail/fairy-forest-remi-chan.html"],["フェアリーフォレスト レミちゃん","ja","https://www.animeka.com/animes/detail/fairy-forest-remi-chan.html"]],"clues":["Lilith Soft原作 Milky Animation Label二十五分钟单集录像动画"]}
+{"id":"10589","title":"Furachi","site":{"zh":"越轨","en":"Impropriety"},"names":[["フラチ","ja","https://trackgeek.net/anime/64070"]],"clues":["二〇二六年春季登场的漫画改编OVA"]}
+{"id":"10919","title":"Gakuen Maria: Bakunyuu Teachers","site":{"zh":"学园玛莉亚 巨乳教师们","en":"Academy Maria: The Busty Teachers"},"names":[["学園まりあ ～爆乳ティーチャーズ～","ja","https://anime2.hamaken.site/ja/anime/11493"]],"clues":["Aura Seiji漫画改编 二〇〇二年六月二十五日发行的校园教师题材单集动画"]}
+{"id":"10926","title":"Gakuen no Syuryousya","site":{"zh":"学园猎人"},"names":[["Wicked Lessons","en","https://anime.hamaken.site/en/anime/9886"],["学園の狩猟者","ja","https://anime.hamaken.site/en/anime/9886"]],"people":["Noelle","Shuichi"],"clues":["双亲突然遇车祸去世 继兄回来照顾妹妹"]}
+{"id":"10931","title":"Gakuen Shimai","site":{"zh":"学园姐妹","en":"Academy Sisters"},"names":[["学園姉妹","ja","https://www.suruga-ya.jp/product/detail/128027698"]],"clues":["HOT BEAR推出的姐妹系列录像动画 二〇〇八年第一卷"]}
+{"id":"11062","title":"Gedou Gakuen","site":{"zh":"外道学园"},"names":[["Nightmare Campus","en","https://theanimelist.net/anime/gedou-gakuen"],["外道学園","ja","https://anime2.hamaken.site/ja/anime/9934"]],"people":["Masao"],"clues":["恶魔争夺校园控制权 男子神秘归来 灵魂已与冥界之王绑定"]}
+{"id":"11134","title":"Genkaku Cool na Sensei ga Aheboteochi!","site":{"zh":"严厉冷酷老师的沦陷","en":"The Fall of a Strict, Cool Teacher"},"names":[["厳格クールな先生がアヘボテオチ！","ja","https://www.animecharactersdatabase.com/animeone.php?id=110294"]],"clues":["Mary Jane发行的教师题材动画 二〇一五年上卷"]}
+{"id":"11151","title":"Genmukan: Aiyoku to Ryoujoku no Inzai","site":{"zh":"幻梦馆 爱欲与凌辱的淫罪"},"names":[["Genmukan: The Sin of Desire & Shame","en","https://www.animeka.com/animes/detail/genmukan.html"],["幻夢館～愛欲と凌辱の淫罪～","ja","https://www.animeka.com/animes/detail/genmukan.html"]],"clues":["受理委托来到宅邸 拜访老管家 女家庭教师 女仆和杂役"]}
+{"id":"11623","title":"Gosenzo San'e","site":{"zh":"献给祖先"},"names":[["Masquerade","en","https://www.animeka.com/animes/detail/masquerade.html"],["御先祖賛江","ja","https://www.animeka.com/animes/detail/masquerade.html"]],"people":["Gen"],"clues":["平贺家族最后的后人 在美国女研究者帮助下追查家族不老不死之谜"]}
+{"id":"11810","title":"Guren","site":{"zh":"红莲"},"names":[["Blood Shadow","en","https://theanimelist.net/anime/guren"],["紅蓮","ja","https://theanimelist.net/anime/guren"]],"clues":["红莲女战士团失去一名同伴 为人类存亡而战"]}
+{"id":"11994","title":"Haitoku no Shoujo","site":{"zh":"背德少女"},"names":[["Family of Debauchery","en","https://www.anitrek.com/anime/details/3411/haitoku-no-shoujo"],["背徳の少女","ja","https://www.suruga-ya.jp/product/detail/128040724"]],"clues":["两集OVA套装 分为继母篇与家庭教师篇"]}
+{"id":"12002","title":"Haji+","site":{"zh":"羞耻加倍","en":"Haji Plus: A Sense of Shame"},"names":[["ハヂ+","ja","https://www.mirailist.com/index.php/anime/23492/haji-shinchishin"]],"clues":["全两集羞耻心系列录像动画 角色设计きのはらひかる"]}
+{"id":"12089","title":"Hamehara","site":{"zh":"职场骚扰 那就是性骚扰！","en":"Workplace Harassment: That's Harassment!"},"names":[["ハメハラ ～それセクハラですっ♥～","ja","https://www.a1c.jp/~nur/nur_brand/product/hamehara/index_hamehara_01.html"]],"people":["高橋祐也","水上彩香"],"clues":["职场合规专员和男职员因人际距离和骚扰问题发生冲突"]}
+{"id":"12100","title":"Hametsu no Yuuwaku","site":{"zh":"毁灭的诱惑","en":"Temptation of Ruin"},"names":[["ハメツの誘惑","ja","https://anime2.hamaken.site/ja/anime/23409"]],"clues":["Nur制作 のぢ执导的二〇二五年冬季二十分钟动画"]}
+{"id":"12408","title":"Harukoi Otome","site":{"zh":"春恋乙女 相约少女园","en":"Springtime Romance Maidens"},"names":[["春恋*乙女 ～乙女の園で逢いましょう。～","ja","https://www.suruga-ya.jp/product/detail/128027425"]],"clues":["BaseSon游戏改编 WhiteBear发行的春恋乙女系列录像动画"]}
+{"id":"12410","title":"Harumi-chan no Oita","site":{"zh":"小晴美的恶作剧","en":"Harumi's Mischief"},"names":[["はるみちゃんのおいた","ja","https://www.animeka.com/animes/detail/harumichan-no-oita.html"]],"people":["はるみ"],"clues":["二〇〇一年推出的单集录像动画 主角是晴美"]}
+{"id":"12447","title":"Hatsukoi","site":{"zh":"初恋","en":"First Love"},"names":[["初恋","ja","https://shinden.pl/series/7532-hatsukoi"]],"people":["初島稔","桜井桃子"],"clues":["初岛稔对樱井桃子心生爱慕 二〇〇四年二月与四月发行的两集OVA"]}
+{"id":"12576","title":"Heisei Harenchi Gakuen","site":{"zh":"平成无耻学园","en":"Heisei Shameless School"},"names":[["平成ハレンチ学園","ja","https://mazin-go.com/works/124/"]],"clues":["永井豪原作 Pink Pineapple改编 一九九六年三月发行的OVA版"]}
+{"id":"13462","title":"Hyakki","site":{"zh":"百鬼"},"names":[["Hyakki: The Secret of Devil's Island","en","https://trackgeek.net/anime/1782"],["百鬼","ja","https://trackgeek.net/anime/1782"]],"clues":["一群年轻人参加神秘旅行团 前往荒无人烟的小岛 城市废墟逐渐荒废"]}
+{"id":"13579","title":"Ichigo Aika: Zatsu de Namaiki na Imouto to Warikirenai Ani","site":{"zh":"草莓哀歌 粗枝大叶又任性的妹妹与难以释怀的哥哥"},"names":[["Ichigo Aika: Strawberry Elegy","en","https://namicomi.com/c/news/article/14544/ichigo-aika-strawberry-elegy-anime-reveals-new-promo-video-and-tv-debut-dates"],["イチゴ哀歌～雑で生イキな妹と割り切れない兄～","ja","https://namicomi.com/c/news/article/14544/ichigo-aika-strawberry-elegy-anime-reveals-new-promo-video-and-tv-debut-dates"]],"people":["Aika","Kota"],"clues":["因父母再婚成了兄妹 性格直率的妹妹与难以释怀的哥哥产生感情"]}
+{"id":"13697","title":"Ijoku","site":{"zh":"医辱"},"names":[["Medical Humiliation","en","https://trackgeek.net/anime/3580"],["医辱","ja","https://trackgeek.net/anime/3580"]],"people":["Ryuki","Rumi","Nozomi"],"clues":["男病人已经完全康复 即将办理出院却不愿离开医院"]}
+{"id":"13871","title":"Inda no Himekishi Janne","site":{"zh":"堕落的公主骑士贞德"},"names":[["The Princess Knight Janne","en","https://trackgeek.net/anime/4004"],["淫堕の姫騎士ジャンヌ THE ANIMATION","ja","https://my.worldacg.com/encyclopedia/anime.php?id=8065"]],"people":["Janne"],"clues":["擅长剑技和魔法的公主骑士贞德 二〇〇七年动画"]}
+{"id":"13879","title":"Ingoku Byoutou","site":{"zh":"淫狱病栋"},"names":[["Obscene Prison Ward","en","https://donotaku.com/anime/ingoku-byoutou"],["淫獄病棟","ja","https://donotaku.com/anime/ingoku-byoutou"]],"people":["Jyunichi"],"clues":["御园综合医院的医生原本指望继承院长职位"]}
+{"id":"13890","title":"Injuu Daikessen","site":{"zh":"淫兽大决战","en":"Beast Showdown"},"names":[["淫獣大決戦","ja","https://de.namikoi.com/anime/3435"]],"clues":["陨石撞击地球 日本各地发生连环命案 外星生物成为嫌疑对象"]}
+{"id":"13891","title":"Injuu Gakuen EX","site":{"zh":"淫兽学园 EX","en":"Beast Academy EX"},"names":[["淫獣学園 EX","ja","https://en.namikoi.com/anime/3228"]],"people":["Miko"],"clues":["神秘女鬼袭击同学 吸走生命力 追查校园灵异事件"]}
+{"id":"13894","title":"Injuu Kateikyoushi","site":{"zh":"淫兽家庭教师"},"names":[["Lesson of Darkness","en","https://www.mirailist.com/anime/4550/lesson-of-darkness"],["淫獣家庭教師","ja","https://www.mirailist.com/anime/4550/lesson-of-darkness"]],"people":["Azusa"],"clues":["东京七十年前发生离奇命案 两个女孩发现温和教授的怪物真身 开始逃亡"]}
+{"id":"13902","title":"Injuu VS Onna Spy","site":{"zh":"淫兽对女间谍"},"names":[["Spy of Darkness","en","https://bingemyanime.moe/anime/3428"],["淫獣VS女スパイ","ja","https://bingemyanime.moe/anime/3428"]],"people":["Dragon"],"clues":["政府秘密研制代号龙的生化改造人 基因操作失败 导致秘密武器失控"]}
+{"id":"13903","title":"Inko","site":{"zh":"淫娘"},"names":[["The Sleazy Family 2","en","https://www.animeoshi.com/anime/the-sleazy-family-2"],["淫娘 ~いんこ~","ja","https://anime2.hamaken.site/ja/anime/11299"]],"people":["Masaru"],"clues":["汉堡店 店员与店长的纠纷 男同学受邀参加聚会"]}
+{"id":"13946","title":"Inshoku-Ou Demar","site":{"zh":"淫触王德玛尔","en":"Demar, King of Lust"},"names":[["淫触王デマール","ja","https://anime2.hamaken.site/ja/anime/23544"]],"people":["Rosalia","Demar"],"clues":["退休女冒险者 在偏远地区经营孤儿院 发现一只虫子竟是昔日强敌的分身"]}
+{"id":"13996","title":"Inyouchuu Shoku: Ryoushokutou Taimaroku","site":{"zh":"淫妖虫 蚀 凌触岛退魔录","en":"Demon Insects: Exorcism on the Island"},"names":[["淫妖蟲・蝕 ～凌触島退魔録～","ja","https://trackgeek.net/anime/4057"]],"people":["Mikoto","Sui","Takeru"],"clues":["三名退魔师前往孤岛 调查接连发生的人口失踪事件 据说与妖魔有关"]}
+{"id":"13997","title":"Inyouchuu Shoku: Ryoushokutou Taimaroku - Kanzenhan","site":{"zh":"淫妖虫 蚀 凌触岛退魔录 完全版","en":"Demon Insects: Exorcism on the Island, Complete Edition"},"names":[["淫妖蟲 蝕～凌触島退魔録～ 完全版","ja","https://www.aniclipse.com/anime/9287/inyouchuu-shoku-ryoushokutou-taimaroku-kanzenhan"]],"clues":["两集岛屿篇合辑 结尾追加约十分钟双胞胎的新镜头 二〇一〇年发行"]}
+{"id":"13998","title":"Inyouchuu: Ryoushoku Gakuen Taimaroku","site":{"zh":"淫妖虫 凌触学园退魔录","en":"Demon Insects: School Exorcism"},"names":[["淫妖蟲～凌触学園退魔録～","ja","https://anime2.hamaken.site/ja/anime/10594"]],"people":["Mikoto Shiratori","Sui Kayama"],"clues":["三名学生在深夜的学校与超自然敌人战斗 学园退魔篇"]}
+{"id":"14044","title":"Isaku: Respect","site":{"zh":"遗作 致敬篇","en":"A Legacy: Respect"},"names":[["遺作 ～Respect～","ja","https://www.animeka.com/animes/detail/isaku-respect.html"]],"people":["Kotomi Asakawa","Kenta"],"clues":["夏天和朋友去游泳池 在意的男生也在场 Pink Pineapple三集OVA"]}
+{"id":"14664","title":"Junjou Decamelon","site":{"zh":"纯情十日谈"},"names":[["Pure Decamelon","en","https://kaize.io/series/junjou-decamelon"],["純情デカメロン","ja","https://animezone.pl/en/series/junjou-decamelon"]],"clues":["二〇二三年九月开播的两集同名漫画改编OVA"]}
+{"id":"15661","title":"Kibun²","site":{"zh":"心情平方","en":"Mood Squared"},"names":[["気分²","ja","https://donotaku.com/anime/kibun"]],"clues":["迷糊的上班族和伴侣共同生活 工作与家庭中的小误会不断"]}
+{"id":"15828","title":"Kimekoi! Takane no Hana to Osananajimi ga Kimatta Riyuu","site":{"zh":"恋爱抉择 高岭之花与青梅竹马的缘由","en":"Love Decision! My Childhood Friend and the Girl Out of My League"},"names":[["キメ恋! 高嶺の華と幼なじみがキマった理由","ja","https://www.animeka.com/animes/detail/kimekoi.html"]],"people":["Hajime","Misa","Megumi"],"clues":["和两位女生一起上学 男生暗恋其中一人 向另一人求助"]}
+{"id":"18361","title":"Maken no Hime wa Ero Ero desu: Himekishi no Hiwaina Kousoku","site":{"zh":"魔剑公主好色成性 公主骑士的羞耻束缚","en":"The Lustful Princess of the Demon Sword: A Knight in Chains","ja":"魔剣の姫はエロエロです 姫騎士の卑猥な拘束"},"clues":["同名漫画改编 二〇一八年推出的四集公主骑士题材OVA"]}
+{"id":"19659","title":"Muchi♥Muchi Kyousei Seichouchuu!!!","site":{"zh":"懵懂无知 强制成长中！","en":"Growing Up Too Fast!"},"names":[["むち無知ッ強制成長中っ!!!","ja","https://www.animecharactersdatabase.com/source.php?id=108574"]],"people":["Cocoa","Kanon","Yuuki","Lily"],"clues":["SELFISH制作的二〇一八年网络动画 有幼儿园老师等角色"]}
