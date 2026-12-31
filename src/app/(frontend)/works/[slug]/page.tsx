@@ -55,6 +55,7 @@ const languageLabels: Record<string, string> = {
 }
 
 const localizedTitleKindLabels: Record<string, string> = {
+  primary: '收录名',
   original: '原名',
   official: '官方名',
   localized: '译名',
@@ -112,6 +113,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
   if (work.workId !== workId) permanentRedirect(canonicalContentUrl('works', work.workId))
 
   const search = getPublicSearchNames(work)
+  const languageByTitle = new Map(Object.entries(search.labels).map(([lang, title]) => [title, lang]))
   const rating = work.rating
   const translated = chineseEditionTitle(work.title, work.localizedTitles)
   const localizedTitleKeys = new Set([
@@ -119,7 +121,10 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
     ...work.localizedTitles.map((title) => normalizedTitle(title.title)),
   ])
   const displayAliases = work.aliases.filter((title) => !localizedTitleKeys.has(normalizedTitle(title)))
+  const mainLanguage = languageByTitle.get(work.title)
   const titleRows = [
+    ...(mainLanguage && !work.localizedTitles.some(t => t.title === work.title)
+      ? [{ title: work.title, kind: 'primary', language: mainLanguage, region: undefined }] : []),
     ...work.localizedTitles,
     ...displayAliases.map(title => ({ title, kind: 'alias', language: undefined, region: undefined })),
   ].sort((left, right) => {
@@ -128,7 +133,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
   const names = titleRows.map(title => (
     <div key={`${title.language || 'und'}-${title.region || ''}-${title.kind || ''}-${title.title}`}>
       <dt>{search.romanized === title.title && title.kind !== 'official' && title.kind !== 'original'
-        ? '罗马字' : localizedTitleLabel(title.language, title.region, title.kind)}</dt>
+        ? '罗马字' : localizedTitleLabel(title.language || languageByTitle.get(title.title), title.region, title.kind)}</dt>
       <dd>{title.title}</dd>
     </div>
   ))

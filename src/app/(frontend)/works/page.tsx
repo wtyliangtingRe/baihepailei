@@ -68,7 +68,8 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   const params = await searchParams
   const story = first(params.mode) === 'story'
   const mode = story ? 'story' : ''
-  const q = [first(params.q).trim(), story ? first(params.clue).trim() : ''].filter(Boolean).join(' ').slice(0, 200)
+  const rawQuery = [first(params.q).trim(), story ? first(params.clue).trim() : ''].filter(Boolean).join(' ')
+  const q = rawQuery.slice(0, 200)
   const gradeRaw = first(params.grade).toUpperCase()
   const grade = PUBLIC_GRADES.includes(gradeRaw as PublicGrade) ? gradeRaw : ''
   const statusRaw = first(params.status)
@@ -88,7 +89,7 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   if (story) switchMode.delete('mode')
   else switchMode.set('mode', 'story')
   const result = getPublicWorkList({
-    query: q,
+    query: story ? rawQuery : q,
     mode,
     collection,
     queue,
@@ -197,10 +198,10 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
             {collection === 'discovery' && !queue && <Link className="back-link" href="/works?collection=discovery&status=not_assessed">本批待评作品</Link>}
           </div>
         </form>
-        {story && <p className={finder.note}>只查站内资料，最多列出 100 部候选。</p>}
+        {story && <p className={finder.note}>只查本站已收录作品，每次最多列出 5 部。多写一个地点、职业或相遇方式，往往更容易找准。</p>}
         {(!story || q) && <div className="collection-actions">
           <span>{result.total.toLocaleString('zh-CN')} {story ? '部候选' : '条结果'}</span>
-          {result.total > 0 && <span>第 {page} / {totalPages} 页</span>}
+          {!story && result.total > 0 && <span>第 {page} / {totalPages} 页</span>}
         </div>}
       </section>
 

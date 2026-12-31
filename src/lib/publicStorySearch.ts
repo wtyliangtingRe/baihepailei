@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import type { PublicWorkRecord as Work } from './publicRelease'
 import type { SearchNames } from './publicSearch'
 import { fold } from './searchText'
+import { storySelection } from './storyPolicy'
 
 type Topic = { terms: string[]; related: Map<string, number> }
 export type StoryIndex = { topics: Topic[]; text: Map<string, string> }
@@ -18,7 +19,7 @@ function build(directory: string, all: Work[], extra: Lookup): StoryIndex {
   const topics = read('subjects.txt').map(line => {
     const raw = line.split(/\s+/)
     const ids = neighbors.get(raw[0]) || []
-    return { terms: raw.map(fold), related: new Map(ids.map((id, index) => [id, 1 - index / 300])) }
+    return { terms: [...new Set(raw.map(fold))], related: new Map(ids.map((id, index) => [id, 1 - index / 300])) }
   })
   const text = new Map<string, string>()
   for (const w of all) {
@@ -26,7 +27,8 @@ function build(directory: string, all: Work[], extra: Lookup): StoryIndex {
     // Do not publish plot excerpts or inject AI-generated titles into story evidence.
     const summary = w.summary?.kind === 'source_summary' ? w.summary.text : ''
     const origin = [w.title, ...w.aliases, ...(e?.people || []), ...(e?.clues || [])].join('\n')
-    text.set(w.workId, [origin, summary, w.rating.reasoningSummary].filter(Boolean).join('\n').normalize('NFKC').toLowerCase())
+    text.set(w.workId, [origin, summary, w.rating.reasoningSummary].filter(Boolean)
+      .join('\n').normalize('NFKC').toLowerCase())
   }
   return { topics, text }
 }
@@ -62,17 +64,20 @@ export function rankStory(
   }
   const clean = [...words].slice(0, 18)
   const hints = new Map<string, string>()
-  const ranked: { work: Work; score: number }[] = []
+  const ranked: { id: string; score: number }[] = []
+  const eligible = new Map<string, Work>()
   if (chosen.size || clean.length) for (const work of pool) {
     const id = work.workId
     const text = index.text.get(id)!
     const clues: string[] = []
-    let score = 0, near = 0
+    const topics = get(work)?.topics
+    let score = 0, near = 0, wordHits = 0
     for (const topic of chosen) {
       const related = topic.related.get(id) || 0
-      if (topic.terms.some(term => text.includes(term))) {
+      const direct = topics?.includes(topic.terms[0])
+      if (direct || topic.terms.some(term => text.includes(term))) {
         clues.push(topic.terms[0])
-        score += 6 + 1.5 * related
+        score += (direct ? 7 : 6) + 1.5 * related
       } else if (related) {
         score += related * 2.5
         near++
@@ -81,18 +86,19 @@ export function rankStory(
     for (const word of clean) {
       if (text.includes(word)) {
         score += word.length > 2 ? 4 : 1.7
-        clues.push(word)
+        wordHits++
       }
     }
     if (clues.length + near < Math.min(2, chosen.size) ||
-        (!clues.length && score < 2.1) || (score < 3 && clean.length > 1 && !near)) continue
+        (!clues.length && !wordHits) || (score < 3 && clean.length > 1 && !near)) continue
     if (query.length > 2 && text.includes(query)) score += 9
-    hints.set(id, clues.length ? '相关线索 · ' + clues.slice(0, 4).join('、') : '相近题材 · 仅供参考')
-    ranked.push({ work, score })
+    hints.set(id, clues.length ? '相关线索 · ' + clues.slice(0, 4).join('、') : '匹配站内关键词')
+    ranked.push({ id, score })
+    eligible.set(id, work)
   }
   ranked.sort((a, b) => b.score - a.score)
   // Broad recollections should produce a shortlist, not thousands of incidental hits.
   const minimum = (ranked[0]?.score || 0) * .45
-  const items = ranked.slice(0, 100).filter(entry => entry.score >= minimum).map(entry => entry.work)
+  const items = storySelection(ranked.slice(0, 100).filter(entry => entry.score >= minimum).map(entry => entry.id), eligible)
   return { items, hint: (w: Work) => hints.get(w.workId) || '' }
 }

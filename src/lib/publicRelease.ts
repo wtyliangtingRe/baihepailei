@@ -1,5 +1,6 @@
 import { matchesReviewEdition, mergeSourceReviewDeltas, resolveReview, type SourceFinding, type SourceReview, type SourceReviewDelta } from './sourceReview'
 import 'server-only'
+import { storyInput } from './storyPolicy'
 import { searchCatalog, namesFor, searchWorks, prepareSearch } from './publicSearch'
 import { readCatalogCollection } from './publicTagDiscovery'
 import { buildReviewQueue, type PriorityReason } from './publicReviewQueue'
@@ -1254,7 +1255,7 @@ function belongsToCollection(record: PublicWorkRecord, collection: PublicCollect
 
 export function getPublicSearchNames(work: PublicWorkRecord) {
   const extra = namesFor(loadRelease().search, work)
-  return { names: extra?.names || [], site: extra?.site || {}, romanized: extra?.romanized, edition: extra?.edition }
+  return { names: extra?.names || [], site: extra?.site || {}, labels: extra?.labels || {}, romanized: extra?.romanized, edition: extra?.edition }
 }
 
 function searchMetadata(cache: PublicReleaseCache, record: PublicWorkRecord) {
@@ -1299,7 +1300,8 @@ export function getPublicWorkList(input: {
   limit?: number
   offset?: number
 } = {}) {
-  const query = String(input.query || '').trim().toLocaleLowerCase('zh-CN').slice(0, 200)
+  const story = input.mode === 'story'
+  const query = story ? storyInput(input.query) : String(input.query || '').trim().toLocaleLowerCase('zh-CN').slice(0, 200)
   const grade = PUBLIC_GRADES.includes(input.grade as PublicGrade) ? input.grade : ''
   const status = PUBLIC_RATING_STATES.includes(input.status as PublicRatingState)
     ? input.status
@@ -1309,7 +1311,6 @@ export function getPublicWorkList(input: {
   const limit = normalizeLimit(input.limit)
   const offset = normalizeOffset(input.offset)
   const cache = loadRelease()
-  const story = input.mode === 'story'
   const exactWorkId = !story && query.normalize('NFKC').match(/^(?:(?:work|w-|#)\s*)?(\d+)$/)?.[1]
   const exactRecord = exactWorkId ? cache.byWorkId.get(exactWorkId) : undefined
   const priority = input.queue === 'priority' || status === 'not_assessed'
@@ -1325,7 +1326,7 @@ export function getPublicWorkList(input: {
     return true
   })
   const ranked = query && !exactRecord ? searchWorks(cache.search, cache.records, filtered, w => searchMetadata(cache, w), query, story) : null
-  const matched = ranked?.items || filtered
+  const matched = ranked?.items || (story ? [] : filtered)
   const items = matched.slice(offset, offset + limit)
   const hints: Record<string, string> = {}
   if (ranked) for (const item of items) {

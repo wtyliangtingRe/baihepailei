@@ -18,6 +18,8 @@ export type SearchNames = {
   romanized?: string
   chinese?: string
   people?: string[]
+  labels?: Partial<Record<'zh' | 'ja' | 'en', string>>
+  topics?: string[]
   clues?: string[]
   edition?: string
 }
@@ -145,16 +147,28 @@ export function searchWorks(
   const docs = catalog.documents ??= loadDocuments(catalog, all, metadata)
   const clean = raw.normalize('NFKC').trim()
   const parts = clean.split(/\s+/).map(fold).filter(Boolean)
-  // Keep "NEW GAME!" and other titles that happen to contain a medium intact.
+  // A medium can also be part of a title. The explicit media selector was
+  // already applied to pool and takes precedence over every name match.
   const media = parts.length > 1 ? parts.find(t => mediaTerms.has(t)) : undefined
   const filter = media && mediaTerms.get(media)
   const terms = parts.filter(t => t !== media)
-  const q = media && terms.length ? terms.join('') : fold(clean)
+  const full = fold(clean)
+  const q = media && terms.length ? terms.join('') : full
   const result = new Map<string, Match>()
-  const eligible = filter ? pool.filter(w => w.media.group === filter || w.media.type === filter ||
-    (filter === 'game' && w.media.group === 'visual_novel')) : pool
+  const complete = new Set<string>()
+  const eligible = filter ? pool.filter(w => {
+    if (exact(docs.get(w.workId)!.titles, full)) {
+      complete.add(w.workId)
+      return true
+    }
+    return w.media.group === filter || w.media.type === filter ||
+      (filter === 'game' && w.media.group === 'visual_novel')
+  }) : pool
   if (q) for (const work of eligible) {
-    const match = compare(docs.get(work.workId)!, q, terms, Boolean(media))
+    const doc = docs.get(work.workId)!
+    const match = complete.has(work.workId)
+      ? { score: titleScore(doc, full) + 5, why: '名称' }
+      : compare(doc, q, terms, Boolean(media))
     if (match) result.set(work.workId, match)
   }
   if (!result.size && q.length >= 4 && q.length <= 48 && /^[\p{L}\p{N}]+$/u.test(q)) {
@@ -172,7 +186,8 @@ export function searchWorks(
     const originals = titles(w, e)
     const siteTitles = Object.values(e?.site || {})
     const names = [...originals, ...siteTitles]
-    const label = names.find(n => fold(n) === q) || names.find(n => fold(n).includes(q))
+    const lookup = complete.has(w.workId) ? full : q
+    const label = names.find(n => fold(n) === lookup) || names.find(n => fold(n).includes(lookup))
     if (label && siteTitles.includes(label)) return '站内暂译（AI） · ' + label
     if (label && label !== w.title) return '匹配名称 · ' + label
     return match.why === '名称' ? '' : match.why
