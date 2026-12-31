@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound, permanentRedirect } from 'next/navigation'
 
-import { getPublicWorkById, type PublicCredit } from '@/lib/publicRelease'
+import { getPublicWorkById, getPublicSearchNames, type PublicCredit } from '@/lib/publicRelease'
 import { collectWorkReferences, referenceDescription } from '@/lib/publicWorkReferences'
 import {
   classTone,
@@ -49,6 +49,9 @@ const languageLabels: Record<string, string> = {
   ja: '日文',
   en: '英文',
   ko: '韩文',
+  th: '泰文',
+  'ja-ro': '日语罗马字',
+  ro: '罗马字',
 }
 
 const localizedTitleKindLabels: Record<string, string> = {
@@ -72,6 +75,7 @@ function titleKindPriority(kind?: string): number {
 }
 
 function localizedTitleLabel(language?: string, region?: string, kind?: string): string {
+  if (kind === 'romanized') return '罗马字'
   if (kind === 'alias' && !language && !region) return '其他别名'
   const languageLabel = language ? languageLabels[language] || language : ''
   const regionalLabel = [languageLabel, region && `（${region}）`].filter(Boolean).join('')
@@ -107,6 +111,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
   if (!work) notFound()
   if (work.workId !== workId) permanentRedirect(canonicalContentUrl('works', work.workId))
 
+  const search = getPublicSearchNames(work)
   const rating = work.rating
   const translated = chineseEditionTitle(work.title, work.localizedTitles)
   const localizedTitleKeys = new Set([
@@ -122,10 +127,20 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
   })
   const names = titleRows.map(title => (
     <div key={`${title.language || 'und'}-${title.region || ''}-${title.kind || ''}-${title.title}`}>
-      <dt>{localizedTitleLabel(title.language, title.region, title.kind)}</dt>
+      <dt>{search.romanized === title.title && title.kind !== 'official' && title.kind !== 'original'
+        ? '罗马字' : localizedTitleLabel(title.language, title.region, title.kind)}</dt>
       <dd>{title.title}</dd>
     </div>
   ))
+  for (const [title, language, source] of search.names) {
+    const series = /^https:\/\/baihepailei\.com\/works\/w-\d+$/.test(source)
+    names.push(<div key={'search-' + title}>
+      <dt>{series ? '系列检索名' : (languageLabels[language] || '检索') + (language === 'ro' ? '' : '别名')}</dt>
+      <dd>{title}{series
+        ? <> · <Link href={new URL(source).pathname}>查看系列</Link></>
+        : source && /^https:\/\//.test(source) && <> · <a href={source} rel="noreferrer" target="_blank">查看出处</a></>}</dd>
+    </div>)
+  }
   const visibleNames = names.length > 4 ? 3 : names.length
   const classes = ratingClassEntries(rating)
   const range = rangeLabel(rating)
@@ -254,6 +269,7 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
       <section id="work-info" className="detail-card release-title-alias-card" aria-label="译名与别名">
         <p className="eyebrow">名称资料</p>
         <h2>译名与别名</h2>
+        {search.edition && <p>{search.edition}</p>}
         {names.length ? (
           <>
             <dl className="release-detail-list">{names.slice(0, visibleNames)}</dl>
@@ -267,6 +283,15 @@ export default async function WorkDetailPage({ params }: { params: Promise<{ slu
         ) : (
           <dl className="release-detail-list"><div><dt>当前收录名</dt><dd>{work.title}</dd></div></dl>
         )}
+        {Object.keys(search.site).length > 0 && <>
+          <h3>站内暂译</h3>
+          <p>由 AI 根据已有名称试译，供检索参考，可能有误。欢迎补充正式译名。</p>
+          <dl className="release-detail-list">
+            {Object.entries(search.site).map(([lang, title]) => (
+              <div key={lang}><dt>{languageLabels[lang]}暂译</dt><dd lang={lang}>{title}</dd></div>
+            ))}
+          </dl>
+        </>}
       </section>
 
       <div className="release-detail-grid release-public-info-grid">

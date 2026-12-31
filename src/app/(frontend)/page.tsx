@@ -78,16 +78,19 @@ export default function HomePage() {
         <div className={styles.art} aria-hidden="true" />
         <div className={styles.intro}>
           <h1 id="library-title">百合排雷资料库</h1>
-          <p>查关系走向，避开你在意的情节。</p>
+          <p>
+            查关系走向，避开你在意的情节。
+            <Link className={styles.find} href="/works?mode=story" prefetch={false}>凭印象找作品 <span aria-hidden="true">→</span></Link>
+          </p>
           <form action="/search" className={styles.search} role="search">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="7.5" /><path d="m16 16 5 5" />
             </svg>
             <input
               id="home-search-input"
-              aria-label="搜索作品、别名、作者、机构或警示"
+              aria-label="搜索作品、读音、别名、角色、作者、机构或警示"
               name="q"
-              placeholder="作品名、作者、机构或警示"
+              placeholder="作品名、读音、角色或作者"
               type="search"
             />
             <button type="submit">搜索</button>

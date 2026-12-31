@@ -14,6 +14,7 @@ export async function GET(request: NextRequest) {
     const result = getPublicWorkList({
       collection: request.nextUrl.searchParams.get('collection') || '',
       queue: request.nextUrl.searchParams.get('queue') || '',
+      mode: request.nextUrl.searchParams.get('mode') || '',
       query: request.nextUrl.searchParams.get('q') || '',
       source: request.nextUrl.searchParams.get('source') || '',
       grade: request.nextUrl.searchParams.get('grade') || '',

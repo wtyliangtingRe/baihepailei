@@ -8,7 +8,8 @@
     "dev": "next dev --hostname 0.0.0.0",
     "dev:webpack": "next dev --webpack",
     "preview": "pnpm validate:release && pnpm audit:merge && next dev --hostname 0.0.0.0",
-    "build": "next build",
+    "build": "node scripts/build-public-search.mjs && next build",
+    "validate:search": "node scripts/validate-public-search.mjs",
     "export:offline": "node scripts/export/build-offline-catalog.mjs",
     "start": "node scripts/start-production.mjs",
     "typecheck": "next typegen && tsc --noEmit",
@@ -25,11 +26,15 @@
     "validate:source-assessments": "node scripts/validate-source-assessments.mjs"
   },
   "dependencies": {
+    "fastest-levenshtein": "1.0.16",
     "next": "^16.2.6",
+    "opencc-js": "1.4.2",
     "pg": "latest",
+    "pinyin-pro": "3.29.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "sharp": "latest"
+    "sharp": "latest",
+    "wanakana": "5.3.1"
   },
   "devDependencies": {
     "@types/node": "latest",

@@ -7,6 +7,7 @@ const nextConfig = {
   outputFileTracingIncludes: {
     '/*': [
       './data/public-release/v4/**/*',
+      './data/public-release/search/**/*',
       './data/public-release/tag-discovery/**/*',
       './data/public-release/review-20261121/**/*',
       './data/public-release/identity-20261121/**/*',

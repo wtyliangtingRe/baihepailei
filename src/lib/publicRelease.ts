@@ -1,5 +1,6 @@
 import { matchesReviewEdition, mergeSourceReviewDeltas, resolveReview, type SourceFinding, type SourceReview, type SourceReviewDelta } from './sourceReview'
 import 'server-only'
+import { searchCatalog, namesFor, searchWorks, prepareSearch } from './publicSearch'
 import { readCatalogCollection } from './publicTagDiscovery'
 import { buildReviewQueue, type PriorityReason } from './publicReviewQueue'
 import { readRecentWorks } from './publicRecentWorks'
@@ -335,6 +336,7 @@ export type PublicCatalogMergeStats = {
 }
 
 type PublicReleaseCache = {
+  search: ReturnType<typeof searchCatalog>
   recent: ReturnType<typeof readRecentWorks>['featured']
   identityReview?: IdentityReview
   creatorGraph?: PublicCreatorGraph
@@ -1156,6 +1158,7 @@ function loadRelease(): PublicReleaseCache {
     }
   }
   globalThis.__baihepaileiPublicRelease = {
+    search: searchCatalog(directory),
     manifest,
     enrichmentManifest,
     records,
@@ -1249,10 +1252,46 @@ function belongsToCollection(record: PublicWorkRecord, collection: PublicCollect
   return record.collection === collection || Boolean(record.collections?.includes(collection))
 }
 
+export function getPublicSearchNames(work: PublicWorkRecord) {
+  const extra = namesFor(loadRelease().search, work)
+  return { names: extra?.names || [], site: extra?.site || {}, romanized: extra?.romanized, edition: extra?.edition }
+}
+
+function searchMetadata(cache: PublicReleaseCache, record: PublicWorkRecord) {
+  const memberIds = cache.memberIdsByPrimary.get(record.workId) || [record.workId]
+  return [
+    ...(belongsToCollection(record, 'discovery') ? record.sources.filter(source => source.tier === 'catalog').map(source => source.title) : []),
+    ...record.localizedTitles.flatMap((title) => [title.language || '', title.region || '']),
+    ...record.creators.flatMap((credit) => [credit.name, ...(credit.originalNames || []), credit.originalName || '', credit.role]),
+    ...record.organizations.flatMap((credit) => [credit.name, ...(credit.originalNames || []), credit.originalName || '', credit.role]),
+    ...record.publicTags.flatMap((tag) => [tag.label, tag.group, tag.description]),
+    ...record.rating.classes.flatMap((ratingClass) => {
+      if (!isRadarRatingClass(ratingClass)) return []
+      const definition = radarClassDefinitions[ratingClass]
+      return [
+        ratingClass,
+        definition.label,
+        definition.summary,
+        ...publicSearchTermsForRatingClass(ratingClass),
+      ]
+    }),
+    record.media.group,
+    record.media.type,
+    record.media.format || '',
+    ...memberIds.flatMap((workId) => [workId, `work ${workId}`]),
+  ]
+}
+
+export function buildPublicSearchIndex() {
+  const cache = loadRelease()
+  return prepareSearch(cache.search, cache.records, record => searchMetadata(cache, record))
+}
+
 export function getPublicWorkList(input: {
   collection?: string
   queue?: string
   query?: string
+  mode?: string
   source?: string
   grade?: string
   status?: string
@@ -1270,60 +1309,32 @@ export function getPublicWorkList(input: {
   const limit = normalizeLimit(input.limit)
   const offset = normalizeOffset(input.offset)
   const cache = loadRelease()
-  const exactWorkId = query.match(/^(?:work\s*)?(\d+)$/)?.[1]
+  const story = input.mode === 'story'
+  const exactWorkId = !story && query.normalize('NFKC').match(/^(?:(?:work|w-|#)\s*)?(\d+)$/)?.[1]
   const exactRecord = exactWorkId ? cache.byWorkId.get(exactWorkId) : undefined
   const priority = input.queue === 'priority' || status === 'not_assessed'
   const source = exactRecord ? [exactRecord] : priority ? cache.reviewQueue : cache.displayRecords
   const decidingSource = input.source === 'official' || input.source === 'community' ? input.source : ''
-  const matched = source.filter((record) => {
+  const filtered = source.filter((record) => {
     if (priority && record.rating.grade) return false
     if ((input.collection === 'discovery' || input.collection === 'arts') && !belongsToCollection(record, input.collection)) return false
     if (decidingSource && record.rating.decidingSource !== decidingSource) return false
     if (grade && record.rating.grade !== grade) return false
     if (status && record.rating.state !== status) return false
     if (media && (filterByFormat ? record.media.type : record.media.group) !== media) return false
-    if (!query || exactRecord) return true
-    const memberIds = cache.memberIdsByPrimary.get(record.workId) || [record.workId]
-    const haystack = [
-      record.title,
-      ...(belongsToCollection(record, 'discovery') ? record.sources.filter(source => source.tier === 'catalog').map(source => source.title) : []),
-      ...record.aliases,
-      ...record.localizedTitles.flatMap((title) => [title.title, title.language || '', title.region || '']),
-      ...record.creators.flatMap((credit) => [credit.name, credit.role]),
-      ...record.organizations.flatMap((credit) => [credit.name, credit.role]),
-      ...record.publicTags.flatMap((tag) => [tag.label, tag.group, tag.description]),
-      ...record.rating.classes.flatMap((ratingClass) => {
-        if (!isRadarRatingClass(ratingClass)) return []
-        const definition = radarClassDefinitions[ratingClass]
-        return [
-          ratingClass,
-          definition.label,
-          definition.summary,
-          ...publicSearchTermsForRatingClass(ratingClass),
-        ]
-      }),
-      record.media.group,
-      record.media.type,
-      record.media.format || '',
-      ...memberIds.flatMap((workId) => [workId, `work ${workId}`]),
-    ].join('\n').toLocaleLowerCase('zh-CN')
-    return haystack.includes(query)
+    return true
   })
-  // Keep the saved order within each group. Rank before paginating so a short
-  // title such as "Kyrie" cannot be buried under pages of "Valkyrie" matches.
-  if (query && !exactRecord && matched.length > 1) {
-    const isExact = (title: string) => title.trim().toLocaleLowerCase('zh-CN') === query
-    const rank = new Map<PublicWorkRecord, number>()
-    for (const work of matched) {
-      if (isExact(work.title)) rank.set(work, 0)
-      else if (work.aliases.some(isExact) || work.localizedTitles.some(name => isExact(name.title))) {
-        rank.set(work, 1)
-      }
-    }
-    if (rank.size) matched.sort((a, b) => (rank.get(a) ?? 2) - (rank.get(b) ?? 2))
+  const ranked = query && !exactRecord ? searchWorks(cache.search, cache.records, filtered, w => searchMetadata(cache, w), query, story) : null
+  const matched = ranked?.items || filtered
+  const items = matched.slice(offset, offset + limit)
+  const hints: Record<string, string> = {}
+  if (ranked) for (const item of items) {
+    const hint = [namesFor(cache.search, item)?.edition, ranked.hint(item)].filter(Boolean).join(' · ')
+    if (hint) hints[item.workId] = hint
   }
   return {
-    items: matched.slice(offset, offset + limit),
+    items,
+    ...(ranked && { hints }),
     total: matched.length,
     limit,
     offset,

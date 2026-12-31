@@ -108,10 +108,23 @@ test('every reviewed source identity resolves to a visible grade at least as con
     .split(/\r?\n/).filter(Boolean).map(JSON.parse)
   const discoveryReviews = collectionReviews('tag-discovery')
   const allCollectionReviews = [...discoveryReviews, ...collectionReviews('world-arts')]
+  // These two source records had a less conservative assessment than the
+  // other member of their reviewed edition. Check both sides, not just the UI.
+  const intercepted = new Map([
+    ['62737', { primary: '21986', sourceGrade: 'B', finalGrade: 'D' }],
+    ['61444', { primary: '60471', sourceGrade: 'C', finalGrade: 'D' }],
+  ])
   for (const review of allCollectionReviews) {
     const work = getPublicWorkById(review.workId)
     const expected = resolveRow(review)
-    assert.equal(work.rating.grade, expected.grade)
+    const edition = intercepted.get(review.workId)
+    if (edition) {
+      assert.equal(work.workId, edition.primary)
+      assert.equal(expected.grade, edition.sourceGrade)
+      assert.ok(PUBLIC_GRADES.indexOf(edition.finalGrade) > PUBLIC_GRADES.indexOf(expected.grade))
+      intercepted.delete(review.workId)
+    }
+    assert.equal(work.rating.grade, edition?.finalGrade ?? expected.grade, review.workId)
     assert.equal(work.rating.decidingSource, expected.decidingSource)
     assert.deepEqual(work.rating.continuity, expected.continuity, review.workId)
     for (const { workId } of expected.continuity || []) {
@@ -119,6 +132,7 @@ test('every reviewed source identity resolves to a visible grade at least as con
     }
     grades[expected.grade]++
   }
+  assert.equal(intercepted.size, 0)
   const pending = getPublicWorkList({ collection: 'discovery', status: 'not_assessed', limit: 5 })
   // An intake alias can inherit an existing catalog assessment. Count each
   // visible edition once, even if both source records have their own review.

@@ -385,3 +385,21 @@
   .stats a { flex-direction: row; gap: .2rem; }
   .stats b { font-size: inherit; }
 }
+
+
+.find {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: .92em;
+  font-weight: 600;
+  color: var(--library-accent);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: .24em;
+  margin-inline-start: .5rem;
+}
+.find:hover { text-decoration-color: currentColor; }
+@media (max-width: 460px) {
+  .intro .find { margin-inline-start: 0; }
+  .intro p { display: flex; flex-wrap: wrap; gap: .15rem .4rem; }
+}

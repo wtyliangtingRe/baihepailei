@@ -8,3 +8,4 @@ pnpm-debug.log*
 deploy/cloudflare-feedback
 **/.wrangler
 **/.dev.vars*
+data/public-release/search/index-v1.json.gz
