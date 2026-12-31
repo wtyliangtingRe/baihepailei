@@ -31,10 +31,11 @@ export type CreditEdge = {
   scope?: string
 }
 export type CreatorWork = { work: PublicWorkRecord; roles: string[]; names: string[]; year: string; roleScopes?: Record<string, string[]> }
+type DisplayEdge = Pick<CreditEdge, 'creatorId' | 'displayName' | 'scope' | 'sourceUrls' | 'bindingBasis'>
 export type PublicCreatorGraph = {
   entities: Map<string, PublicCreator>
   redirects: Map<string, string>
-  byCredit: Map<string, CreditEdge[]>
+  byCredit: Map<string, DisplayEdge[]>
   works: Map<string, CreatorWork[]>
 }
 export const CREATOR_GRAPH_DIRECTORY = 'creators-20260906-v01'
@@ -91,7 +92,21 @@ export function readPublicCreatorGraph(directory: string, records: PublicWorkRec
   const byWorkId = new Map(records.map(work => [work.workId, work]))
   const reviewedPrimary = new Map((review?.groups || []).flatMap(group =>
     group.workIds.map(id => [id, group.primaryWorkId] as const)))
-  const byCredit = new Map<string, CreditEdge[]>()
+  // The graph is immutable after construction. Intern single-value lists only
+  // after all aliases have been applied, and don't retain the pool itself.
+  const singles = new Map<string, string[]>()
+  function compact(values: string[]) {
+    if (values.length !== 1) return values.slice()
+    const value = values[0]
+    const cached = singles.get(value)
+    if (cached) return cached
+    const row = [value]
+    Object.freeze(row)
+    singles.set(value, row)
+    return row
+  }
+  for (const node of entities.values()) node.names = compact(node.names)
+  const byCredit = new Map<string, DisplayEdge[]>()
   const perCreator = new Map<string, Map<string, CreatorWork>>()
   const seen = new Set<string>()
   const creditFiles = manifest.files.filter((row: { file: string }) => /^credits-\d{4}\.jsonl\.gz$/.test(row.file))
@@ -117,9 +132,16 @@ export function readPublicCreatorGraph(directory: string, records: PublicWorkRec
     if (seen.has(unique)) throw new Error(`Repeated creator credit for ${edge.workId}: ${edge.name} (${edge.role}, ${edge.bindingBasis})`)
     seen.add(unique)
     const key = creditKey(work.workId, edge.creditKind, edge.name, edge.role)
-    byCredit.set(key, [...(byCredit.get(key) || []), edge])
+    const display: DisplayEdge = {
+      creatorId: edge.creatorId, displayName: edge.displayName, bindingBasis: edge.bindingBasis,
+      scope: edge.scope, sourceUrls: compact(edge.sourceUrls),
+    }
+    const list = byCredit.get(key)
+    byCredit.set(key, list ? list.concat(display) : [display])
     const works = perCreator.get(creator.creatorId) || new Map<string, CreatorWork>()
-    const entry: CreatorWork = works.get(work.workId) || { work, roles: [], names: [], year: publicationYear(work) }
+    const entry: CreatorWork = works.get(work.workId) || {
+      work, roles: [edge.role], names: [edge.displayName], year: publicationYear(work),
+    }
     if (!entry.roles.includes(edge.role)) entry.roles.push(edge.role)
     if (edge.scope) {
       const scopes = entry.roleScopes ||= {}
@@ -149,6 +171,10 @@ export function readPublicCreatorGraph(directory: string, records: PublicWorkRec
       a.work.title.localeCompare(b.work.title, 'zh-CN') || Number(a.work.workId) - Number(b.work.workId)
   })]))
   const redirects = new Map([...creditNames.redirects, ...historicalOrganizations.redirects, ...creatorAliases, ...(review ? catalogStaffRedirects(directory) : [])])
+  for (const entries of works.values()) for (const entry of entries) {
+    entry.roles = compact(entry.roles)
+    entry.names = compact(entry.names)
+  }
   return { entities, byCredit, works, redirects }
 }
 

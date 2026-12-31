@@ -1,6 +1,7 @@
 import { matchesReviewEdition, mergeSourceReviewDeltas, resolveReview, type SourceFinding, type SourceReview, type SourceReviewDelta } from './sourceReview'
 import 'server-only'
 import { storyInput } from './storyPolicy'
+import { semanticScores } from './publicSemanticSearch'
 import { searchCatalog, namesFor, searchWorks, prepareSearch } from './publicSearch'
 import { readCatalogCollection } from './publicTagDiscovery'
 import { buildReviewQueue, type PriorityReason } from './publicReviewQueue'
@@ -1205,7 +1206,12 @@ export function getPublicWorkById(workId: string): PublicWorkRecord | null {
 
 function getCreatorGraph(): PublicCreatorGraph {
   const cache = loadRelease()
-  return cache.creatorGraph ||= readPublicCreatorGraph(releaseDirectory(), cache.records, cache.identityReview)
+  if (!cache.creatorGraph) {
+    cache.creatorGraph = readPublicCreatorGraph(releaseDirectory(), cache.records, cache.identityReview)
+    // Only the graph builder needs the temporary identity and correction maps.
+    cache.identityReview = undefined
+  }
+  return cache.creatorGraph
 }
 
 // Descriptive export stays independent of the graph so a refresh can assign new credits.
@@ -1253,6 +1259,11 @@ function belongsToCollection(record: PublicWorkRecord, collection: PublicCollect
   return record.collection === collection || Boolean(record.collections?.includes(collection))
 }
 
+// Internal export for the offline encoder, independent of the public names response.
+export function getPublicStoryInput(work: PublicWorkRecord) {
+  return namesFor(loadRelease().search, work)
+}
+
 export function getPublicSearchNames(work: PublicWorkRecord) {
   const extra = namesFor(loadRelease().search, work)
   return { names: extra?.names || [], site: extra?.site || {}, labels: extra?.labels || {}, romanized: extra?.romanized, edition: extra?.edition }
@@ -1288,7 +1299,7 @@ export function buildPublicSearchIndex() {
   return prepareSearch(cache.search, cache.records, record => searchMetadata(cache, record))
 }
 
-export function getPublicWorkList(input: {
+type PublicListInput = {
   collection?: string
   queue?: string
   query?: string
@@ -1299,7 +1310,19 @@ export function getPublicWorkList(input: {
   media?: string
   limit?: number
   offset?: number
-} = {}) {
+}
+
+// Both the web page and JSON route use this entry point. Offline readers and
+// name-only calls still work synchronously without a running E5 service.
+export async function searchPublicWorks(input: PublicListInput) {
+  const query = input.mode === 'story' ? storyInput(input.query) : ''
+  if (!query) return getPublicWorkList(input)
+  const cache = loadRelease()
+  const scores = await semanticScores(cache.search.directory, cache.records.length, query)
+  return getPublicWorkList(input, scores)
+}
+
+export function getPublicWorkList(input: PublicListInput = {}, scores?: Float32Array) {
   const story = input.mode === 'story'
   const query = story ? storyInput(input.query) : String(input.query || '').trim().toLocaleLowerCase('zh-CN').slice(0, 200)
   const grade = PUBLIC_GRADES.includes(input.grade as PublicGrade) ? input.grade : ''
@@ -1325,7 +1348,7 @@ export function getPublicWorkList(input: {
     if (media && (filterByFormat ? record.media.type : record.media.group) !== media) return false
     return true
   })
-  const ranked = query && !exactRecord ? searchWorks(cache.search, cache.records, filtered, w => searchMetadata(cache, w), query, story) : null
+  const ranked = query && !exactRecord ? searchWorks(cache.search, cache.records, filtered, w => searchMetadata(cache, w), query, story, scores) : null
   const matched = ranked?.items || (story ? [] : filtered)
   const items = matched.slice(offset, offset + limit)
   const hints: Record<string, string> = {}

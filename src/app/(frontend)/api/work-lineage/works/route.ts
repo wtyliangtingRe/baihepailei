@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from 'next/server'
 
-import { getPublicWorkList } from '@/lib/publicRelease'
+import { searchPublicWorks } from '@/lib/publicRelease'
 
 export const dynamic = 'force-dynamic'
 
@@ -11,7 +11,7 @@ function integer(value: string | null): number | undefined {
 
 export async function GET(request: NextRequest) {
   try {
-    const result = getPublicWorkList({
+    const result = await searchPublicWorks({
       collection: request.nextUrl.searchParams.get('collection') || '',
       queue: request.nextUrl.searchParams.get('queue') || '',
       mode: request.nextUrl.searchParams.get('mode') || '',

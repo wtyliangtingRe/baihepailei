@@ -1,0 +1,30 @@
+services:
+  web:
+    environment:
+      BAIHEPAILEI_E5_ENABLED: "1"
+    networks: [default, story_private]
+  e5:
+    image: ${E5_IMAGE:?Set E5_IMAGE to the pinned service image}
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    read_only: true
+    networks: [story_private]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 32
+    cpus: 0.8
+    mem_limit: 464m
+    memswap_limit: 464m
+    tmpfs:
+      - /tmp:size=8m,nosuid,nodev,noexec
+    volumes:
+      - ${E5_MODEL_DIR:?Set E5_MODEL_DIR}:/model:ro
+      - ${E5_INDEX_DIR:?Set E5_INDEX_DIR}:/index:ro
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+networks:
+  story_private:
+    internal: true

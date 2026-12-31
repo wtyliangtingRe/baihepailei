@@ -70,3 +70,5 @@ Thumbs.db
 .vscode/
 .idea/
 data/public-release/search/index-v1.json.gz
+data/public-release/search/story-corpus.json
+deploy/e5/wheels/

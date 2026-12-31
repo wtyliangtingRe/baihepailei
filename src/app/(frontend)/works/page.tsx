@@ -4,7 +4,7 @@ import finder from './finder.module.css'
 import { redirect } from 'next/navigation'
 
 import {
-  getPublicWorkList,
+  searchPublicWorks,
   publicMediaFilter,
   PUBLIC_ART_FORMATS,
   PUBLIC_GRADES,
@@ -88,7 +88,7 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
   const switchMode = new URLSearchParams(filters)
   if (story) switchMode.delete('mode')
   else switchMode.set('mode', 'story')
-  const result = getPublicWorkList({
+  const result = await searchPublicWorks({
     query: story ? rawQuery : q,
     mode,
     collection,
@@ -198,7 +198,7 @@ export default async function WorksPage({ searchParams }: { searchParams: Search
             {collection === 'discovery' && !queue && <Link className="back-link" href="/works?collection=discovery&status=not_assessed">本批待评作品</Link>}
           </div>
         </form>
-        {story && <p className={finder.note}>只查本站已收录作品，每次最多列出 5 部。多写一个地点、职业或相遇方式，往往更容易找准。</p>}
+        {story && <p className={finder.note}>只查本站已收录作品，每次最多列出 5 部。描述相似不代表剧情完全吻合，加上地点、职业或相遇方式更容易找准。</p>}
         {(!story || q) && <div className="collection-actions">
           <span>{result.total.toLocaleString('zh-CN')} {story ? '部候选' : '条结果'}</span>
           {!story && result.total > 0 && <span>第 {page} / {totalPages} 页</span>}

@@ -140,10 +140,10 @@ function similar(doc: Document, q: string): Match | undefined {
 }
 
 export function searchWorks(
-  catalog: Catalog, all: Work[], pool: Work[], metadata: (work: Work) => string[], raw: string, story: boolean,
+  catalog: Catalog, all: Work[], pool: Work[], metadata: (work: Work) => string[], raw: string, story: boolean, scores?: Float32Array,
 ) {
   const get = (w: Work) => namesFor(catalog, w)
-  if (story) return rankStory(catalog, all, pool, get, raw)
+  if (story) return rankStory(catalog, all, pool, get, raw, scores)
   const docs = catalog.documents ??= loadDocuments(catalog, all, metadata)
   const clean = raw.normalize('NFKC').trim()
   const parts = clean.split(/\s+/).map(fold).filter(Boolean)

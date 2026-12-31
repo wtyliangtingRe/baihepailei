@@ -1,0 +1,354 @@
+学生会 student_council 生徒会
+学生会长 学生会会长 student_council_president 生徒会長
+学园祭 school_festival 学園祭
+舞台剧 stage_play school_play 演劇 舞台劇
+黑长直 long_straight_black_hair 黒髪ロング
+短发 short_hair short-haired ショートヘア
+白毛 white_hair silver_hair 白髪 銀髪
+长发 long_hair long-haired ロングヘア
+眼镜 glasses 眼鏡 メガネ
+双马尾 twin_tails twintails ツインテール
+不懂恋爱 doesn't_understand_love 恋がわからない
+学姐 senior_girl older_girl senpai 先輩
+学妹 junior_girl kouhai 後輩
+女高中生 high_school_girl high_school 女子高生 高校生
+初中 middle_school junior_high 中学生
+校园 campus school 学校
+女校 girls'_school girls_school all-girls_school 女子校
+寄宿 boarding_school dormitory dorm 寮生活 寄宿舎
+同桌 deskmate 隣の席
+逃课 skip_class skipping_class skipped_class skip_school 授業をサボ 学校をサボ
+天台 rooftop 屋上
+图书馆 library 図書館 図書室
+体育馆 gym gymnasium sports_hall 体育館
+乒乓球 table_tennis ping_pong ping-pong pingpong 卓球
+社团 club_activities school_club 部活動 部活
+文学社 literature_club literary_club 文芸部
+大学 college university 大学生
+青梅竹马 childhood_friends childhood_friend 幼なじみ 幼馴染
+挚友 best_friend best_friends close_friend 親友
+同居 roommates roommate living_together live_together ルームメイト 同棲
+邻居 neighbor neighbors neighbour neighbours next_door 隣人 お隣
+公寓 apartment apartments アパート マンション
+年上 older_woman 年上
+年下 younger_woman 年下
+上班族 office_worker office_lady coworkers colleagues 会社員 社会人
+女上司 female_boss 女上司
+职场新人 new_employee 新入社員
+重逢 reunion reunited meet_again 再会
+前任 ex-girlfriend 元カノ
+暗恋 secret_crush unrequited_love one-sided_love 片思い 片想い
+双向暗恋 mutual_crush 両片思い
+三角恋 love_triangle 三角関係
+假扮情侣 fake_dating fake_relationship pretend_to_date 偽装恋愛 偽装カップル
+相亲 blind_date お見合い
+婚礼 wedding marriage 結婚式
+养女 adopted_daughter 養女
+师生恋 teacher-student_romance 教師と生徒
+教师 teacher professor 先生 教師
+义姐妹 父母再婚 父亲再婚 母亲再婚 妈妈再婚 爸爸再婚 stepsisters step-sisters stepsister 義姉妹 連れ子
+亲姐妹 biological_sisters 実の姉妹
+双胞胎 twins twin_sisters 双子
+厨师 chef シェフ
+做饭 cooks cooking cook makes_meals 作り置き 料理を作
+吃饭 eating eats big_eater huge_appetite big_appetite 大食い 食べる
+美食 food gourmet グルメ
+咖啡馆 cafe café coffee_shop 喫茶店 カフェ
+面包店 bakery パン屋
+酒吧 bar pub 居酒屋
+书店 bookstore bookshop 書店 本屋
+女仆 maid メイド
+护士 nurse 看護師
+医生 doctor physician 医者 医師
+警察 police policewoman 警察官
+侦探 detective mystery 探偵
+职业杀手 assassin hitwoman 殺し屋
+黑帮 mafia yakuza gangsters ヤクザ
+虚拟主播 vtuber virtual_youtuber virtual_streamer バーチャルユーチューバー
+网络主播 streamer livestream 配信者
+网恋 online_romance online_dating ネット恋愛
+网游 online_game オンラインゲーム
+电竞 esports e-sports eスポーツ
+漫画家 manga_artist cartoonist 漫画家
+画家 painter 画家
+小说家 novelist writer 小説家 作家
+摄影 photography photographer 写真家 撮影
+演员 actress actor 女優 俳優
+偶像 idol idols アイドル
+声优 voice_actor voice_actress 声優
+音乐 music musician 音楽
+乐队 rock_band band バンド 軽音部
+吉他 guitar guitarist ギタリスト ギター
+钢琴 piano pianist ピアノ
+小提琴 violin violinist バイオリン ヴァイオリン
+吹奏乐 concert_band brass_band 吹奏楽
+唱歌 singer singing 歌手
+舞蹈 dancing dancer dance ballet バレエ ダンス
+田径 athletics track_and_field 陸上部
+篮球 basketball バスケ
+棒球 baseball 野球
+排球 volleyball バレーボール
+足球 soccer football サッカー
+网球 tennis テニス
+羽毛球 badminton バドミントン
+游泳 swimming swimming_pool 水泳 プール
+自行车 bicycle cycling 自転車
+摩托车 motorbike motorcycle バイク
+露营 camping キャンプ
+旅行 travel traveling travelling 旅行
+海边 seaside seashore beach 海辺 海岸
+小岛 island 離島
+乡村 countryside rural 田舎
+温泉 hot_spring hot_springs onsen 温泉
+猫咪 cat cats kitten ねこ ネコ 子猫
+小狗 dog puppy 子犬
+吸血鬼 vampire vampires 吸血鬼 ヴァンパイア
+狼人 werewolf 人狼
+魔法少女 magical_girl magical_girls 魔法少女
+魔女 witch witches 魔女
+巫女 shrine_maiden 巫女
+公主 princess 王女 お姫様
+女骑士 female_knight 女騎士
+恶役千金 villainess 悪役令嬢
+大小姐 heiress お嬢様
+转生 reincarnated reincarnation reborn 転生
+穿越 transported_to トリップ
+异世界 another_world isekai 異世界
+乙女游戏 otome_game otome 乙女ゲーム 乙女ゲー
+时间循环 time_loop タイムループ 一遍又一遍重来 反复重来 不断重复同一天
+时间旅行 time_travel time_traveler タイムトラベル タイムスリップ
+交换身体 body_swap swap_bodies 入れ替わり
+失忆 amnesia memory_loss 記憶喪失
+读心 mind_reading read_minds 心を読む
+幽灵 ghost ghosts 幽霊
+人鱼 mermaid mermaids 人魚
+妖怪 yokai 妖怪
+天使 angel angels 天使
+恶魔 demon devil 悪魔
+外星人 alien aliens 宇宙人
+机器人 robot android ロボット
+机甲 mecha メカ
+太空 outer_space space 宇宙
+末日 apocalypse post-apocalyptic 終末
+丧尸 zombie zombies ゾンビ
+战争 war 戦争
+太空服 spacesuit space_suit 宇宙服
+信件 letter letters 手紙
+日记 diary 日記
+失聪 deaf hearing_loss 聴覚障害
+失明 blind visually_impaired 視覚障害
+恐怖 horror ホラー
+古代 ancient_times 古代
+泰国 thailand thai タイ王国
+韩国 korea korean 韓国
+台湾 taiwan taiwanese 台湾
+英国 britain england british イギリス
+法国 france french フランス
+美国 united_states america アメリカ
+日本 japan 日本
+水族馆 aquarium aquarium_club 水族館 水族館部
+潜水 diving scuba_diving ダイビング
+冲浪 surfing サーフィン
+花店 florist flower_shop 花屋
+花语 language_of_flowers 花言葉
+宠物店 pet_shop ペットショップ
+动物园 zoo 動物園
+兽医 veterinarian 獣医
+便利店 convenience_store コンビニ
+餐厅 restaurant レストラン
+拉面 ramen ラーメン
+甜点 dessert desserts sweets スイーツ
+巧克力 chocolate チョコレート
+红茶 black_tea 紅茶
+酒醉 drunk drunken 酔っ払
+旅馆 hotel inn 旅館 ホテル
+打工 part-time_job part_time_job part-time アルバイト バイト
+出版社 publisher publishing_house 出版社
+编辑 editor 編集者
+记者 reporter journalist 記者
+模特 fashion_model モデル
+设计师 designer デザイナー
+美容师 hairdresser beautician 美容師
+律师 lawyer attorney 弁護士
+图书管理员 librarian 司書
+保健室 school_infirmary 保健室
+大学宿舍 college_dorm university_dorm 学生寮
+合唱团 choir chorus 合唱部
+戏剧社 drama_club theater_club 演劇部
+美术部 art_club 美術部
+广播部 broadcasting_club 放送部
+漫画社 manga_club 漫画研究会
+摄影部 photography_club 写真部
+天文部 astronomy_club 天文部
+剑道 kendo 剣道
+弓道 archery 弓道
+柔道 judo 柔道
+拳击 boxing ボクシング
+滑冰 skating figure_skating スケート
+滑雪 skiing スキー
+攀岩 rock_climbing クライミング
+登山 hiking mountaineering 登山
+钓鱼 fishing 釣り
+击剑 fencing フェンシング
+高尔夫 golf ゴルフ
+垒球 softball ソフトボール
+马拉松 marathon マラソン
+鼓手 drummer ドラマー
+贝斯 bass_guitar bassist ベーシスト ベース
+主唱 lead_singer vocalist ボーカル
+作曲 composer composing 作曲
+古典乐 classical_music クラシック音楽
+地下偶像 underground_idol 地下アイドル
+粉丝 fandom fan_club ファン
+经纪人 talent_manager マネージャー
+歌剧 opera オペラ
+演唱会 concert live_performance コンサート
+选秀 audition auditions オーディション
+转学生 transfer_student 転校生 転入生
+交换生 exchange_student 交換留学生
+班长 class_president class_representative 学級委員長
+不良少女 delinquent_girl 不良少女 スケバン
+辣妹 gyaru ギャル
+优等生 honor_student honours_student 優等生
+校服 school_uniform 制服
+毕业典礼 graduation_ceremony 卒業式
+同学会 class_reunion 同窓会
+考试 exams exam 試験
+暑假 summer_vacation summer_break 夏休み
+修学旅行 school_trip 修学旅行
+游乐园 amusement_park theme_park 遊園地
+摩天轮 ferris_wheel 観覧車
+烟花 fireworks 花火
+夏日祭 summer_festival 夏祭り
+圣诞节 christmas クリスマス
+情人节 valentine's_day valentines_day バレンタイン
+生日 birthday 誕生日
+车站 train_station railway_station 駅前
+电车 train tram 電車
+公交车 bus バス停
+雨伞 umbrella 雨傘
+雨天 rainy_day 雨の日
+雪天 snowy_day 雪の日
+星空 night_sky starry_sky 星空
+灯塔 lighthouse 灯台
+森林 forest 森林
+乡下老家 hometown 故郷
+搬家 moving_house 引っ越し
+独居 living_alone lives_alone 一人暮らし
+合租房 shared_house share_house シェアハウス
+房东 landlady landlord 大家さん
+租客 tenant 借家人
+离家出走 runaway ran_away_from_home 家出
+离婚 divorce divorced 離婚
+寡妇 widow 未亡人
+未婚妻 fiancée fiancee 婚約者
+初恋 first_love 初恋
+告白 love_confession confesses 告白
+情书 love_letter love_letters ラブレター
+匿名信 anonymous_letter 匿名の手紙
+秘密身份 secret_identity double_life 正体を隠
+男扮女装 crossdressing_boy 男の娘
+社交软件 dating_app social_app マッチングアプリ
+手机短信 text_messages texting 携帯メール
+广播电台 radio_station ラジオ局
+创作同人 doujinshi doujin 同人誌
+漫展 comic_convention comiket コミケ
+角色扮演 cosplay cosplayer コスプレ
+游戏开发 game_development game_developer ゲーム開発
+游戏制作人 game_producer ゲームプロデューサー
+虚拟现实 virtual_reality vr_game 仮想現実
+科学家 scientist scientists 科学者
+克隆 clone cloning クローン
+超能力 psychic_powers superpowers 超能力
+变身 transformation 変身
+变小 shrinking shrinks 小さくなる
+性别转换 gender_swap 性転換
+动物变人 animal_turns_human 人間に変身
+猫娘 catgirl cat_girl 猫耳
+兽人 beastfolk 獣人
+恶龙 evil_dragon 邪竜
+勇者 hero 勇者
+迷宫 dungeon labyrinth 迷宮
+魔法学校 magic_school magic_academy 魔法学校
+师徒 master_and_apprentice 師弟
+修仙 cultivation 修仙
+江湖 wuxia 武侠
+王宫 royal_palace 王宮
+女王 queen 女王
+人偶 doll puppet 人形
+诅咒 curse cursed 呪い
+怪物 monster monsters 怪物
+怪盗 phantom_thief 怪盗
+海盗 pirate pirates 海賊
+赏金猎人 bounty_hunter 賞金稼ぎ
+军人 soldier soldiers 軍人
+飞行员 pilot パイロット
+特工 secret_agent spy スパイ
+狙击手 sniper 狙撃手
+保镖 bodyguard ボディーガード
+监狱 prison jail 刑務所
+连环杀人 serial_killer serial_murder 連続殺人
+密室 locked_room 密室
+失踪 missing_person disappearance 失踪
+生存游戏 survival_game death_game デスゲーム
+荒岛 deserted_island 無人島
+废墟 ruins 廃墟
+平行世界 parallel_world parallel_universe パラレルワールド
+梦境 dreams dream 夢の中
+预知未来 see_the_future 未来予知
+看得见鬼 sees_ghosts see_ghosts 幽霊が見え
+身体共享 sharing_a_body 二人で一つの体
+附身 possessed possession 憑依
+轮回 past_life past_lives 前世
+时光胶囊 time_capsule タイムカプセル
+轮椅 wheelchair 車椅子
+疾病 illness disease 病気
+心理咨询 counseling therapist カウンセリング
+怕生 shy social_anxiety 人見知り
+欺凌 bullying bullied いじめ
+秘密基地 secret_base 秘密基地
+刺青 tattoo tattoos タトゥー
+猫咖 cat_cafe cat_café 猫カフェ
+女仆咖啡馆 maid_cafe maid_café メイド喫茶 メイドカフェ
+吸血鬼猎人 vampire_hunter 吸血鬼ハンター
+飞艇 airship 飛行船
+摩托旅行 motorcycle_trip バイク旅
+无人机 drone ドローン
+婚纱 wedding_dress ウェディングドレス
+结婚登记 marriage_registration 婚姻届
+陌生来电 unknown_caller 知らない番号
+视频通话 video_call ビデオ通話
+纹章 coat_of_arms crest 紋章
+女扮男装 disguised_as_a_boy dressed_as_a_boy 男装女子
+精灵 elf elves 妖精 エルフ
+修女 nun nuns シスター
+龙族 dragon dragons ドラゴン
+粉发 pink_hair pink-haired ピンク髪 ピンクの髪
+纸箱 cardboard_box 段ボール箱 ダンボール
+黑发 black_hair black-haired 黒髪
+唱片店 record_shop record_store vinyl_store レコード屋 レコード店
+同班同学 classmate classmates クラスメイト 同級生
+摇滚 rock_music ロック音楽
+长颈鹿 giraffe キリン
+放学后 after_school 放課後 放了学 放学以后
+天文台 observatory 天文台
+海洋生物 sea_creatures marine_life 海の生き物
+退婚 engagement_annulled broken_engagement 婚約破棄 解除婚约 取消婚约 婚约作废
+古董店 antique_shop antique_store 骨董屋
+书信 pen_pal pen_pals 文通
+人偶师 doll_maker 人形師
+列车司机 train_driver 電車の運転士
+奖学金 scholarship 奨学金
+赏花 cherry_blossom_viewing お花見
+便当 lunch_box bento お弁当
+画廊 art_gallery ギャラリー
+小提琴手 violin_player バイオリニスト
+天才 genius 天才
+魅魔 succubus サキュバス
+宇航员 astronaut 宇宙飛行士
+咖啡师 barista バリスタ
+空姐 flight_attendant 客室乗務員
+交换日记 shared_diary 交換日記
+游泳教练 swimming_coach 水泳コーチ
+屋顶花园 rooftop_garden 屋上庭園
+大份料理 huge_meals big_meals large_portions big_portions 大盛り料理
