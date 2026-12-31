@@ -24,6 +24,20 @@ docker run --rm --network none --cpus=1 --memory=448m --memory-swap=448m \
 
 权重、分词器和依赖按 SHA-256 校验。生成器每次只读 512 部，按长度分批，按原顺序写回。每部作品用一个归一化的 384 维 float32 向量，固定 1,536 字节。模型使用 INT8 权重，向量保留 float32 精度。语料按本站作品 ID 汇集同版本线索、主题、已有简介、评级说明、角色及名称。材料缺失时仍建立名称向量。查询和作品使用各自的 E5 前缀、有效 token 均值池化及归一化。
 
+## 逐批更新向量
+
+上一版有完整的 `index.json`、`vectors.f32` 和发布时的语料导出时，可以只编码有改动的作品。把旧语料放在 `$BUILD/previous.jsonl.gz`，把旧索引目录设为 `$PREVIOUS`，将本次导出的文件放在 `$BUILD/passages.jsonl`。`INDEX` 必须换成空目录。生成器接受未压缩的 JSONL 和 gzip 压缩文件。
+
+```sh
+docker run --rm --network none --cpus=1 --memory=448m --memory-swap=448m \
+  --user "$(id -u):$(id -g)" -v "$MODEL:/model:ro" -v "$BUILD:/build:ro" \
+  -v "$PREVIOUS:/previous:ro" -v "$INDEX:/out" "$E5_IMAGE" \
+  python build_index.py /build/passages.jsonl /model /out \
+    --previous /previous --previous-corpus /build/previous.jsonl.gz
+```
+
+复用前校验模型版本、矩阵尺寸和文件摘要、上一版语料摘要、顺序以及每条记录的 ID 和资料标记。只复用 ID 与整行字节完全相同的向量，新增和修改的行重新编码，删除的行不会保留。输出检查每个向量的长度和归一化，并记录 `reused`。旧资料不全或模型变更时按上节全量生成。上线前对照网页构建时的 `story-corpus.json` 和新索引中的 `digest`，保留上一版网页与索引以供回退。
+
 ## 接入与回退
 
 ```sh

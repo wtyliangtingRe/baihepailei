@@ -26,6 +26,26 @@ for (const line of read('topic-evidence.jsonl')) {
     evidence.get(id).add(term)
   }
 }
+// Each new clue is tied to the actual installment and its source. Legacy topics
+// have separate evidence. Titles and aliases alone never count as a synopsis.
+const verifiedClues = new Map()
+const kinds = new Set(['synopsis','community','cast','edition','music','setting','creator','catalog','source'])
+for (const line of read('story-evidence.jsonl')) {
+  const [id, source, kind, phrases, people] = JSON.parse(line)
+  assert.ok(records.has(id) && !verifiedClues.has(id), id)
+  const url = new URL(source)
+  assert.ok(url.protocol === 'https:' && !url.username && !url.password && !/\s/u.test(source), id)
+  assert.ok(kinds.has(kind), id)
+  assert.ok(Array.isArray(phrases) && phrases.length, id)
+  assert.ok(Array.isArray(people) && people.length === new Set(people).size, id)
+  for (const value of [...phrases, ...people]) {
+    assert.ok(typeof value === 'string' && value && value === value.trim() &&
+      Array.from(value).length <= 168 && !/[<>\r\n]|https?:/iu.test(value), id)
+  }
+  assert.deepEqual(data.get(id)?.clues, phrases, id)
+  assert.deepEqual(data.get(id)?.people || [], people, id)
+  verifiedClues.set(id, kind)
+}
 const seen = new Set()
 let translations = 0
 for (const row of rows) {
@@ -138,4 +158,4 @@ for (const w of all) {
   if (explicit) counts.clues++
   if (explicit || w.rating.reasoningSummary || (w.summary?.kind === 'source_summary' && w.summary.text)) counts.searchText++
 }
-console.log({ works: records.size, supplements: rows.length, translations, topics: topics.size, ...counts, result: 'PASS' })
+console.log({ works: records.size, supplements: rows.length, translations, topics: topics.size, tracedClues: verifiedClues.size, ...counts, result: 'PASS' })
