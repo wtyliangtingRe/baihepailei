@@ -81,7 +81,7 @@
 吉他 guitar guitarist ギタリスト ギター
 钢琴 piano pianist ピアノ
 小提琴 violin violinist バイオリン ヴァイオリン
-吹奏乐 concert_band brass_band 吹奏楽
+吹奏乐 concert_band brass_band 吹奏楽 吹奏楽部 wind_ensemble
 唱歌 singer singing 歌手
 舞蹈 dancing dancer dance ballet バレエ ダンス
 田径 athletics track_and_field 陸上部
@@ -100,7 +100,7 @@
 小岛 island 離島
 乡村 countryside rural 田舎
 温泉 hot_spring hot_springs onsen 温泉
-猫咪 cat cats kitten ねこ ネコ 子猫
+猫咪 cat cats kitten ねこ ネコ 子猫 猫ちゃん 小猫咪
 小狗 dog puppy 子犬
 吸血鬼 vampire vampires 吸血鬼 ヴァンパイア
 狼人 werewolf 人狼
@@ -142,7 +142,7 @@
 泰国 thailand thai タイ王国
 韩国 korea korean 韓国
 台湾 taiwan taiwanese 台湾
-英国 britain england british イギリス
+英国 britain england british イギリス イングランド
 法国 france french フランス
 美国 united_states america アメリカ
 日本 japan 日本
@@ -334,7 +334,7 @@
 天文台 observatory 天文台
 海洋生物 sea_creatures marine_life 海の生き物
 退婚 engagement_annulled broken_engagement 婚約破棄 解除婚约 取消婚约 婚约作废
-古董店 antique_shop antique_store 骨董屋
+古董店 antique_shop antique_store 骨董屋 旧物买卖 古玩店 古物铺 骨董品店 古美術店 antiques_shop
 书信 pen_pal pen_pals 文通
 人偶师 doll_maker 人形師
 列车司机 train_driver 電車の運転士
@@ -352,3 +352,27 @@
 游泳教练 swimming_coach 水泳コーチ
 屋顶花园 rooftop_garden 屋上庭園
 大份料理 huge_meals big_meals large_portions big_portions 大盛り料理
+神明 神仙 神様 神々 deities gods
+猫神 猫の神様 cat_deity cat_goddess cat_god
+火星 mars martian
+键盘 keyboard keyboards keyboardist キーボード 电子琴
+和声 vocal_harmony vocal_harmonies ハーモニー ハモる
+街头演出 street_performance street_performers バスキング 路上ライブ 街头卖唱
+王子 prince 王子様 王子さま
+决斗 duel duels dueling duelling 決闘
+蔷薇新娘 蔷薇的新娘 rose_bride 薔薇の花嫁
+女继承人 heiresses 女性相続人
+庄园 manor manor_house country_estate country_house お屋敷
+伦敦 london ロンドン
+维多利亚时代 维多利亚时期 victorian victorian_era ヴィクトリア朝
+遗产 inheritance 相続財産 遺産
+骗局 scam swindle fraud con_job ペテン 詐欺
+扒手 pickpocket pickpockets
+长笛 flute flautist flutist フルート
+双簧管 oboe oboist オーボエ
+合奏 ensemble_performance アンサンブル
+独奏 instrumental_solo 独奏曲
+动画短片 短篇动画 short_animation animated_short short_animated_film 短編アニメーション 短編アニメ
+黑白 白黒 モノクロ black_and_white black-and-white
+猫的视角 猫咪的视角 猫的眼睛 猫の目線 猫の視点 猫目線 猫視点
+收养猫咪 捡到一只猫 收留一只猫 猫を拾った 猫を拾う 拾われた猫 adopts_a_cat
