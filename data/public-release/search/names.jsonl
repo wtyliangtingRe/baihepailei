@@ -16681,7 +16681,7 @@
 {"id":"21685","title":"Oto no Nai Ame wa Furitsuzuku","reading":["おとのないあめはおりつづく","otononaiamehaoritsuzuku"],"site":{"zh":"没有声音的雨持续不断"}}
 {"id":"21686","title":"Oto no Niwa","reading":["おとのにわ","otononiwa"],"site":{"en":"Garden of Sound","zh":"声音的庭院"},"topics":["雨天"]}
 {"id":"21687","title":"Otogi Matsuri","reading":["おとぎまつり","otogimatsuri"],"chinese":"灵幻使者","topics":["乡村","妖怪","巫女","校园"]}
-{"id":"21688","title":"Otogi no Kuni no Death Machine","reading":["おとぎのくにのですましー","otoginokuninodesumashii"],"site":{"zh":"童话国的杀戮机器"},"people":["黒部"],"clues":["寻找失踪女儿的警部补遇见神秘老人 被老人拿出的一本书吸进去 以另一种样貌到了异世界"]}
+{"id":"21688","title":"Otogi no Kuni no Death Machine","reading":["おとぎのくにのですましー","otoginokuninodesumashii"],"site":{"zh":"童话国的杀戮机器"},"people":["黒部"],"clues":["警察 找女儿 时碰到神秘老人 这位正在寻找失踪女儿的警部补被吸进书里 换了一副样貌来到异世界"]}
 {"id":"21689","title":"Otogi no Machi no Rena","reading":["otoginomachinorena"],"chinese":"妙野镇的礼奈","topics":["乡村","妖怪","校园"]}
 {"id":"21690","title":"Otogi Story Tenshi no Shippo","reading":["おとぎすとーりー てんしのしっぽ","otogisutoorii tenshinoshippo"],"chinese":"天使的尾巴","site":{"zh":"童话故事 天使的尾巴"},"topics":["天使","转生"]}
 {"id":"21691","title":"Otogi-juushi Akazukin","reading":["おとぎじゅうし あかずきん","otogijuushi akazukin"],"chinese":"火枪手小红帽","topics":["青梅竹马"]}
@@ -17299,7 +17299,7 @@
 {"id":"22327","title":"Porphy no Nagai Tabi","people":["ポルフィラス・パタゴス","Porphyras Patagos"],"reading":["ぽるふぃのながいたび","porufinonagaitabi"],"chinese":"西米特拉的孤儿 ~ 波菲拉斯的漫长旅程","labels":{"zh":"西米特拉的孤儿 ~ 波菲拉斯的漫长旅程"},"topics":["乡村","同居"]}
 {"id":"22328","title":"Portable Kuukou","reading":["ぽーたぶるくうこう","pootaburukuukou"],"site":{"zh":"便携式机场"},"clues":["capsule 百濑义行科幻三部曲首作 六十年代想象中的未来 能把工具从书里拿出来"]}
 {"id":"22329","title":"Portus","names":[["咒怨游戏","zh","https://bgm.tv/subject/138106"]],"people":["沢ケイゴ","Keigo Sawa","川上あさみ","Asami Kawakami","Takashi","千春","Chiharu"],"reading":["ぽるたす","porutasu"],"chinese":"诅咒人偶","topics":["校园","美术部"]}
-{"id":"22331","title":"Positive Police to Pomeranian","reading":["ぽじてぃぶぽりすとぽめらにあん","pojiteibuporisutopomeranian"],"site":{"en":"The Optimistic Cop and the Pomeranian","zh":"乐天派警察与博美犬"},"people":["羽世梓","保科千紘"],"clues":["记忆力超群的刑警获得和警犬搭档办案的资格 没想到新搭档是博美犬兽人 两人联手追查连环爆炸案"]}
+{"id":"22331","title":"Positive Police to Pomeranian","reading":["ぽじてぃぶぽりすとぽめらにあん","pojiteibuporisutopomeranian"],"site":{"en":"The Optimistic Cop and the Pomeranian","zh":"乐天派警察与博美犬"},"people":["羽世梓","保科千紘"],"clues":["警察 和会协助破案的 博美犬 兽人搭档 记忆力过人的刑警和这位特殊警犬一起追查连环爆炸案"]}
 {"id":"22332","title":"Post Girl","site":{"zh":"Postgirl 不能回头","ja":"Postgirlが後を見られない"}}
 {"id":"22333","title":"PostPet Momobin","reading":["ぽすとぺっとももびん","posutopettomomobin"],"topics":["信件"]}
 {"id":"22334","title":"Potemayo","reading":["potemayo"],"chinese":"蛋黄酱萝莉"}
@@ -17362,7 +17362,7 @@
 {"id":"22400","title":"Princess Memory","reading":["ぷりんせすめもりー","purinsesumemorii"],"site":{"zh":"公主记忆"},"names":[["Princess Memory","en","https://anilist.co/anime/1402"]],"people":["Collin","Feelia"],"clues":["年轻人做梦见到一个女孩 梦境引他去洞窟 村里长老反对他去冒险"]}
 {"id":"22401","title":"Princess Minerva","people":["ブルーモリス・ルイ・エルミタージュ","Blue Morris Louis Hermitage","ミネルバ・ウィスラー","Princess Minerva","ダイナスター","Dynastar"],"reading":["ぷりんせす みねるば","purinsesu mineruba"],"site":{"zh":"公主 米奈尔巴"},"topics":["保镖","公主"]}
 {"id":"22402","title":"Princess Nine: Kisaragi Joshikou Yakyuu-bu","reading":["ぷりんせすないん きさらぎじょしこうやきゅうぶ","purinsesunain kisaragijoshikouyakyuubu"],"site":{"zh":"公主九 如月女子高球部"},"topics":["棒球"]}
-{"id":"22403","title":"Princess of Darkness","reading":["ぷりんせす・おぶ・だーくねす","purinsesu・obu・daakunesu"],"site":{"zh":"公主之暗"}}
+{"id":"22403","title":"Princess of Darkness","reading":["ぷりんせす・おぶ・だーくねす","purinsesu・obu・daakunesu"],"site":{"zh":"黑暗公主"},"names":[["Princess of Darkness","en","https://anilist.co/manga/33440"]],"people":["Maki","Elhazzared"],"clues":["真希拥有神秘的古代精灵作为强大盟友 但每当她陷入危险的困境时 精灵未必能赶来搭救她"]}
 {"id":"22404","title":"Princess Prince","reading":["ぷりんせす ぷりんす","purinsesu purinsu"],"site":{"zh":"公主 王子"},"topics":["公主","双胞胎"]}
 {"id":"22405","title":"Princess Princess","reading":["ぷりんせす・ぷりんせす","purinsesu・purinsesu"],"chinese":"公主 公主","topics":["公主","校园"]}
 {"id":"22406","title":"Princess Princess","people":["河野亨","Tooru Kouno","四方谷裕史郎","Yuujirou Shihoudani","豊実琴","Mikoto Yutaka"],"reading":["ぷりんせす・ぷりんせす","purinsesu・purinsesu"],"chinese":"公主.公主","topics":["公主","校园"]}
@@ -17380,7 +17380,7 @@
 {"id":"22419","title":"PriPara","reading":["ぷりぱら","puripara"],"chinese":"美妙天堂","topics":["偶像","双胞胎"]}
 {"id":"22420","title":"prism","site":{"ja":"プリズム"},"topics":["女高中生","重逢"]}
 {"id":"22421","title":"Prism Ark","people":["プリーシア","Priecia","フィーリア","Filia","ハヤウェイ","Hyaweh","神楽","Kagura","壬生華鈴","Karin Mibu","フェル","Fel","Litte","テレサ","Theresa"],"reading":["ぷりずむ・あーく","purizumu・aaku"],"topics":["公主"]}
-{"id":"22422","title":"Prism Ark","reading":["ぷりずむ・あーく","purizumu・aaku"],"chinese":"邁向騎士之路"}
+{"id":"22422","title":"Prism Ark","reading":["ぷりずむ・あーく","purizumu・aaku"],"chinese":"邁向騎士之路","people":["罗沙贝鲁克"],"clues":["翁特拉特王国四面受敌 为保卫国家建立骑士养成学校 刚入学的少年在剑与魔法的世界接受试炼"]}
 {"id":"22423","title":"Prism Ark Specials","reading":["ぷりずむ・あーく ぷりあーく","purizumu・aaku puriaaku"],"site":{"zh":"棱镜方舟 迷你方舟","en":"Prism Ark: Mini Ark"},"clues":["以正篇人物和故事为蓝本的戏仿搞笑短片集"]}
 {"id":"22424","title":"Prism Palette","reading":["ぷりずむぱれっと","purizumuparetto"],"topics":["丧尸"]}
 {"id":"22425","title":"Prism Rondo","people":["一条院りり","Lili Ichijoin","キット・チャーチ","Kit Church"],"reading":["ぷりずむりんぶきょく","purizumurinbukyoku"],"chinese":"棱镜恋曲","site":{"zh":"棱镜轮舞曲"},"topics":["梦境","海边","画家","重逢"]}
@@ -17404,7 +17404,7 @@
 {"id":"22444","title":"PROJECT ARMS","reading":["あーむず","aamuzu"],"topics":["青梅竹马"]}
 {"id":"22445","title":"Project BLUE Chikyuu SOS","people":["Billy Kimura","Penny Carter"],"reading":["Project BLUE ちきゅうSOS","Project BLUE chikyuuSOS"],"chinese":"ProjectBLUE 地球SOS"}
 {"id":"22446","title":"Project Cheesecake","reading":["ぷろじぇくとちーずけーき","purojiekutochiizukeeki"],"site":{"zh":"项目奶酪蛋糕"}}
-{"id":"22447","title":"Project Dededen Den","reading":["ぷろじぇくと・でででん・でん","purojiekuto・dededen・den"]}
+{"id":"22447","title":"Project Dededen Den","reading":["ぷろじぇくと・でででん・でん","purojiekuto・dededen・den"],"site":{"zh":"咚咚咚计划","en":"Project Da-Da-Da-Dum"},"clues":["おかわり创作的成人向系列漫画 融合科幻与奇幻元素 题名以连续拟声词命名"]}
 {"id":"22448","title":"Project Sekai: Kowareta SEKAI to Utaenai MIKU","reading":["ぷろじぇくとせかい こわれたせかいとうたえないみく","purojiekutosekai kowaretasekaitoutaenaimiku"],"chinese":"剧场版 世界计画 破碎的世界与无法歌唱的未来","topics":["音乐"]}
 {"id":"22449","title":"Project Yuriforming!","reading":["ぷろじぇくと・ゆりふぉーみんぐ!","purojiekuto・yurifoomingu!"],"topics":["外星人","青梅竹马"]}
 {"id":"22450","title":"Project Zeorymer","people":["秋津マサト","Masato Akitsu","氷室美久","Miku Himuro","幽羅帝","Yuratei"],"reading":["めいおうけいかくぜおらいまー","meioukeikakuzeoraimaa"],"chinese":"冥王計画","topics":["双胞胎","机器人","机甲","龙族"]}
@@ -17412,10 +17412,10 @@
 {"id":"22452","title":"Project Zeorymer Kanzenban","reading":["めいおうけいかくぜおらいまー かんぜんばん","meioukeikakuzeoraimaa kanzenban"],"chinese":"冥王计划志雷马","topics":["机甲"]}
 {"id":"22453","title":"Promare","reading":["ぷろめあ","puromea"],"chinese":"普罗米亚"}
 {"id":"22454","title":"Propaganda Game","reading":["ぷろぱがんだげーむ","puropagandageemu"],"topics":["大学","游戏开发"]}
-{"id":"22455","title":"Propeller Tengoku","reading":["ぷろぺらてんごく","puroperatengoku"]}
+{"id":"22455","title":"Propeller Tengoku","reading":["ぷろぺらてんごく","puroperatengoku"],"site":{"zh":"螺旋桨天堂"},"people":["桜田子糸","桜田子鐘"],"clues":["在躲过大规模战争的南半球小岛 两个孩子与合成人类一起学习 要成为新人类时却面临合成人的背叛"]}
 {"id":"22456","title":"Propose","reading":["ぷろぽーず","puropoozu"],"site":{"en":"Proposal","zh":"求婚"},"clues":["natori演唱 Emi Fukayama执导的音乐影像"]}
 {"id":"22457","title":"Protector","people":["家守霧子","Kiriko Kamori"],"reading":["おーばーうぉっち 2:きりこ・しょーとあにめーしょん ”Protector”","oobaauotchi 2:kiriko・shootoanimeeshon ”Protector”"],"site":{"zh":"守护者"}}
-{"id":"22458","title":"Prototype Noah","reading":["ぷろとたいぷ・のあ","purototaipu・noa"],"site":{"zh":"原型·诺亚"}}
+{"id":"22458","title":"Prototype Noah","reading":["ぷろとたいぷ・のあ","purototaipu・noa"],"site":{"zh":"原型机诺亚"},"names":[["Prototype Noah","en","https://anilist.co/manga/211979"]],"people":["詩季","ノア"],"clues":["姐姐离世后留下的恋人竟是仿生人 她与诺亚在共同生活中寻找心的意义"]}
 {"id":"22459","title":"Provance","chinese":"普羅旺斯","site":{"ja":"普羅旺ス"},"topics":["咖啡馆"]}
 {"id":"22460","title":"Prunus Girl","reading":["ぷらなす・がーる","puranasu・gaaru"],"chinese":"樱桃少女"}
 {"id":"22462","title":"Psychedelia","reading":["さいけでりあ","saikederia"],"topics":["学姐","警察"]}
@@ -17464,7 +17464,7 @@
 {"id":"22507","title":"Pure Mail","people":["Kei Ogata"],"reading":["ぴゅあめーる","pyuameeru"],"topics":["夏日祭","挚友"]}
 {"id":"22508","title":"Pure Marionation","reading":["PURE marioneeshon"],"chinese":"天使机器娃娃","topics":["修女","机器人"]}
 {"id":"22509","title":"Pure Trance","reading":["ぴゅあ・とらんす","pyua・toransu"],"site":{"zh":"纯TRANS"},"topics":["偶像","医生","双胞胎","护士","梦境"]}
-{"id":"22510","title":"Pure White","reading":["ぴゅあほわいと","pyuahowaito"]}
+{"id":"22510","title":"Pure White","reading":["ぴゅあほわいと","pyuahowaito"],"site":{"zh":"纯白"},"names":[["Pure White","en","https://anilist.co/manga/35237"]],"clues":["美夕稀みさと在二〇〇六年发表的男性恋爱漫画 以纯白为题"]}
 {"id":"22511","title":"Pure White Sigh","reading":["じゅんぱくのといき","junpakunotoiki"],"site":{"zh":"纯白的呼吸"}}
 {"id":"22512","title":"Pure x Holic: Junketsu Otome to Kon’in Kankei!? The Animation","reading":["ぴゅあほりっく ~じゅんけつおとめとこんいんかんけい!?~ The Animation","pyuahorikku ~junketsuotometokon'inkankei!?~ The Animation"],"site":{"zh":"纯洁乙女与婚姻牵连!? The Animation"}}
 {"id":"22513","title":"Pure♥Pure","reading":["pyua♥pyua"],"chinese":"天使情緣","topics":["天使"]}
@@ -17476,14 +17476,14 @@
 {"id":"22520","title":"Purikyuu","people":["Anna Katsuragi","Takeru Jinnai"],"reading":["ぷりきゅう","purikyuu"],"chinese":"瞄准你的心","topics":["女上司","弓道","梦境","舞蹈"]}
 {"id":"22521","title":"Purin no Tanaka-san wa Kedamono.","reading":["ぷりんのたなかさんはけだもの。","purinnotanakasanhakedamono."],"topics":["上班族","挚友","转学生"]}
 {"id":"22522","title":"Purple Hype","reading":["ぱーぷるはいぷ","paapuruhaipu"],"site":{"zh":"紫色狂热"},"names":[["Purple Hype","en","https://anilist.co/anime/148151"]],"clues":["栗山夕璃 Yuuri Kuriyama的音乐短片"]}
-{"id":"22524","title":"Puruttou Todoke! Happy Love Cutie","reading":["ぷるっとおとどけ!はぴらぶきゅーてぃ","puruttootodoke!hapirabukyuutei"]}
+{"id":"22524","title":"Puruttou Todoke! Happy Love Cutie","reading":["ぷるっとおとどけ!はぴらぶきゅーてぃ","puruttootodoke!hapirabukyuutei"],"site":{"zh":"活力送达！幸福恋爱小可爱"},"clues":["打击邪恶的女高中生和漂亮的小精灵组成不搭调的冒险组合 两人一起闹出许多笑话"]}
 {"id":"22525","title":"Pushu~ke~!! Psyche!","reading":["pushu~ke~!!"],"romanized":"Pushuke Psyche","topics":["创作同人"]}
-{"id":"22526","title":"Putei à la Mode","reading":["ぷてぃ・あ・ら・もーど","putei・a・ra・moodo"]}
+{"id":"22526","title":"Putei à la Mode","reading":["ぷてぃ・あ・ら・もーど","putei・a・ra・moodo"],"site":{"zh":"小巧时尚","en":"A Little à la Mode"},"clues":["佐野タカシ的早期漫画作品集 连同出道作一起收录 少年画报社发行"]}
 {"id":"22528","title":"Pyehuui Scandal","reading":["はいきさきのすきゃんだる","haikisakinosukyandaru"]}
 {"id":"22529","title":"Pyeongbeomhan Posyeonin Jul Aratdeoni","site":{"ja":"普通のポーションだったと思っていた"}}
 {"id":"22530","title":"Pyeonjim Bulga Partner","reading":["へんしゅうふかのうなぱーとなー","henshuufukanounapaatonaa"],"site":{"zh":"编辑不可能的搭档"},"topics":["小说家","重逢"]}
 {"id":"22531","title":"Pygmalio","people":["Kurt","オリエ","Orie"],"reading":["ぴぐまりお","pigumario"],"chinese":"七海遊龍","topics":["旅行"]}
-{"id":"22532","title":"Pym Seijin no Machi","reading":["ぴむせいじんのまち","pimuseijinnomachi"],"site":{"zh":"皮姆星人的街","en":"The Town of Planet Pim"}}
+{"id":"22532","title":"Pym Seijin no Machi","reading":["ぴむせいじんのまち","pimuseijinnomachi"],"site":{"zh":"皮姆星人的小镇","en":"The Town of the Pym Aliens"},"people":["Yumi"],"clues":["由于父亲的工作 女孩搬到一座住着皮姆星外星人的城镇 逐渐和当地居民熟悉起来"]}
 {"id":"22533","title":"Pyramid Game","site":{"ja":"ピラミッドゲーム"},"topics":["转学生"]}
 {"id":"22534","title":"Pyramid Game","reading":["ぴらみっどげーむ","piramiddogeemu"],"chinese":"金字塔游戏"}
 {"id":"22535","title":"Pyuu to Fuku! Jaguar","names":[["搞怪吹笛手","zh","https://bgm.tv/subject/55861"]],"people":["ジャガージュン市","Junichi Jaguar","酒留清彦","Kiyohiko Saketome"],"reading":["ぴゅーとふく!じゃがー","pyuutofuku!jagaa"],"chinese":"搞怪吹笛手","topics":["吉他"]}
@@ -17491,7 +17491,7 @@
 {"id":"22537","title":"Q","reading":["きゅー","kyuu"],"topics":["大学","毕业典礼"]}
 {"id":"22538","title":"Q-ken","reading":["Qけん","Qken"],"chinese":"Q研","topics":["校园"]}
 {"id":"22539","title":"Q.E.D.: Shoumei Shuuryou","people":["燈馬想","Sou Touma","水原可奈","Kana Mizuhara","水原幸太郎","シド・グリーン"],"reading":["Q.E.D. しょうめいおわりりょう","Q.E.D. shoumeiowariryou"],"chinese":"神通小侦探","topics":["侦探","女高中生","小说家","校园"]}
-{"id":"22540","title":"Qgirl","site":{"ja":"問いの少女"}}
+{"id":"22540","title":"Qgirl","site":{"ja":"キューガール","zh":"Q女孩"},"clues":["六堂秀哉创作的二〇一三年百合漫画 女装题材"]}
 {"id":"22541","title":"Qi Fei Jintian You Qifei Le Ma","chinese":"祁飞今天又起飞了吗","site":{"ja":"祁飛が今日また飛び出したのか"},"topics":["初中","学姐","篮球","重逢"]}
 {"id":"22542","title":"Qi Hou Bilu","chinese":"七侯笔录","site":{"ja":"七侯筆録"},"topics":["大学","超能力"]}
 {"id":"22543","title":"Qi Tan Hua Wuyu","chinese":"綺譚花物語","topics":["幽灵"]}
@@ -17573,7 +17573,7 @@
 {"id":"22622","title":"RahXephon","names":[["翼神传说","zh","https://bgm.tv/subject/535607"]],"reading":["らーぜふぉん","raazefon"],"chinese":"翼神传说","topics":["机器人"]}
 {"id":"22623","title":"RahXephon Kansoukyoku: Kanojo to Kanojo Jishin to - Thatness And Thereness","people":["如月久遠","Quon Kisaragi"],"reading":["らーぜふぉん かんそうきょく / かのじょとかのじょじしんと 「Thatness And Thereness」","raazefon kansoukyoku / kanojotokanojojishinto (Thatness And Thereness)"],"chinese":"翼神传说 间奏曲 她与她自己","labels":{"zh":"翼神传说 间奏曲 她与她自己"}}
 {"id":"22624","title":"RahXephon: Pluralitas Concentio","reading":["らーぜふぉん たげんへんそうきょく","raazefon tagenhensoukyoku"],"chinese":"翼神传说 多元变奏曲","site":{"zh":"拉泽丰 多元变奏曲"},"topics":["重逢"]}
-{"id":"22625","title":"Rai-tei no Eiyuu to Sei Ouji: Bouryaku ni Yori Tsuihou Sareta Kuchibeta na Kaminari wa, Kazoku Omoi de Bukiyou na Ouji wo Kage kara Tasukeru","reading":["らいていのえいゆうとせいおうこ ~ぼうりゃくによりついほうされたくちべたなかみなりは、かぞくおもいでぶきようなおうじをかげからたすける~","raiteinoeiyuutoseiouko ~bouryakuniyoritsuihousaretakuchibetanakaminariha,kazokuomoidebukiyounaoujiwokagekaratasukeru~"],"site":{"zh":"雷霆的英雄与圣王子 ~凭借谋略被放逐的口吃雷,暗中帮助重情义却笨拙的王子~"}}
+{"id":"22625","title":"Rai-tei no Eiyuu to Sei Ouji: Bouryaku ni Yori Tsuihou Sareta Kuchibeta na Kaminari wa, Kazoku Omoi de Bukiyou na Ouji wo Kage kara Tasukeru","reading":["らいていのえいゆうとせいおうこ ~ぼうりゃくによりついほうされたくちべたなかみなりは、かぞくおもいでぶきようなおうじをかげからたすける~","raiteinoeiyuutoseiouko ~bouryakuniyoritsuihousaretakuchibetanakaminariha,kazokuomoidebukiyounaoujiwokagekaratasukeru~"],"site":{"zh":"雷霆英雄与圣王子 被陷害放逐的寡言英雄暗中守护王子","en":"The Thunder Hero and the Holy Prince: A Banished Guard Protects His Prince in Secret"},"people":["アレン"],"clues":["王子为继承王位踏上寻找神器的旅程 不善言辞的护卫中计被逐出队伍 后来转入暗中保护王子 发现魔王复活的阴谋"]}
 {"id":"22626","title":"Raiden-18","people":["雷電18号","Raiden 18-gou","タチバナ","Tachibana"],"chinese":"雷电18","site":{"en":"Thunderbolt 18"},"topics":["怪物"]}
 {"id":"22628","title":"Rain Kiss","reading":["れいん・きす","rein・kisu"]}
 {"id":"22629","title":"RAINBOW","site":{"ja":"レインボウ"},"topics":["小岛"]}
@@ -17584,7 +17584,7 @@
 {"id":"22634","title":"Raise Kamika","reading":["らいせかみか","raisekamika"],"chinese":"來世神歌","topics":["校园","转学生"]}
 {"id":"22635","title":"Raise mo Douse Aishiteru","reading":["らいせもどうせいとしてる","raisemodouseitoshiteru"],"topics":["同居","海边","轮回"]}
 {"id":"22636","title":"Raise no Koi","reading":["らいせのこい","raisenokoi"],"topics":["转生"]}
-{"id":"22637","title":"Raise wa Bishoujo (Kari)","reading":["らいせはびしょうじょ(かり)","raisehabishoujo(kari)"],"site":{"zh":"来世是美少女(假)"}}
+{"id":"22637","title":"Raise wa Bishoujo (Kari)","reading":["らいせはびしょうじょ(かり)","raisehabishoujo(kari)"],"site":{"zh":"下辈子当美少女（暂定）"},"clues":["萩原ダイスケ在月刊 GFantasy 二〇二五年一月号发表的来世题材漫画"]}
 {"id":"22638","title":"Raise wa Tanin ga Ii","reading":["らいせはたにんがいい","raisehataningaii"],"romanized":"Yakuza Fiancé: Raise wa Tanin ga Ii","chinese":"唯愿来世不相识","labels":{"en":"An Outsider Is Better in the Afterlife"},"topics":["搬家","黑帮"]}
 {"id":"22639","title":"Raise wa Tori ni Natte","reading":["らいせはとりになって","raisehatorininatte"],"site":{"en":"Next Life as a Bird"}}
 {"id":"22640","title":"Raishuu, Ame ga Futtara","reading":["らいしゅう、あめがふったら","raishuu,amegafutsutara"],"site":{"zh":"下周、下雨的话"},"topics":["车站","重逢","雨伞"]}
@@ -17598,14 +17598,14 @@
 {"id":"22648","title":"Rakudai Kishi no Cavalry","reading":["らくだいきしのえいゆうたん(きゃばるりぃ)","rakudaikishinoeiyuutan(kyabarurii)"],"chinese":"落第骑士英雄谭"}
 {"id":"22649","title":"Rakuen","reading":["らくえん","rakuen"],"topics":["双胞胎"]}
 {"id":"22650","title":"Rakuen Danshi","reading":["だんし","danshi"],"chinese":"极上乐园男子","topics":["女高中生","校园"]}
-{"id":"22651","title":"Rakuen e Ikou!","reading":["らくえんへいこう!","rakuenheikou!"],"site":{"zh":"去天堂吧!","en":"Let's go to Paradise!"}}
+{"id":"22651","title":"Rakuen e Ikou!","reading":["らくえんへいこう!","rakuenheikou!"],"site":{"zh":"去乐园吧！","en":"Let's go to Paradise!"},"people":["リキ","美女也"],"clues":["刚到青风舍工作的女主角第一次和作家商谈 异地恋人身边疑似出现新欢 姐姐又陷入婚变风波"]}
 {"id":"22652","title":"Rakuen no Jouken","reading":["らくえんのじょうけん","rakuennojouken"],"site":{"zh":"乐园的条件"},"topics":["上班族"]}
 {"id":"22653","title":"Rakuen no Kotori","reading":["らくえんのことり","rakuennokotori"],"site":{"zh":"乐园的小鸟"},"topics":["毕业典礼"]}
 {"id":"22654","title":"Rakuen People","reading":["らくえんぴぃぽぅ","rakuenpiipou"],"site":{"zh":"乐园皮皮优"}}
 {"id":"22655","title":"Rakuen Shinshoku: Island of the dead","reading":["らくえんしんしょく Island of the dead","rakuenshinshoku Island of the dead"],"site":{"zh":"乐园侵触 死亡之岛"},"topics":["旅馆"]}
 {"id":"22656","title":"Rakuen Tsuihou: Kokoro no Resonance","reading":["らくえんついほう こころのれぞなんす","rakuentsuihou kokoronorezonansu"],"chinese":"乐园追放 心之共鸣","labels":{"en":"Expelled From Paradise Resonance of the Heart"}}
 {"id":"22657","title":"Rakugaki","people":["ナレーター","Narrator"],"reading":["らくがき","rakugaki"],"chinese":"落書","site":{"zh":"落书"}}
-{"id":"22658","title":"Rakugaki Manga","reading":["らくがきまんが","rakugakimanga"],"site":{"zh":"涂鸦漫画"}}
+{"id":"22658","title":"Rakugaki Manga","reading":["らくがきまんが","rakugakimanga"],"site":{"zh":"涂鸦漫画"},"clues":["山本崇一朗将过去画的涂鸦漫画和当周即使如此依旧步步进逼的一格一起发表"]}
 {"id":"22659","title":"Rakugo Tennyo Oyui","reading":["らくごてんにょおゆい","rakugotennyooyui"],"chinese":"落语天女"}
 {"id":"22660","title":"Rakunou Milk!","reading":["らくのうみるく!","rakunoumiruku!"],"site":{"zh":"酪农米尔库!"},"topics":["大学"]}
 {"id":"22661","title":"Rakurai to Mellow","reading":["らくらいとめろう","rakuraitomerou"],"site":{"zh":"落雷与梅洛乌"},"topics":["主唱","乐队","吉他","音乐"]}
@@ -17620,7 +17620,7 @@
 {"id":"22670","title":"Ramen wo Tabete Iru Toki dake Naze ka Nounai de Kaiwa ga Dekiru Futari","people":["サキ","Saki","ケン","Ken"],"reading":["らーめんをたべているときだけなぜかのうないでかいわができる2にん","raamenwotabeteirutokidakenazekanounaidekaiwagadekiru2nin"],"labels":{"en":"Two people who can only talk in their heads when they are eating ramen."},"topics":["拉面"]}
 {"id":"22671","title":"Ran","reading":["らん","ran"],"chinese":"欒","site":{"zh":"栾"},"names":[["Ran","en","https://vimeo.com/106253288"]],"clues":["Eri Kinoshita绘制 Kimono配乐 2014年动画短片"]}
 {"id":"22672","title":"Ran Bi Wa","chinese":"燃比娃","topics":["画家"]}
-{"id":"22673","title":"Ran Tomo","reading":["らんとも","rantomo"]}
+{"id":"22673","title":"Ran Tomo","reading":["らんとも","rantomo"],"site":{"zh":"跑友"},"clues":["八寻ぽち的跑步伙伴主题漫画 刊载于 COMIC 失楽天二〇一一年十二月号"]}
 {"id":"22674","title":"Ran Xia","people":["夏日","Ri Xia"],"chinese":"燃夏","labels":{"en":"Summer Is Hot!"}}
 {"id":"22675","title":"Ran->Sem: Hakudaku Delmo Tsuma no Miira Tori","reading":["Ran→Sem~はくだくでるもつまのみいらとり~","Ran→Sem~hakudakuderumotsumanomiiratori~"],"site":{"zh":"兰→塞姆~白浊德尔莫妻的木乃伊捕获~"}}
 {"id":"22676","title":"Rance: Sabaku no Guardian","people":["ランス","Rance","シィル・プライン","Sill Plain"],"reading":["らんす ~さばくのがーでぃあん~","ransu ~sabakunogaadian~"],"site":{"zh":"兰斯 ~沙漠的守护者~","en":"Lance ~Desert Guardian~"}}
@@ -17637,7 +17637,7 @@
 {"id":"22687","title":"Rappi Rangai","people":["Kagari","らいぞう","Raizou","姫丸","Himemaru","Kisarabi","ひばり姫","Hibari"],"reading":["らんひらんそと","ranhiransoto"],"chinese":"乱飞乱外","topics":["公主"]}
 {"id":"22688","title":"Rapunzel ni Fuku Kaze","reading":["らぷんつぇるにふくかぜ","rapuntsuerunifukukaze"],"romanized":"Rapuntsel ni Fuku Kaze","site":{"en":"The Wind in Rapunzel"},"topics":["公主","大学","旅行","长发"]}
 {"id":"22689","title":"Rare Love","reading":["rearabu"],"topics":["偶像","双胞胎","女高中生","校园","狼人"]}
-{"id":"22690","title":"Rari Rari Lunch","reading":["らりらりらんち","rarirariranchi"],"site":{"zh":"拉里拉里午餐"}}
+{"id":"22690","title":"Rari Rari Lunch","reading":["らりらりらんち","rarirariranchi"],"site":{"zh":"晕乎乎的午餐","en":"A Dizzy Lunch"},"clues":["山本云居在 Hinakan Hi 第四卷发表的二〇〇四年短篇漫画"]}
 {"id":"22691","title":"Rasen","people":["山村貞子","Sadako Yamamura"],"reading":["rasen"],"topics":["大学","诅咒"]}
 {"id":"22692","title":"Rasen Kairou","people":["佐伯祐司","Yuuji Saeki"],"reading":["らせんかいろう","rasenkairou"],"chinese":"螺旋回廊","topics":["冲浪","大学","教师"]}
 {"id":"22693","title":"Rasen no Kakera","reading":["らせんのかけら","rasennokakera"],"chinese":"螺旋前世缘","topics":["恶魔","转生","轮回","重逢"]}
@@ -17678,7 +17678,7 @@
 {"id":"22730","title":"Rec","reading":["れっく","rekku"],"chinese":"甜蜜聲優","topics":["同居"]}
 {"id":"22731","title":"Rec","reading":["れっく","rekku"],"chinese":"甜蜜声优","topics":["同居"]}
 {"id":"22732","title":"Rec Special","reading":["れっく","rekku"],"labels":{"en":"REC: The Unforgiven"},"topics":["酒醉"]}
-{"id":"22733","title":"Recalculation","site":{"zh":"重新计算","ja":"再計算"}}
+{"id":"22733","title":"Recalculation","site":{"zh":"重新计算","ja":"再計算"},"names":[["Recalculation","en","https://anilist.co/manga/67545"]],"people":["Amemori","Kisaragi"],"clues":["雨森听到传闻 说她班上的同学如月交了男朋友 かずまこを的校园短篇"]}
 {"id":"22734","title":"Receptacle","people":["Aneki","Aniki"],"reading":["れせぷたくる","reseputakuru"],"topics":["出版社"]}
 {"id":"22735","title":"Recht","reading":["れひと","rehito"],"chinese":"特警拍档","topics":["警察"]}
 {"id":"22736","title":"Recipe","reading":["れしぴ","reshipi"],"site":{"zh":"食谱"},"topics":["初中","咖啡馆","女上司","模特"]}
@@ -17715,7 +17715,7 @@
 {"id":"22770","title":"Reikoku na Koushaku-sama wa Nanashi no Okazari Tsuma ga Okiniiri: Akujo na Ane no Migawari de Kekkon Shita Hazu ga, Kigatsuku to Dekiai Sarete Imashita","reading":["れいこくなこうしゃくさまはななししのおかざりつまがおきにいり~あくじょなあねのしんだいわりでけっこんしたはずが、きがつくとできあいされていました~","reikokunakoushakusamahananashishinookazaritsumagaokiniiri~akujonaanenoshindaiwaridekekkonshitahazuga,kigatsukutodekiaisareteimashita~"],"site":{"zh":"冷酷公爵先生最爱无名装饰妻子~替恶女姐姐结婚却发现自己被溺爱了~"}}
 {"id":"22771","title":"Reikoku na Koushaku-sama wa Nanashi no Okazari Tsuma ga Okiniiri: Akujo na Ane no Migawari de Kekkon Shita Hazu ga, Kigatsuku to Dekiai Sarete Imashita","reading":["れいこくなこうしゃくさまはななししのおかざりつまがおきにいり~あくじょなあねのしんだいわりでけっこんしたはずが、きがつくとできあいされていました~","reikokunakoushakusamahananashishinookazaritsumagaokiniiri~akujonaanenoshindaiwaridekekkonshitahazuga,kigatsukutodekiaisareteimashita~"],"site":{"zh":"冷酷公爵先生最爱无名装饰妻子~替恶女姐姐结婚却发现自己被溺爱了~"}}
 {"id":"22772","title":"Reikoku na Ookami Koutei no Keiyaku Hanayome: \"Omae wa Kazoku ja Nai\" to Suterareta Reijou ga, Juujingoku de Aisarete Shiawase ni Naru made","reading":["れいこくなおおかみこうていのけいやくはなよめ~「おまえはかぞくじゃない」とすてられたれいじょうが、じゅうじんくにであいされてしあわせになるまで~","reikokunaookamikouteinokeiyakuhanayome~(omaehakazokujanai)tosuteraretareijouga,juujinkunideaisareteshiawaseninarumade~"],"site":{"zh":"冷酷的狼皇帝的契约花嫁~「你不是家人」被抛弃的大小姐在兽人国中获得爱并幸福的生活直到~"}}
-{"id":"22773","title":"Reimei no Majo wa Kare Yuku Sekai ni Shukufuku wo Sasagu","reading":["れいめいのまじょはかれゆくせかいにしゅくふくをささぐ","reimeinomajohakareyukusekainishukufukuwosasagu"],"site":{"en":"The Witch of Dawn Offers Blessings to the Withering World","zh":"魔女黎明向衰亡的世界献上祝福"}}
+{"id":"22773","title":"Reimei no Majo wa Kare Yuku Sekai ni Shukufuku wo Sasagu","reading":["れいめいのまじょはかれゆくせかいにしゅくふくをささぐ","reimeinomajohakareyukusekainishukufukuwosasagu"],"site":{"en":"The Witch of Dawn Blesses a Withering World","zh":"黎明魔女为枯萎的世界献上祝福"},"people":["エルデ"],"clues":["在崇拜世界树并把魔女视为神使的世界里 虔诚的孤女失去平静生活 面临死亡的瞬间觉醒了超越常人的力量"]}
 {"id":"22774","title":"Reincarnation no Kaben","reading":["りぃんかーねーしょんのかべん","riinkaaneeshonnokaben"],"chinese":"輪迴的花瓣","site":{"zh":"莉妮凯纳顿的花弁"},"topics":["轮回"]}
 {"id":"22775","title":"Reitetsu Kishi-sama, Shoya kara Shiawase ni Shite Kudasai","reading":["れいてつきしさま、しょやからしあわせにしてください","reitetsukishisama,shoyakarashiawasenishitekudasai"],"site":{"zh":"冷彻骑士先生,请从初夜开始赐予幸福"},"topics":["女骑士"]}
 {"id":"22776","title":"Reitetsu Ou no Sai Aisai: Migawari Hime no Itsuwari Seiryaku Kekkon","reading":["れいてつおうのさいあいつま~しんだいわりひめのいつわりせいりゃくけっこん~","reitetsuounosaiaitsuma~shindaiwarihimenoitsuwariseiryakukekkon~"],"site":{"zh":"冷彻王的最爱妻~替身公主的伪装政治婚姻~"},"topics":["公主","初恋","婚礼"]}
@@ -17724,7 +17724,7 @@
 {"id":"22779","title":"Reizou(ko) Ningen Dai Ichigou","reading":["れいぞう(こ)にんげんだい1ごう","reizou(ko)ningendai1gou"],"chinese":"冷蔵(庫)人間第1号","site":{"zh":"冷藏(库)人间第1号"},"topics":["公寓"]}
 {"id":"22780","title":"Reizouko ni Negi ga Atta Kamo Kamo","reading":["れいぞうこにねぎがあったかもかも","reizoukoninegigaattakamokamo"],"topics":["同居","大学"]}
 {"id":"22781","title":"Rejuvenation","reading":["かいしゅん","kaishun"],"chinese":"回春","topics":["侦探","恐怖","警察"]}
-{"id":"22782","title":"Rekishi Gekiga Daisaishou","reading":["れきしげきが だざいそう","rekishigekiga dazaisou"],"chinese":"歴史劇画 大宰相","site":{"zh":"历史剧画 大宰相"}}
+{"id":"22782","title":"Rekishi Gekiga Daisaishou","reading":["れきしげきが だざいそう","rekishigekiga dazaisou"],"chinese":"歴史劇画 大宰相","site":{"zh":"历史剧画 大宰相","en":"The Great Prime Ministers: A History in Manga"},"people":["币原喜重郎","鸠山一郎","吉田茂"],"clues":["战后盟军占领日本 币原内阁下台 鸠山一郎被整肃 一九四六年吉田茂出任首相 从此开启吉田学校的政治时代"]}
 {"id":"22783","title":"Rekishi ni Nokoru Akujo ni Naruzo","people":["ウィリアムズ・アリシア","Alicia Williams","シーカー・デューク","Duke Seeker"],"reading":["れきしにのこるあくじょになるぞ","rekishininokoruakujoninaruzo"],"chinese":"成为名垂青史的恶役千金吧","labels":{"zh":"成为名垂青史的恶役千金吧"},"topics":["转生"]}
 {"id":"22784","title":"Rekka no Honoo","people":["花菱烈火","Recca Hanabishi","霧沢風子","Fuuko Kirisawa","石島土門","Domon Ishijima","水鏡凍季也","Tokiya Mikagami","小金井薰","Kaoru Koganei","佐古下柳","Yanagi Sakoshita","紅麗","Kurei","影子","Kagerou"],"reading":["れっかのほのお","rekkanohonoo"],"chinese":"烈火之炎"}
 {"id":"22785","title":"Rekka no Honoo","reading":["れっかのほのお","rekkanohonoo"],"chinese":"烈火之炎"}
@@ -17734,7 +17734,7 @@
 {"id":"22789","title":"Relic Armor LEGACIAM","people":["アルシア・グレイス","Alcia Grace","ドロシー・トワイフ","Dorothy Twaif","ゼノ・モゼスティ","Zeno Mozesty","フェルミス・リーク","Felmis Reek","ブリック・トワイフ","Blick Twaif","エルゼフ・グレイス","Eruzebu Grace"],"reading":["れりっくあーまーLEGACIAM","rerikkuaamaaLEGACIAM"],"site":{"zh":"雷利克装甲LEGACIAM"},"topics":["军人","教师"]}
 {"id":"22791","title":"Remember","site":{"zh":"记住"}}
 {"id":"22792","title":"REMEMBER ME","people":["明人","Akito","寿樹","Hisaki"],"site":{"zh":"记住我","ja":"思い出せよ"},"labels":{"en":"REMEMBER ME"},"topics":["校园","转学生","重逢"]}
-{"id":"22793","title":"Remodeling","reading":["りもでりんぐ","rimoderingu"]}
+{"id":"22793","title":"Remodeling","reading":["りもでりんぐ","rimoderingu"],"site":{"zh":"改装武斗","en":"Remodeling the Superhumans"},"people":["リアンナ・ヒルデブランド"],"clues":["人类靠科技武装击败超人后 超能力者受到歧视隐姓埋名 少女暴露身份被抓 被迫参加专门猎杀超人的战斗表演"]}
 {"id":"22794","title":"Remote","people":["Kurumi Ayaki","氷室光三郎","Kouzaburou Himuro"],"reading":["りもーと","rimooto"],"chinese":"遥控刑警","topics":["婚礼","警察"]}
 {"id":"22795","title":"Ren Ai Cupid","reading":["れんあいきゅーぴぃ","ren'aikyuupii"],"site":{"zh":"恋爱小怪兽"}}
 {"id":"22796","title":"Renai à la Carte!","reading":["れんあい・あらかると!","ren'ai・arakaruto!"],"site":{"zh":"雷乃·阿拉卡尔托!"},"topics":["大学","学姐","摄影","摄影部"]}
@@ -17752,7 +17752,7 @@
 {"id":"22808","title":"Renai Jikaku Shoujou","reading":["れんあいじかくしょうじょう","ren'aijikakushoujou"],"chinese":"恋爱自觉症状"}
 {"id":"22809","title":"Renai Joshi File","reading":["れんあいじょしふぁいる","ren'aijoshifairu"],"chinese":"恋爱少女档案","labels":{"zh":"恋爱少女档案"},"topics":["上班族","出版社"]}
 {"id":"22810","title":"Renai Joujou↑↑","reading":["れんあいじょうじょう↑↑","ren'aijoujou↑↑"],"chinese":"恋爱上上↑↑","topics":["未婚妻"]}
-{"id":"22811","title":"Renai Jouken","reading":["れんあいじょうけん。","ren'aijouken."],"chinese":"恋愛条件。"}
+{"id":"22811","title":"Renai Jouken","reading":["れんあいじょうけん。","ren'aijouken."],"chinese":"恋愛条件。","site":{"zh":"恋爱条件"},"people":["新城","鹿島"],"clues":["精英上班族醉酒后和大学生共度一夜 很快被对方吸引 两人却一直无法让身体关系更进一步"]}
 {"id":"22812","title":"Renai Junkie","reading":["れんあいじゃんきー (とうじょうあさみ)","ren'aijankii (toujouasami)"],"chinese":"恋爱上瘾","topics":["青梅竹马"]}
 {"id":"22813","title":"Renai Kinshi Gakuen","reading":["れんあいきんしがくえん","ren'aikinshigakuen"],"chinese":"戀愛禁止學園","site":{"en":"Love Prohibited Academy"},"topics":["出版社","学生会"]}
 {"id":"22814","title":"Renai Koufukuron","reading":["れんあいこうふくろん","ren'aikoufukuron"],"chinese":"恋愛幸福論","topics":["优等生","转学生"]}
@@ -17762,7 +17762,7 @@
 {"id":"22819","title":"Renai no Kamisama ni Ie","people":["竜崎幸夫","Sachio Ryuuzaki"],"reading":["れんあいのかみさまにいえ","ren'ainokamisamaniie"],"chinese":"純情王子浪漫戀","topics":["人鱼","偶像","校园","游泳","田径"]}
 {"id":"22820","title":"Renai no Ryoubun","reading":["れんあいのりょうぶん","ren'ainoryoubun"],"chinese":"月天使的恋爱领域","topics":["保健室","女高中生"]}
 {"id":"22821","title":"Renai no Skill","reading":["れんあいのすきる","ren'ainosukiru"],"chinese":"背叛爱情","topics":["上班族"]}
-{"id":"22822","title":"Renai Reizoku","reading":["れんあいれいぞく","ren'aireizoku"],"chinese":"戀愛隸屬","site":{"zh":"恋爱隶属"}}
+{"id":"22822","title":"Renai Reizoku","reading":["れんあいれいぞく","ren'aireizoku"],"chinese":"戀愛隸屬","site":{"zh":"恋爱隶属"},"clues":["描写青春男女初识恋爱时对彼此身体的好奇 女性角色为中心的成人短篇集"]}
 {"id":"22823","title":"Renai Saishuuchiten","people":["Setsuna","Kaname","Jyun"],"reading":["れんあいさいしゅうちてん","ren'aisaishuuchiten"],"chinese":"爱情终点站","topics":["青梅竹马"]}
 {"id":"22824","title":"Renai Senryaku ka","reading":["れんあいせんりゃくいえ","ren'aisenryakuie"],"chinese":"恋愛戦略家","topics":["学姐"]}
 {"id":"22825","title":"Renai Shijou Shugi","people":["Seri Nagakura","Tamaki Hayasaka","Ayane Kujou"],"reading":["れんあいしじょうしゅぎ","ren'aishijoushugi"],"romanized":"Ren-ai Shijou Shugi","chinese":"恋爱至上主义","site":{"en":"Ren-ai Supremacism"},"topics":["相亲","重逢"]}
@@ -17772,14 +17772,14 @@
 {"id":"22829","title":"Renai♥Joshika","reading":["れんあい♥じょしか","ren'ai♥joshika"],"chinese":"戀愛女子課"}
 {"id":"22830","title":"Renjian Baili Jin","chinese":"人间百里锦"}
 {"id":"22831","title":"Renjou Marigold","reading":["れんじょうまりーごーるど","renjoumariigoorudo"],"site":{"en":"Love Marygold"},"topics":["美术部"]}
-{"id":"22832","title":"Renka","reading":["れんげ","renge"],"chinese":"蓮華","site":{"zh":"莲华"}}
+{"id":"22832","title":"Renka","reading":["れんげ","renge"],"chinese":"蓮華","site":{"zh":"莲华"},"clues":["在仿古日本的武士与杀手世界 背负往事和秘密的男子四处流浪 带着一只被称为慈悲的右手"]}
 {"id":"22833","title":"Renkatsu Shiyou to Shitara Otto ga Fuuzoku ni Itsu Teta Hanashi","reading":["にんかつしようとしたらおっとがふうぞくにいってたはなし","ninkatsushiyoutoshitaraottogafuuzokuniittetahanashi"],"site":{"zh":"怀孕保养想做的时候丈夫去风俗店的故事"}}
 {"id":"22834","title":"Renketsu Houshiki","reading":["れんけつほうしき","renketsuhoushiki"],"chinese":"連結方式","site":{"en":"Connection Method","zh":"连接方式"}}
 {"id":"22835","title":"Renkin San-kyuu Magical? Pokaan","reading":["れんきん3きゅう まじかる?ぽか〜ん","renkin3kyuu majikaru?poka~n"],"chinese":"炼金3级 魔法少女","site":{"en":"Alchemist 3rd: Is It Magic? Poka~n"},"topics":["人鱼","公主","海边"]}
 {"id":"22836","title":"Renkin San-kyuu Magical? Pokaan Specials","people":["パキラ","Pachira","りる","Liru","ゆうま","Uma","鉄子","Aiko"],"reading":["れんきん3きゅう まじかる?ぽか〜ん","renkin3kyuu majikaru?poka~n"],"site":{"en":"Alchemist 3rd: Is It Magic? Poka~n"}}
 {"id":"22837","title":"Renkinjutsushi no Yurufuwa Ritou Kaitakuki","reading":["れんきんじゅつしのゆるふわりしまかいたくき","renkinjutsushinoyurufuwarishimakaitakuki"],"site":{"zh":"炼金术师的悠闲离岛开拓记"}}
 {"id":"22838","title":"Renkinjutsushi no Yurufuwa Ritou Kaitakuki","reading":["れんきんじゅつしのゆるふわりしまかいたくき","renkinjutsushinoyurufuwarishimakaitakuki"],"site":{"zh":"炼金术师的悠闲离岛开拓记"},"topics":["毕业典礼"]}
-{"id":"22839","title":"Rennai Wars","reading":["れんあいうぉーず","ren'aiuoozu"],"site":{"zh":"恋爱战争","en":"Love Wars"}}
+{"id":"22839","title":"Rennai Wars","reading":["れんあいうぉーず","ren'aiuoozu"],"site":{"zh":"恋爱战争","en":"Love Wars"},"clues":["后藤悠希的短篇作品 刊登在二〇一七年五月号 Comic 百合姬"]}
 {"id":"22840","title":"Rennyo to Sono Haha","reading":["れんにょとそのはは","rennyotosonohaha"],"site":{"zh":"莲如与他的母亲"},"people":["蓮如"],"clues":["室町时代净土真宗僧人 让衰落的本愿寺重振 母子身世 木偶动画"]}
 {"id":"22841","title":"Rennyuu Order: Okawari The Animation","reading":["こいちちおーだー ~おかわり~ The Animation","koichichioodaa ~okawari~ The Animation"],"site":{"zh":"乳恋订单 ~再点一份~ The Animation"},"topics":["信件","公主","独居"]}
 {"id":"22842","title":"Renri no Eda","reading":["れんりのえだ","renrinoeda"],"site":{"zh":"相连的枝条"},"topics":["恶魔","雨天"]}
@@ -17798,7 +17798,7 @@
 {"id":"22855","title":"Reo to Mabu: Futari no Sarazanmai","names":[["Reo to Mabu: Futari wa Sarazanmai","ro","https://anilist.co/manga/108703"]],"people":["新星玲央","Reo Niiboshi","阿久津真武","Mabu Akutsu","吾妻サラ","Sara Azuma"],"reading":["れおとまぶ ~ふたりはさらざんまい~","reotomabu ~futarihasarazanmai~"],"site":{"zh":"莱奥和马布 ~两人是萨拉赞迈~"},"topics":["做饭"]}
 {"id":"22856","title":"Repeat Vice: Akuyaku Kizoku wa Shinitakunai node Shitennou ni Naru no wo Yamemashita","people":["ローファス ・レイ・ライトレス","Lofus Lightless"],"reading":["りぴーと・ゔぁいす~あくやくきぞくはしにたくないのでしてんのうになるのをやめました~","ripiito・vaisu~akuyakukizokuhashinitakunainodeshitennouninarunowoyamemashita~"],"site":{"zh":"重复之誓~反派贵族不想死所以放弃了成为四天王~"},"topics":["异世界"]}
 {"id":"22857","title":"Replay","site":{"ja":"リプレイ"},"topics":["轮回"]}
-{"id":"22858","title":"Replay","reading":["りぷれい","ripurei"]}
+{"id":"22858","title":"Replay","reading":["りぷれい","ripurei"],"site":{"zh":"重播"},"people":["Sugawara"],"clues":["菅原被梦里血腥的谋杀场面吓坏 不知道这些噩梦究竟意味着什么"]}
 {"id":"22860","title":"Replica Datte, Koi wo Suru.","reading":["れぷりかだって、こいをする","repurikadatte,koiwosuru"],"chinese":"复制品的我也会谈恋爱"}
 {"id":"22861","title":"Replicant no Yoru","reading":["れぷりかんとのよる","repurikantonoyoru"],"site":{"zh":"复制人的夜"}}
 {"id":"22862","title":"Reporter Blues","people":["トニー","Antoinette"],"reading":["れぽーたーぶるーす","repootaaburuusu"],"site":{"zh":"记者 Blues","en":"Reporter Blue"},"topics":["摄影","记者"]}
@@ -17813,7 +17813,7 @@
 {"id":"22871","title":"Resonant Blue","reading":["れぞなんとぶるー","rezonantoburuu"],"site":{"zh":"共振蓝"},"topics":["出版社"]}
 {"id":"22872","title":"Resort BOIN","reading":["りぞーとBOIN","rizootoBOIN"],"site":{"zh":"度假BOIN"},"topics":["小岛"]}
 {"id":"22873","title":"Ressentiment","people":["坂本琢郎","Takuro Sakamoto","月子","Tsukiko"],"reading":["るさんちまん","rusanchiman"],"chinese":"老处男的春天","topics":["生日","虚拟现实"]}
-{"id":"22875","title":"Restart Error","reading":["りすたーと・えらー","risutaato・eraa"],"site":{"zh":"重启错误"}}
+{"id":"22875","title":"Restart Error","reading":["りすたーと・えらー","risutaato・eraa"],"site":{"zh":"重启错误"},"names":[["Restart Error","en","https://anilist.co/manga/209265"]],"clues":["ウチガワ创作的漫画 原刊于 Comic Bavel 二〇二五年八月号 与一夜错误为相关作品"]}
 {"id":"22876","title":"Restart wa Onaka wo Sukasete","reading":["りすたーとはおなかをすかせて","risutaatohaonakawosukasete"],"chinese":"肚子餓之後重新開始"}
 {"id":"22877","title":"Restart wa Tadaima no Ato de","reading":["りすたーとはただいまのあとで","risutaatohatadaimanoatode"],"chinese":"在回家之後重新開始","topics":["乡村"]}
 {"id":"22878","title":"Restart wa Zero kara","reading":["りすたーとはぜろから","risutaatohazerokara"],"site":{"zh":"重启从零开始"},"topics":["医生"]}
@@ -17823,7 +17823,7 @@
 {"id":"22883","title":"Retsujou no Meikyuu","reading":["れつじょうのめいきゅう","retsujounomeikyuu"],"romanized":"Retsujou no Meikyou","chinese":"情欲的迷宫","topics":["医生","同居"]}
 {"id":"22884","title":"Revenge","reading":["りべんじ!","ribenji!"],"chinese":"复仇","topics":["小说家","教师","编辑","考试","重逢","青梅竹马"]}
 {"id":"22886","title":"REVENGER","people":["繰馬雷蔵","Raizou Kurima","碓氷幽烟","Yuen Usui"],"reading":["REVENGER (りべんじゃー)","REVENGER (ribenjaa)"],"topics":["职业杀手"]}
-{"id":"22887","title":"Reverb","reading":["おぺんせさみ","opensesami"]}
+{"id":"22887","title":"Reverb","reading":["おぺんせさみ","opensesami"],"site":{"zh":"余响"},"names":[["Reverb","en","https://anilist.co/manga/32891"],["リバーブ","ja","https://anilist.co/manga/32891"]],"clues":["六个故事分别讲述拥有超自然能力的少女 第一段记忆里的占卜师封印别人的回忆 把它们变成自己的人生"]}
 {"id":"22888","title":"Reverse","reading":["りばーす","ribaasu"],"site":{"zh":"逆转"},"names":[["Reverse","en","https://anilist.co/anime/178014"]],"clues":["necchi演唱 sowiti和Shun Yamaguchi执导"]}
 {"id":"22889","title":"Reverse","site":{"ja":"リバース"}}
 {"id":"22891","title":"Reverse!?","people":["Amemiya"],"reading":["りばーす","ribaasu"],"chinese":"原来这就叫恋爱"}
@@ -17834,7 +17834,7 @@
 {"id":"22896","title":"Rezu Fuuzoku Anthology","reading":["れずふうぞくあんそろじー","rezufuuzokuansorojii"]}
 {"id":"22899","title":"Rezu ga Nonke ni Horeta Jiten de Makeikusa","reading":["れずがのんけにほれたじてんでまけせん","rezuganonkenihoretajitendemakesen"]}
 {"id":"22900","title":"Rezu Goukon to Mayoikonda Nonke no Musume","reading":["れずごうこんとまよいこんだのんけのむすめ","rezugoukontomayoikondanonkenomusume"],"topics":["相亲"]}
-{"id":"22901","title":"Rezu Kan! Rabuho Joshikai","reading":["れずかん! らぶほじょしかい","rezukan! rabuhojoshikai"],"site":{"en":"Lesbian Sex! Love Hotel Women's Get-Together"}}
+{"id":"22901","title":"Rezu Kan! Rabuho Joshikai","reading":["れずかん! らぶほじょしかい","rezukan! rabuhojoshikai"],"site":{"en":"Girls' Night at a Love Hotel","zh":"百合情事 情侣酒店女子会"},"clues":["阪本KAFKA 在 COMIC Gucho 第十二卷发表的女性聚会题材成人漫画"]}
 {"id":"22902","title":"Rezu Sennyou Sharyou ni Notte Shimatta Nonke no Ko","reading":["れずせんようしゃりょうにのってしまったのんけのむすめ","rezusenyousharyouninotteshimattanonkenomusume"]}
 {"id":"22903","title":"RGB Adventure","reading":["RGBあどべんちゃ","RGBadobencha"],"site":{"zh":"RGB冒险"},"topics":["机器人"]}
 {"id":"22904","title":"RH Plus","people":["きよい","Kiyoi","野上誠","Makoto Nogami","瀬戸あげは","Ageha Seto","田村政和","Masakazu Tamura"],"reading":["RHぷらす","RHpurasu"],"topics":["吸血鬼","旅馆","校园","警察"]}
@@ -17904,12 +17904,12 @@
 {"id":"22968","title":"Rinne no Lagrange: Kamogawa Days","reading":["りんねのらぐらんじぇ かもがわでいず","rinnenoraguranjie kamogawadeizu"],"chinese":"轮回的拉格朗日 鸭川日常","topics":["太空","巧克力","情人节","生日"]}
 {"id":"22969","title":"Rinrin","reading":["すず々","suzu(kurikaesi)"],"chinese":"鈴々","topics":["舞蹈"]}
 {"id":"22970","title":"Rinse no Bouken Taihenki","reading":["りんすのぼうけんたいへんき","rinsunoboukentaihenki"],"topics":["巫女","怪物","恶魔","魔女"]}
-{"id":"22971","title":"RIOT","site":{"ja":"リオット"},"labels":{"en":"RIOT"}}
+{"id":"22971","title":"RIOT","site":{"ja":"リオット","zh":"暴乱"},"labels":{"en":"RIOT"},"people":["Billy the Kid"],"clues":["高科技武器与西部牛仔共存 年轻亡命徒一心想得到名为 RIOT 的古代圣典 据说书中藏着旧王国宝藏的钥匙"]}
 {"id":"22972","title":"Ririka to Chihiro no Tokimeki Life","reading":["りりかとちひろのときめき♥らいふ","ririkatochihironotokimeki♥raifu"],"site":{"zh":"莉莉卡与智惠子的悸动♥生活"}}
 {"id":"22973","title":"Rising Impact","people":["西野霧亜","Kiria Nishino","ランスロット・ノーマン","Lancelot Norman","七海ガウェイン","Gawain Nanaumi","小泉祐美子","Yumiko Koizumi"],"reading":["らいじんぐいんぱくと","raijinguinpakuto"],"chinese":"一擊沖天","topics":["乡村","棒球","高尔夫"]}
 {"id":"22974","title":"Rising Impact","people":["七海ガウェイン","Gawain Nanaumi"],"reading":["らいじんぐいんぱくと","raijinguinpakuto"],"chinese":"高爾夫物語","topics":["乡村","棒球","高尔夫"]}
 {"id":"22976","title":"Risky Sugar Spice","reading":["りすきーしゅがーすぱいす","risukiishugaasupaisu"],"topics":["学妹"]}
-{"id":"22977","title":"Risou no Aite","reading":["りそうのあいて","risounoaite"],"site":{"zh":"理想的伴侣"}}
+{"id":"22977","title":"Risou no Aite","reading":["りそうのあいて","risounoaite"],"site":{"zh":"理想的伴侣"},"clues":["よしのすみ创作的二〇一九年校园恋爱漫画 百合理想对象题材"]}
 {"id":"22978","title":"Risou no Himo Seikatsu","people":["アウラ・カープァ","Aura Carpa","山井善治郎","Zenjirou Yamai"],"reading":["りそうのひもせいかつ","risounohimoseikatsu"],"labels":{"en":"A Fantasy Lazy Life"},"topics":["上班族","女王","异世界"]}
 {"id":"22979","title":"Risou no Kao wo Motsu Otoko","reading":["りそうのかおをもつおとこ","risounokaowomotsuotoko"],"site":{"zh":"拥有理想面容的男子"},"topics":["学姐"]}
 {"id":"22980","title":"Risou to Koi","reading":["りそうとこい","risoutokoi"],"chinese":"理想与恋爱 大人百合合集","topics":["偶像"]}
@@ -17971,7 +17971,7 @@
 {"id":"23041","title":"Rokudenashi Hero","reading":["ろくでなしひーろー","rokudenashihiiroo"],"topics":["公寓","同学会","同居","校园","重逢"]}
 {"id":"23042","title":"Rokudenashina Kimi no Ama Sugiru Kenshin","reading":["ろくでなしなくんのあますぎるけんしん","rokudenashinakunnoamasugirukenshin"],"site":{"zh":"毫无准备的你的过于甜蜜的奉献"},"topics":["眼镜"]}
 {"id":"23043","title":"Rokudou no Onna-tachi","reading":["りくどうのあくじょたち","rikudounoakujotachi"],"chinese":"六道的恶女们","labels":{"zh":"六道的恶女们"}}
-{"id":"23044","title":"Rokujou Hitoma no Oshougatsu","reading":["ろくたたみひとまのおしょうがつ","rokutatamihitomanooshougatsu"],"site":{"zh":"六畳一间的新年"}}
+{"id":"23044","title":"Rokujou Hitoma no Oshougatsu","reading":["ろくたたみひとまのおしょうがつ","rokutatamihitomanooshougatsu"],"site":{"zh":"六叠小屋过新年","en":"New Year in a Six-Mat Room"},"clues":["赤座ひではる在别册花与梦一九七八年冬季号发表的节日漫画 六张榻榻米的小房间"]}
 {"id":"23045","title":"Rokujouma no Kami no Kuni","names":[["六叠间的神之国","zh","https://bgm.tv/subject/616823"]],"reading":["ろくたたみまのかみのくに","rokutatamimanokaminokuni"],"chinese":"六叠间的神之国","topics":["天使","恶魔"]}
 {"id":"23046","title":"Rokumon Tengai Mon Colle Knight Movie: Densetsu no Fire Dragon","people":["大矢門斗","Mondo Ooya","柊六奈","Rokuna Hiiragi"],"reading":["げきじょうばん ろくもんてんがいもんこれないと〜でんせつのふぁいあどらごん〜","gekijouban rokumontengaimonkorenaito~densetsunofaiadoragon~"],"labels":{"en":"Mon Colle Knights: Legend of the Fire Dragon"}}
 {"id":"23047","title":"Rokumon Tengai Mon Colle Knights","people":["大矢門斗","Mondo Ooya","柊六奈","Rokuna Hiiragi","Ichiroubei Hiiragi","Ludwig Presto von Meinstein Collection","Bacchi","Guuko"],"reading":["ろくもんてんがいもんこれないと","rokumontengaimonkorenaito"],"chinese":"六門天外","topics":["科学家"]}
@@ -17997,7 +17997,7 @@
 {"id":"23067","title":"Romeo x Juliet","reading":["ろみお × じゅりえっと","romio x jurietto"],"chinese":"罗密欧与朱丽叶","labels":{"zh":"罗密欧与朱丽叶"}}
 {"id":"23068","title":"Romeo x Juliet","reading":["ろみお×じゅりえっと","romioxjurietto"],"chinese":"罗密欧与朱丽叶"}
 {"id":"23069","title":"Romeria Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita","reading":["ろめりあせんき 〜まおうをたおしたのちもじんるいやばそうだからぐんたいそしきした〜","romeriasenki ~maouwotaoshitanochimojinruiyabasoudakaraguntaisoshikishita~"],"site":{"zh":"罗梅利亚战记 〜打倒魔王之后人类也太可怕了所以组建了军队〜"},"topics":["乡下老家","女骑士","恶魔","战争"]}
-{"id":"23070","title":"Romero wa Sekai wo Sukuwanai","reading":["ろめろはせかいをすくわない","romerohasekaiwosukuwanai"]}
+{"id":"23070","title":"Romero wa Sekai wo Sukuwanai","reading":["ろめろはせかいをすくわない","romerohasekaiwosukuwanai"],"site":{"zh":"罗梅罗不会拯救世界"},"people":["Romero"],"clues":["世界末日半年后其他人都去寻找救援 青年和经理还留在购物中心 巡逻时遇到一位只想找电影看的女孩"]}
 {"id":"23071","title":"Rontai Baby","reading":["ろんたいBABY","rontaiBABY"],"topics":["女校"]}
 {"id":"23072","title":"Rookies","people":["川藤幸一","Kouichi Kawato","赤星奨志","Shoji Akaboshi","Keiichi Aniya","Tomochika Wakana","Toru Mikoshiba","Shuta Sekikawa","Kei Shinjo","Ikebe Kyoto","Murayama Yoshio","Tetsuro Yufune","Shinobu Imaoka","Kiyooki Hiyama"],"reading":["るーきーず","ruukiizu"],"chinese":"热血老师","topics":["校园","棒球"]}
 {"id":"23073","title":"Room for Honeys","reading":["るーむ・ふぉー・はにーず","ruumu・foo・haniizu"]}
@@ -18017,7 +18017,7 @@
 {"id":"23088","title":"Rouge Secret Service","reading":["るーじゅ・しーくれっとさーびす","ruuju・shiikurettosaabisu"],"site":{"zh":"口红秘密服务","en":"The Rouge Secret Service"},"topics":["保镖","模特"]}
 {"id":"23089","title":"Rough","people":["大和圭介","Keisuke Yamato","二ノ宮亜美","Ami Ninomiya"],"reading":["らふ","rafu"],"chinese":"我愛芳隣","site":{"en":"Raf"},"topics":["甜点"]}
 {"id":"23090","title":"Rougoku no Ouji to Kishi no Mitsuyaku","reading":["ろうごくのおうじときしのみつやく","rougokunooujitokishinomitsuyaku"],"site":{"zh":"牢狱的王子与骑士的密约"}}
-{"id":"23091","title":"Roujin no Senaka","reading":["ろうじんのせなか","roujinnosenaka"],"site":{"zh":"老人的背脊"}}
+{"id":"23091","title":"Roujin no Senaka","reading":["ろうじんのせなか","roujinnosenaka"],"site":{"zh":"老人的背脊","en":"An Old Man's Back"},"clues":["柘植义春在一九六〇年四月的迷路第四期发表的短篇"]}
 {"id":"23092","title":"Roujin Z","people":["高沢喜十郎","Kijuurou Takazawa","三橋晴子","Haruko Mihashi","寺田卓","Takashi Terada"],"reading":["ろうじんZ","roujinZ"],"chinese":"老人Z","site":{"en":"Senior Z"},"topics":["医生"]}
 {"id":"23093","title":"Round Shell","reading":["らんどせる","randoseru"],"topics":["双胞胎","教师","班长"]}
 {"id":"23095","title":"Rounin nante Roku demo Nai!","reading":["ろうにんなんてろくでもない!","rouninnanterokudemonai!"],"topics":["考试"]}
@@ -18038,13 +18038,13 @@
 {"id":"23114","title":"Rules dj - If Winter Comes, Can Spring Be Far Behind?","people":["近衛幸生","Yukio Konoe","平良光","Hikaru Taira","鈴木天鳥","Atori Suzuki","四宮徹","Tooru Shinomiya","Naoyuki Hitomi"],"site":{"zh":"如果冬天来了","ja":"冬が来るなら"}}
 {"id":"23115","title":"Rules dj - Song Birds","people":["近衛幸生","Yukio Konoe","平良光","Hikaru Taira","鈴木天鳥","Atori Suzuki","四宮徹","Tooru Shinomiya"],"site":{"zh":"歌鸟","ja":"鳥の歌"},"topics":["大学"]}
 {"id":"23116","title":"RULES/HYDRA","people":["平良光","Hikaru Taira","四宮徹","Tooru Shinomiya","Naoyuki Hitomi","Ryuu Utsumi"],"topics":["告白","校园","转学生"]}
-{"id":"23117","title":"Rumors","reading":["うわさ","uwasa"]}
+{"id":"23117","title":"Rumors","reading":["うわさ","uwasa"],"site":{"zh":"传闻"},"names":[["Rumors","en","https://anilist.co/manga/33503"]],"people":["Mashima","Nikawa"],"clues":["从不笑的英俊男生长相凶狠让女生退避 满脸愁容的女孩总想着吃的 两个不受异性欢迎的人相遇"]}
 {"id":"23118","title":"Rumspringa no Joukei","reading":["らむすぷりんがのじょうけい","ramusupuringanojoukei"],"chinese":"徘徊期少年","topics":["酒吧"]}
 {"id":"23119","title":"Run Run Lantern","chinese":"P.A.WORKS 25周年記念PV","site":{"zh":"奔跑吧灯笼"},"names":[["Run Run Lantern","en","https://anilist.co/anime/207886"]],"clues":["P.A.WORKS成立二十五周年纪念影像 灯笼祭回顾历年动画"]}
 {"id":"23120","title":"RUN=DIM","people":["Atsushi Nojima"],"reading":["RUN=DIM (らんでぃむ)","RUN=DIM (randimu)"],"site":{"zh":"RUN=DIM (兰迪姆)"},"topics":["军人","太空"]}
 {"id":"23121","title":"Runaway Mall","reading":["らんなうぇいもーる","rannaueimooru"],"site":{"zh":"兰纳韦莫尔","en":"Ranawei Mall"},"topics":["唱歌"]}
 {"id":"23122","title":"Rune's Pharmacy","people":["ルネ","Rune"],"site":{"zh":"卢恩的药房 ~蒂亚拉的药剂师","ja":"ルーンの薬局 ~ティアラの薬剤師"}}
-{"id":"23123","title":"RUNNING GIRL","site":{"ja":"走る女の子","zh":"奔跑的女孩"},"labels":{"en":"RUNNING GIRL"}}
+{"id":"23123","title":"RUNNING GIRL","site":{"zh":"奔跑的女孩"},"labels":{"en":"RUNNING GIRL"},"names":[["ランニングガール","ja","https://www.kodansha.co.jp/comic/products/0000025799"]],"people":["比呂子"],"clues":["为了摆脱单调的上班生活开始慢跑的女职员渐渐爱上跑步 成长为正式运动员"]}
 {"id":"23124","title":"Running In The Dark","site":{"zh":"在黑暗中奔跑","ja":"暗闇を走る"},"labels":{"en":"Arknights: Running In the Dark"}}
 {"id":"23125","title":"Rure","site":{"zh":"露尔"},"topics":["幽灵","离家出走"]}
 {"id":"23126","title":"Ruri Dragon","people":["青木瑠璃","Ruri Aoki"],"reading":["るりどらごん","ruridoragon"],"topics":["龙族"]}
@@ -18105,7 +18105,7 @@
 {"id":"23183","title":"Ryuugetsushou","reading":["りゅうがつしょう","ryuugatsushou"],"chinese":"流月抄","topics":["诅咒"]}
 {"id":"23184","title":"Ryuujin no Hanayome: Mi ni Furu Ai de Shitodo ni Nurete","reading":["りゅうじんのはなよめ―みにふるめでしとどにぬれて―","ryuujinnohanayomeeminifurumedeshitodoninuretee"]}
 {"id":"23185","title":"Ryuujin no Saiaikon: Suterareta Hime Miko no Koufuku na Yomeiri","reading":["りゅうじんのさいあいこん ~すてられたひめみこのこうふくなよめいり~","ryuujinnosaiaikon ~suteraretahimemikonokoufukunayomeiri~"],"site":{"zh":"龙神的最爱婚 ~被遗弃的姬巫女的幸福婚事~"},"topics":["出版社"]}
-{"id":"23186","title":"Ryuujin no Tama","reading":["りゅうじんのたま","ryuujinnotama"],"site":{"zh":"龙神的玉"}}
+{"id":"23186","title":"Ryuujin no Tama","reading":["りゅうじんのたま","ryuujinnotama"],"site":{"zh":"龙神宝玉","en":"The Dragon God's Jewel"},"clues":["石川球太早期的奇幻漫画 围绕名为龙神之玉的秘宝展开 若木书房出版"]}
 {"id":"23187","title":"Ryuujin-sama no Futago no Tsugai","reading":["りゅうじんさまのふたごのつがい","ryuujinsamanofutagonotsugai"],"topics":["诅咒","龙族"]}
 {"id":"23188","title":"Ryuukari","names":[["Dragon Hunt","en","https://mangadex.org/title/07845fd0-f794-42f4-b54a-36d67d1ba1cc"]],"reading":["りゅうかり","ryuukari"],"site":{"zh":"龙狩"},"topics":["龙族"]}
 {"id":"23189","title":"Ryuuki Denshou","people":["Sedi Caliver","Myuu","Millie Caliver","Rain Keeves Fearudo"],"reading":["りゅうきでんしょう","ryuukidenshou"],"chinese":"龙机传承"}
@@ -18114,8 +18114,8 @@
 {"id":"23192","title":"Ryuunyo no Yomeiri Chouyarou Kaiitan","reading":["りゅうじょのよめいり かるがんろうかいいたん","ryuujonoyomeiri karuganroukaiitan"],"site":{"en":"The Dragon Girl's Marriage: Zhang Jia Lou Strange Tales","zh":"龙女的婚事 张家楼怪谈"}}
 {"id":"23193","title":"Ryuuou Heika no Mofumofu Osewagakari","reading":["りゅうおうへいかのもふもふおせわがかり","ryuuouheikanomofumofuosewagakari"],"site":{"zh":"龙王陛下的小绵绵管家"}}
 {"id":"23194","title":"Ryuurouden","people":["天地 志狼 (竜の子, 竜の軍師)","Shiro Amachi"],"reading":["りゅうろうでん","ryuurouden"],"chinese":"龙狼传","topics":["龙族"]}
-{"id":"23195","title":"Ryuusei Kamen","reading":["りゅうせいかめん","ryuuseikamen"],"chinese":"流星仮面","site":{"zh":"流星假面"}}
-{"id":"23196","title":"Ryuusei no Liberty","reading":["りゅうせいのりばてぃ","ryuuseinoribatei"],"site":{"zh":"流星的自由","en":"Liberty of the Meteor"}}
+{"id":"23195","title":"Ryuusei Kamen","reading":["りゅうせいかめん","ryuuseikamen"],"chinese":"流星仮面","site":{"zh":"流星假面","en":"The Meteor Mask"},"clues":["久留见幸守在一九五九年发表的动作剧情漫画 流星与面具题材"]}
+{"id":"23196","title":"Ryuusei no Liberty","reading":["りゅうせいのりばてぃ","ryuuseinoribatei"],"site":{"zh":"流星的自由","en":"Liberty of the Shooting Stars"},"people":["ルカ","メテオル"],"clues":["在魔法师受迫害的国家 忍受苦役又向往自由的魔法师后裔 遇到一位能操纵群星的魔法师 被对方的魔法迷住"]}
 {"id":"23197","title":"Ryuusei no Rockman","people":["星川スバル","Subaru Hoshikawa","響ミソラ","Misora Hibiki","ウォーロック","War-Rock","白金　ルナ","Luna Shirogane","双葉ツカサ","Tsukasa Futaba","最小院キザマロ","Kizamaro Saishouin","ハープ","Harp","牛島ゴン太","Gonta Ushijima","ハープノート","Harp Note"],"reading":["りゅうせいのろっくまん","ryuuseinorokkuman"],"topics":["外星人"]}
 {"id":"23198","title":"Ryuusei no Rockman Tribe","people":["星川スバル","Subaru Hoshikawa","響ミソラ","Misora Hibiki","ウォーロック","War-Rock","白金　ルナ","Luna Shirogane","最小院キザマロ","Kizamaro Saishouin","ハープ","Harp","牛島ゴン太","Gonta Ushijima","ハープノート","Harp Note"],"reading":["りゅうせいのろっくまん とらいぶ","ryuuseinorokkuman toraibu"],"topics":["医生","失踪","教师"]}
 {"id":"23199","title":"Ryuusei Sentai Musumet","reading":["りゅうせいせんたいむすめっと","ryuuseisentaimusumetto"],"site":{"zh":"流星战队穆斯梅特","en":"Lightning Battle Team Musumet"}}
@@ -18134,7 +18134,7 @@
 {"id":"23212","title":"S to Bocchama","names":[["少爷的S情人","zh","https://bgm.tv/subject/85784"]],"reading":["Sとぼうちゃま","Stobouchama"],"chinese":"少爷的S情人","topics":["不良少女","保健室","双胞胎","幽灵","欺凌","电车","转学生"]}
 {"id":"23213","title":"S to M no Sekai","names":[["S&M的世界","zh","https://bgm.tv/subject/45468"]],"people":["舞姫セカイ","Sekai Maihime","御堂","Midou","Sovielle"],"reading":["S と M のせかい","S to M nosekai"],"chinese":"S&M的世界","topics":["人偶","修学旅行","女高中生","恶魔","时间旅行","电车","穿越","青梅竹马"]}
 {"id":"23214","title":"S to N","reading":["StoN"]}
-{"id":"23215","title":"S-1 Joyuu no Senzoku Dekachin ni Naru made","reading":["S-1じょゆうのせんぞくでかちんになるまで","S-1joyuunosenzokudekachinninarumade"],"site":{"zh":"S-1女优的专属德卡汀之路"}}
+{"id":"23215","title":"S-1 Joyuu no Senzoku Dekachin ni Naru made","reading":["S-1じょゆうのせんぞくでかちんになるまで","S-1joyuunosenzokudekachinninarumade"],"site":{"zh":"成为S1女演员的专属搭档","en":"Becoming an S1 Actress's Exclusive Partner"},"people":["RiNa"],"clues":["知名成人影星与上门送货的快递员相遇 漫画以两人之后的关系为主题"]}
 {"id":"23216","title":"S-ke ni Totsuida M-jou no Nichijou","people":["Mary"],"reading":["SいえにとついだMじょうのにちじょう","SienitotsuidaMjounonichijou"],"site":{"zh":"嫁到S家的M小姐的日常生活"}}
 {"id":"23217","title":"S-musaeneun Salangeul Tago","chinese":"邻居的诱惑","topics":["邻居"]}
 {"id":"23218","title":"S-Rank Monster no \"Behemoth\" Dakedo, Neko to Machigawarete Elf Musume no Pet to Shite Kurashitemasu","people":["タマ","Tama","アリア","Aria"],"reading":["Sらんくもんすたーの《べひーもす》だけど、ねことまちがわれてえるふむすめのきし(ぺっと)としてくらしてます","Srankumonsutaano<<behiimosu>>dakedo,nekotomachigawareteerufumusumenokishi(petto)toshitekurashitemasu"],"chinese":"S级怪兽《贝希摩斯》被误认成小猫，成为精灵女孩的骑士一起生活","labels":{"zh":"S级怪兽《贝希摩斯》被误认成小猫，成为精灵女孩的骑士一起生活"},"topics":["女骑士","旅行","精灵","转生"]}
@@ -18154,19 +18154,19 @@
 {"id":"23232","title":"Saber Marionette J Again","people":["間宮小樽","Otaru Mamiya","ライム","Lime","チェリー","Cherry","ブラッドベリー","Bloodberry","Tiger","Panther","まりん","Marine"],"reading":["またまたせいばーまりおねっとJ","matamataseibaamarionettoJ"],"site":{"zh":"又又赛博木偶J"},"topics":["人偶"]}
 {"id":"23233","title":"Saber Marionette J to X","people":["間宮小樽","Otaru Mamiya","ライム","Lime","チェリー","Cherry","ブラッドベリー","Bloodberry"],"reading":["せいばーまりおねっとJ to X","seibaamarionettoJ to X"],"site":{"zh":"赛博木偶J到X"},"topics":["人偶","打工","旅行"]}
 {"id":"23234","title":"Saber Marionette R","people":["ライム","Lime","チェリー","Cherry","ブラッドベリー","Bloodberry","ヴィレイ・ジュニア","Virey Junior"],"reading":["せいばーまりおねっとR","seibaamarionettoR"],"chinese":"机械女神R","labels":{"en":"SM Girls: Saber Marionette R"},"site":{"zh":"赛博木偶R"},"topics":["人偶"]}
-{"id":"23235","title":"Sabi-san ga Iru","reading":["さびさんがいる","sabisangairu"]}
+{"id":"23235","title":"Sabi-san ga Iru","reading":["さびさんがいる","sabisangairu"],"site":{"zh":"小锈就在身边","en":"Sabi Is Here"},"people":["日彩乃","錆沢","サビ"],"clues":["公司倒闭后在花店打工的女生发现新来的同事是自己崇拜的白脸艺人 为避免打扰偶像私生活努力在店里装作若无其事"]}
 {"id":"23236","title":"Sabikui Bisco","reading":["さびくいびすこ","sabikuibisuko"],"chinese":"食鏽末世錄","labels":{"en":"Bisco the Rust-Eater"},"site":{"zh":"锈食者碧西科"}}
 {"id":"23237","title":"Sabishigariya no Deborah","people":["関本朝代","Asayo Sekimoto","デボラ","Deborah"],"reading":["さびしがりやのでぼら","sabishigariyanodebora"],"site":{"zh":"忧郁的德博拉"},"topics":["搬家","邻居"]}
 {"id":"23238","title":"Sabishigariya no Deborah","people":["関本朝代","Asayo Sekimoto","デボラ","Deborah"],"reading":["さびしがりやのでぼら","sabishigariyanodebora"],"site":{"zh":"忧郁的德博拉"},"topics":["大学","独居","邻居"]}
 {"id":"23239","title":"Sabishii Kashi no Ki","reading":["さびしいかしのき","sabishiikashinoki"],"site":{"zh":"寂寞的橡树","en":"The Lonely Oak Tree"},"clues":["NHK大家的歌 みんなのうた 演唱 ボニージャックス 动画 間嶋龍臣 1971年8月首播"]}
-{"id":"23240","title":"Sabishii Mori no Kaibutsu-san","reading":["さびしいもりのかいぶつさん","sabishiimorinokaibutsusan"]}
+{"id":"23240","title":"Sabishii Mori no Kaibutsu-san","reading":["さびしいもりのかいぶつさん","sabishiimorinokaibutsusan"],"site":{"zh":"寂寞森林里的怪物先生","en":"Mr. Monster of the Lonely Forest"},"clues":["中山星香在一九七七年发表的全彩少女漫画 女主角与森林里的怪物题材"]}
 {"id":"23241","title":"Sabishii Yoru ni wa Soba ni Ite","reading":["さびしいよるにはそばにいて","sabishiiyorunihasobaniite"],"site":{"zh":"在寂静的夜里陪在我身边"}}
 {"id":"23243","title":"Sabishisugite Rezu Fuzoku ni Ikimashita Report","reading":["さびしすぎてれずふうぞくにいきましたれぽ","sabishisugiterezufuuzokuniikimashitarepo"],"chinese":"因为太寂寞了而叫了百合风俗小姐的"}
 {"id":"23244","title":"Sabita Yakata","reading":["さびたかん","sabitakan"],"site":{"zh":"生锈的宅邸"},"labels":{"en":"Rusty House"},"clues":["独立动画小组Group Ebisen 改编角铜博之1981年同名纸动画 赛璐珞作品"]}
 {"id":"23245","title":"Sabitsuita Ken","reading":["さびついたつるぎ","sabitsuitatsurugi"],"site":{"zh":"生锈的剑"},"topics":["女骑士","旅行"]}
 {"id":"23246","title":"Sabori nara Hokenshitsu de Douzo?","reading":["さぼりならほけんしつでどうぞ?","saborinarahokenshitsudedouzo?"],"site":{"zh":"懒散的话,请去保健室吧?"},"topics":["保健室"]}
 {"id":"23247","title":"Sabotage","reading":["さぼたーじゅ","sabotaaju"]}
-{"id":"23248","title":"Sabotage","reading":["さぼたーじゅ","sabotaaju"]}
+{"id":"23248","title":"Sabotage","reading":["さぼたーじゅ","sabotaaju"],"site":{"zh":"逃课"},"clues":["一次逃课带来了出乎意料的麻烦 夏乃あゆみ创作的二〇一〇年漫画"]}
 {"id":"23249","title":"Saboten no Himitsu","reading":["さぼてんのひみつ","sabotennohimitsu"],"chinese":"仙人掌的秘密","topics":["出版社"]}
 {"id":"23250","title":"Sabu to Ichi Torimono Hikae","people":["Ichi","佐武","Sabu"],"reading":["さぶとしとりものひかえ","sabutoshitorimonohikae"],"site":{"zh":"佐武与市捕物控"},"topics":["旅行","警察"]}
 {"id":"23251","title":"Sabu to Ichi Torimono Hikae Pilot Film","reading":["さぶとしとりものひかえ ぱいろっとふぃるむ","sabutoshitorimonohikae pairottofirumu"],"names":[["佐武与市捕物控 样片","zh","https://bgm.tv/subject/472384"]],"chinese":"佐武与市捕物控 样片","labels":{"en":"Sabu and Ichi's Detective Tales Pilot Film"},"clues":["佐武与市系列的试映动画"]}
@@ -18204,20 +18204,20 @@
 {"id":"23289","title":"Saigo no Door wo Shimero!","reading":["さいごのどあをしめろ!","saigonodoawoshimero!"],"chinese":"停驻你心门","labels":{"en":"Close the Last Door"},"site":{"zh":"关上最后一扇门!"},"topics":["酒醉"]}
 {"id":"23290","title":"Saigo no Door wo Shimero!","people":["Atsushi Nagai","Saitou Toshihisa","Kenzou Honda"],"reading":["さいごのどあをしめろ!","saigonodoawoshimero!"],"chinese":"停驻你心门","topics":["三角恋","上班族","婚礼"]}
 {"id":"23291","title":"Saigo no Kiss wa Atelier de","reading":["さいごのきすはあとりえで","saigonokisuhaatoriede"],"site":{"zh":"最后的吻在画室里"},"topics":["天使","青梅竹马"]}
-{"id":"23292","title":"Saigo no Koi wa Boku ni Shite","reading":["さいごのこいはぼくにして","saigonokoihabokunishite"],"site":{"en":"The Last Love Is Mine"}}
+{"id":"23292","title":"Saigo no Koi wa Boku ni Shite","reading":["さいごのこいはぼくにして","saigonokoihabokunishite"],"site":{"en":"Let Me Be Your Last Love","zh":"让最后的恋人是我"},"clues":["茉白いくま在 drap 二〇二六年五月号首次登场的男性恋爱漫画 首话为中间彩页"]}
 {"id":"23293","title":"Saigo no Kuushuu: Kumagaya","reading":["さいごのくうしゅう くまがや","saigonokuushuu kumagaya"],"site":{"zh":"最后一次空袭 熊屋","en":"Last Air Raid Kumagaya"},"topics":["旅行","电车"]}
 {"id":"23294","title":"Saigo no Seifuku","reading":["さいごのせいふく","saigonoseifuku"],"chinese":"最后的制服","labels":{"zh":"最后的制服"},"topics":["寄宿"]}
 {"id":"23295","title":"Saigo no Seihonnou to Suibakusen","reading":["さいごのせいほんのうとすいばくせん","saigonoseihonnoutosuibakusen"],"site":{"zh":"最后的性本能与水爆战"},"topics":["巫女","魔女"]}
 {"id":"23296","title":"Saigo no Shouzou","reading":["さいごのしょうぞう","saigonoshouzou"],"chinese":"最后的肖像","topics":["女上司"]}
 {"id":"23297","title":"Saihate no Kimi e","reading":["さいはてのくんへ","saihatenokunhe"],"chinese":"給最愛的你","topics":["重逢"]}
-{"id":"23298","title":"Saihate no Machi wa Akaneiro","reading":["さいはてのまちはあかねいろ","saihatenomachihaakaneiro"],"site":{"zh":"最尽头的街是茜色"}}
+{"id":"23298","title":"Saihate no Machi wa Akaneiro","reading":["さいはてのまちはあかねいろ","saihatenomachihaakaneiro"],"site":{"zh":"尽头的小镇染成茜色","en":"The Town at the World's End Is Crimson"},"clues":["华泽宽治在二〇一九年第129届 COMITIA 发行的原创同人漫画"]}
 {"id":"23299","title":"Saihate no Paladin: Tetsusabi no Yama no Ou","reading":["さいはてのぱらでぃん てつさびのやまのおう","saihatenoparadin tetsusabinoyamanoou"],"chinese":"世界尽头的圣骑士 铁锈之山的君王","site":{"zh":"最尽头的圣骑士 铁锈山的王"}}
 {"id":"23300","title":"Saihate no Tou, Iya Hate no Shoujotachi","reading":["さいはてのとう、いやはてのしょうじょたち","saihatenotou,iyahatenoshoujotachi"],"site":{"zh":"终焉的塔、无尽的少女们","en":"The Tower at the End, the Girls Beyond the End"}}
 {"id":"23301","title":"Saihime Ibun","reading":["さいひめいぶん","saihimeibun"],"site":{"zh":"斋姬异闻"}}
 {"id":"23302","title":"Saijaku na Boku wa \"Kabenuke Bug\" de Nariagaru: Kabe wo Surinuketara Shokai Clear Houshuu wo Mugen Kaishuu Dekimashita!","people":["アンリ・クーリト","Henry Cleet","エレレート","Erereto"],"site":{"zh":"最弱的我靠墙穿漏洞逆袭 ~穿墙后可无限获取首次通关奖励~"}}
 {"id":"23303","title":"Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.","reading":["さいじゃくていまーはごみひろいのたびをはじめました。","saijakuteimaahagomihiroinotabiwohajimemashita."],"chinese":"最弱的驯养师开启的捡垃圾的旅途.","labels":{"zh":"最弱的驯养师开启的捡垃圾的旅途."},"topics":["旅行"]}
 {"id":"23304","title":"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita","reading":["さいじょのおせわ たかねのはなだらけなめいもんこうで、がくいんいちのおじょうさま(せいかつのうりょくかいむ)をいんながらおせわすることになりました","saijonoosewa takanenohanadarakenameimonkoude,gakuinichinoojousama(seikatsunouryokukaimu)woinnagaraosewasurukotoninarimashita"],"chinese":"才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐","labels":{"zh":"才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐"}}
-{"id":"23305","title":"Saijoukai de Dakishimete","reading":["さいじょうかいでだきしめて","saijoukaidedakishimete"],"site":{"zh":"在最高层拥抱着"}}
+{"id":"23305","title":"Saijoukai de Dakishimete","reading":["さいじょうかいでだきしめて","saijoukaidedakishimete"],"site":{"zh":"在顶楼抱紧我"},"clues":["吉野真里的早期读切 电子版收入禁断爱情作品集 与单行本笼中鸟收录版本对应"]}
 {"id":"23306","title":"saikai","people":["花譜","KAF","理芽","RIM","春猿火","HARUSARUHI","ヰ世界情緒","ISEKAIJOUCHO","幸祜","KOKO"],"reading":["さいかい","saikai"],"chinese":"#再会 #VWP","topics":["重逢","魔女"]}
 {"id":"23307","title":"Saikai","reading":["さいかい/ はるまきごはん","saikai/ harumakigohan"],"chinese":"再会","labels":{"ja":"再会/ はるまきごはん"},"topics":["重逢"]}
 {"id":"23308","title":"Saikai","reading":["さいかい","saikai"],"chinese":"再会","topics":["网恋"]}
@@ -18225,7 +18225,7 @@
 {"id":"23310","title":"Saikai wa Amakoi ni Hajimari","reading":["さいかいはかんこいのはじまり","saikaihakankoinohajimari"],"site":{"zh":"再见是甜恋的开始"},"topics":["重逢"]}
 {"id":"23311","title":"Saikai wa Fukushuu no Hajimari","reading":["さいかいはふくしゅうのはじまり","saikaihafukushuunohajimari"],"site":{"zh":"再见是复仇的开始"},"topics":["未婚妻","重逢"]}
 {"id":"23312","title":"Saikai wa Nikushimi ni Michite","reading":["さいかいはにくしみにみちて","saikaihanikushiminimichite"],"site":{"zh":"满是憎恨的告别"},"topics":["设计师","重逢"]}
-{"id":"23313","title":"Saikai wa Sakura no Ki no Shita de","reading":["さいかいはさくらのきのしたで","saikaihasakuranokinoshitade"],"site":{"zh":"再见在樱树下","en":"Meeting Under the Cherry Tree"}}
+{"id":"23313","title":"Saikai wa Sakura no Ki no Shita de","reading":["さいかいはさくらのきのしたで","saikaihasakuranokinoshitade"],"site":{"zh":"樱树下重逢","en":"Reunion Beneath the Cherry Tree"},"clues":["仁志田メガネ在二〇二六年发表的樱树下重逢题材漫画 载于 COMIC 刺激的 SQUIRT 第六十九卷"]}
 {"id":"23314","title":"Saiki Kusuo no Ψ-nan","people":["斉木楠雄","Kusuo Saiki","燃堂力","Riki Nendou","照橋心美","Kokomi Teruhashi","鳥束零太","Reita Toritsuka","海藤瞬","Shun Kaidou"],"reading":["さいきくすのきおすのΨなん","saikikusunokiosunoPsinan"],"chinese":"齐木楠雄的灾难","topics":["读心","超能力"]}
 {"id":"23315","title":"Saiki Kusuo no Ψ-nan: Kanketsu-hen","people":["斉木楠雄","Kusuo Saiki"],"reading":["さいきくすのきおすのΨなん かんけつへん","saikikusunokiosunoPsinan kanketsuhen"],"chinese":"齊木楠雄的災難 完結篇","site":{"zh":"齐木楠雄的Ψ难 完结篇"},"topics":["校园","超能力"]}
 {"id":"23316","title":"Saikin Kono Sekai wa Watashi dake no Mono ni Narimashita......","reading":["さいきんこのせかいはわたしだけのものになりました......","saikinkonosekaihawatashidakenomononinarimashita......"],"chinese":"最近这个世界是只属于我的东西了......","topics":["旅行","末日"]}
@@ -18246,7 +18246,7 @@
 {"id":"23331","title":"Saikyou Koibana","reading":["さいきょうこいばな","saikyoukoibana"],"topics":["女校","婚礼"]}
 {"id":"23332","title":"Saikyou Mahoushi no Inton Keikaku","people":["アルス・レーギン","Alus Reigin","テスフィア・フェーヴェル","Tesfia Fable","ロキ・レーベヘル","Loki Leevahl"],"reading":["さいきょうまほうしのいんとんけいかく","saikyoumahoushinointonkeikaku"],"site":{"zh":"最强魔法师的隐遁计划"},"labels":{"en":"The Greatest Magicmaster's Retirement Plan"},"topics":["军人"]}
 {"id":"23333","title":"Saikyou Majutsushi no Dekiai Saijo: Moto Partner to Fukuen Shitara, Nidoto Hanashite Moraenaku Narimashita","reading":["さいきょうまじゅつしのできあいさいじょ ~もとぱーとなーとふくえんしたら、にどとはなしてもらえなくなりました~","saikyoumajutsushinodekiaisaijo ~motopaatonaatofukuenshitara,nidotohanashitemoraenakunarimashita~"],"site":{"en":"The Strongest Magician's Favourite Genius ~After Reuniting with My Former Partner, I Can't Be Separated Again~","zh":"最强魔术师的溺爱才女 ~和原搭档复婚后,再也没被分开过~"},"topics":["婚礼","未婚妻","重逢"]}
-{"id":"23334","title":"Saikyou no Akujo na node, Douzo Okamainaku Anthology","reading":["さいきょうのあくじょなので、どうぞおかまいなくあんそろじー","saikyounoakujonanode,douzookamainakuansorojii"],"site":{"zh":"最可怕的恶女,请随意阅读合集"}}
+{"id":"23334","title":"Saikyou no Akujo na node, Douzo Okamainaku Anthology","reading":["さいきょうのあくじょなので、どうぞおかまいなくあんそろじー","saikyounoakujonanode,douzookamainakuansorojii"],"site":{"zh":"我是最可怕的恶女 请别管我 漫画选集"},"clues":["六位作者各绘一个恶女读切 主角把最可怕的恶女当作最高赞美 封面绘者久贺风娜"]}
 {"id":"23335","title":"Saikyou no Kensei to Kenja no Moto ni Tensei Shita Ore wa Mujikaku Musou Suru","reading":["さいきょうのけんせいとけんじゃのもとにてんしょうしたおれはむじかくむそうする","saikyounokenseitokenjanomotonitenshoushitaorehamujikakumusousuru"],"site":{"zh":"最强剑圣与贤者之下转生的我无自觉无双"},"topics":["转生"]}
 {"id":"23337","title":"Saikyou no Love♡Magic","reading":["さいきょうのLOVE MAGIC","saikyounoLOVE MAGIC"],"site":{"zh":"最强的LOVE MAGIC"}}
 {"id":"23338","title":"Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?","reading":["さいきょうのおうさま、にどめのじんせいは なにをする?","saikyounoousama,nidomenojinseiha naniwosuru?"],"chinese":"最强的王者，在第二次的人生能做什么？","labels":{"zh":"最强的王者，在第二次的人生能做什么？"},"topics":["公主","精灵","重逢"]}
@@ -18264,12 +18264,12 @@
 {"id":"23350","title":"Sailor Senshi Venus♡Five","reading":["せーらーせんし ゔぃーなす♡ふぁいぶ","seeraasenshi viinasu♡faibu"],"site":{"zh":"sailor战士 维纳斯♡五"},"topics":["女校"]}
 {"id":"23351","title":"Sailor Victory","people":["新井聖美","Kiyomi Arai","中本静","Shizuka Nakamoto","高城麗子","Reiko Takagi","志村まみ","Mami Shimura","加藤美夏","Mika Kato","Android Mami"],"reading":["せいらゔぃくとりー","seiravikutorii"],"chinese":"聖羅 VICTORY","topics":["女高中生","机器人","机甲","校园","重逢"]}
 {"id":"23352","title":"Saimin Gakuen","reading":["さいみんがくえん","saimingakuen"],"chinese":"催眠学園","site":{"zh":"催眠学园"},"topics":["教师"]}
-{"id":"23353","title":"Saimin Gokko","reading":["さいみんごっこ","saimingokko"],"site":{"zh":"催眠游戏"}}
+{"id":"23353","title":"Saimin Gokko","reading":["さいみんごっこ","saimingokko"],"site":{"zh":"催眠游戏"},"clues":["スピリタス太郎的催眠题材成人漫画短篇 首发于 COMIC Anthurium 二〇一七年九月号"]}
 {"id":"23354","title":"Saimin Massage no Iinari ♪ Chikubi mo Cli mo Sukikatte Sarechau Jimiko-chan","reading":["さいみんまっさーじのいいなり♪ちくびもくりもぼうこうもすきかってされちゃうじみこちゃん","saiminmassaajinoiinari♪chikubimokurimoboukoumosukikattesarechaujimikochan"]}
 {"id":"23355","title":"Saimin Ryoujoku Gakuen","reading":["さいみんりょうじょくがくえん","saiminryoujokugakuen"],"chinese":"催眠凌辱学園","site":{"zh":"催眠凌辱学园"}}
 {"id":"23356","title":"Saimin☆Gakuen","reading":["さいみん☆がくえん","saimin☆gakuen"],"chinese":"催眠☆学園","site":{"en":"Hypnosis☆Academy","zh":"催眠☆学园"}}
 {"id":"23357","title":"Saint ♥ Dragon Girl","reading":["ひじり♥どらごんがーる","hijiri♥doragongaaru"],"chinese":"聖龍小公主"}
-{"id":"23358","title":"Saint Alice Teikoku","reading":["ひじりありすていこく","hijiriarisuteikoku"],"site":{"zh":"圣艾莉丝帝国"}}
+{"id":"23358","title":"Saint Alice Teikoku","reading":["ひじりありすていこく","hijiriarisuteikoku"],"site":{"zh":"圣爱丽丝帝国"},"people":["Tomoko","Himiko"],"clues":["父母要在德国工作三年 女孩搬到叔叔家后进入圣爱丽丝高中 校规古怪 被称为贵族的优秀学生享有特权"]}
 {"id":"23359","title":"Saint Beast: Ikusen no Hiru to Yoru-hen","people":["白虎のガイ","Byakko no Gai","朱雀のレイ","Suzaku no Rey","青龍のゴウ","Seiryuu no Gou","玄武のシン","Genbu no Shin","麒麟のユダ","Kirin no Judas","堕天使ルシファー","Datenshi Lucifer"],"reading":["せいんと・びーすと~いくせんのひるとよる へん~","seinto・biisuto~ikusennohirutoyoru hen~"],"chinese":"四圣兽-几千个昼夜"}
 {"id":"23360","title":"Saint Beast: Kouin Jojishi Tenshi Tan","people":["白虎のガイ","Byakko no Gai","朱雀のレイ","Suzaku no Rey","青龍のゴウ","Seiryuu no Gou","玄武のシン","Genbu no Shin","麒麟のユダ","Kirin no Judas","鳳凰のルカ","Houou no Luca","大神ゼウス","Ookami Zeus"],"reading":["せいんと・びーすと~こういんじょじしてんしたん~","seinto・biisuto~kouinjojishitenshitan~"],"chinese":"Saint Beast ~光陰叙事詩天使譚~"}
 {"id":"23361","title":"Saint Beast: Seijuu Kourin-hen","people":["白虎のガイ","Byakko no Gai","朱雀のレイ","Suzaku no Rey","青龍のゴウ","Seiryuu no Gou","玄武のシン","Genbu no Shin","麒麟のユダ","Kirin no Judas","鳳凰のルカ","Houou no Luca"],"reading":["せいんと・びーすと~せいじゅうこうりんへん~","seinto・biisuto~seijuukourinhen~"],"chinese":"Saint Beast 四聖獣 ~聖獣降臨編~","site":{"zh":"圣兽降临篇","en":"Saint Beast ~Holy Beast Descends Edition~"}}
@@ -18308,7 +18308,7 @@
 {"id":"23394","title":"Saishuu Heiki Kanojo","reading":["さいしゅうへいきかのじょ","saishuuheikikanojo"],"chinese":"最终兵器彼女","site":{"zh":"最终兵器她"},"topics":["战争","日记"]}
 {"id":"23395","title":"Saishuu Heiki Kanojo","reading":["さいしゅうへいきかのじょ","saishuuheikikanojo"],"chinese":"最终兵器少女"}
 {"id":"23396","title":"Saishuu Heiki Kanojo: Another Love Song","reading":["さいしゅうへいきかのじょAnother Love Song","saishuuheikikanojoAnother Love Song"],"chinese":"最終兵器彼女 Another Love Song"}
-{"id":"23397","title":"Saishuu Kessen de Hajimete Otagai no Sugao Mite Hore Chatta Yuusha to Maou","reading":["さいしゅうけっせんではじめておたがいのすがおみてほれちゃったゆうしゃとまおう","saishuukessendehajimeteotagainosugaomitehorechattayuushatomaou"],"site":{"zh":"在最终决战中第一次看到对方真容便一见钟情的勇者与魔王"}}
+{"id":"23397","title":"Saishuu Kessen de Hajimete Otagai no Sugao Mite Hore Chatta Yuusha to Maou","reading":["さいしゅうけっせんではじめておたがいのすがおみてほれちゃったゆうしゃとまおう","saishuukessendehajimeteotagainosugaomitehorechattayuushatomaou"],"site":{"zh":"在最终决战中第一次看到对方真容便一见钟情的勇者与魔王","en":"The Hero and the Demon Queen Fall in Love at First Sight in the Final Battle"},"clues":["南北在二〇二三年创作的奇幻百合漫画 勇者与魔王直到最终决战才看清彼此真容并一见钟情"]}
 {"id":"23398","title":"Saishuu Shiken Kujira","people":["Haruka Yumesaki","Mutsumi Kuonji","Kurumi Haibara"],"reading":["さいしゅうしけんくじら","saishuushikenkujira"],"chinese":"最终试验鲸鱼","site":{"en":"Final Exam Whale","zh":"最终考试鲸鱼"}}
 {"id":"23399","title":"Saishuu Shiken Kujira Progressive","people":["Mutsumi Kuonji","Sae Nagumo"],"reading":["さいしゅうしけんくじら Progressive","saishuushikenkujira Progressive"],"site":{"zh":"最终考试巨鲸 Progressive"},"topics":["重逢"]}
 {"id":"23400","title":"Saitama Bousou Saizensen Flag! Shinimonogurui no Seishun!!","people":["ノボル","Noboru","ハルオ","Haruo","アキラ","Akira"],"reading":["さいたまぼうそうさいぜんせん ふらっぐ! しにものぐるいのせいしゅん!!","saitamabousousaizensen furaggu! shinimonoguruinoseishun!!"],"site":{"zh":"埼玉暴走最前线 标志!死里求生的青春!!"}}
@@ -18334,7 +18334,7 @@
 {"id":"23420","title":"Saiyuuki RELOAD: burial","people":["玄奘三蔵","Sanzou Genjou","孫悟空","Goku Son","豬八戒","Hakkai Cho","沙悟浄","Gojou Sha","你健一","Ni Jianyi"],"reading":["さいゆうきRELOAD -burial-","saiyuukiRELOAD -burial-"],"chinese":"最遊記 RELOAD - burial -","site":{"zh":"最游记RELOAD -burial-"},"topics":["旅行"]}
 {"id":"23421","title":"Saiyuuki: Son Gokuu Monogatari","reading":["さいゆうきそんごくうものがたり","saiyuukisongokuumonogatari"],"chinese":"切紙細工 西遊記 孫悟空物語","site":{"zh":"西游记孙悟空物语"},"topics":["师徒"]}
 {"id":"23422","title":"Saiyuukiden Daienou","reading":["さいゆうきでん・おおざるおう","saiyuukiden・oozaruou"],"site":{"zh":"西游奇传·大猿王"},"topics":["修女","恶魔","旅行"]}
-{"id":"23423","title":"Saizensen","reading":["さいぜんせん","saizensen"],"chinese":"最前線","site":{"zh":"最前线"}}
+{"id":"23423","title":"Saizensen","reading":["さいぜんせん","saizensen"],"chinese":"最前線","site":{"zh":"最前线","en":"The Front Line"},"clues":["大森康由创作的一九五八年动作剧情漫画 以前线为题"]}
 {"id":"23424","title":"Sajangnimege Byeoljeom Jwodo Doenayo?","site":{"zh":"可以给老板评星吗?"},"topics":["女上司","甜点","网络主播"]}
 {"id":"23425","title":"Saji-chan no Yami Nikki","reading":["さじちゃんのやみにっき","sajichannoyaminikki"],"chinese":"沙慈的病娇日记"}
 {"id":"23426","title":"Saka no Me","reading":["sakanome"],"labels":{"en":"Follow The Hill"},"topics":["大学"]}
@@ -18355,7 +18355,7 @@
 {"id":"23441","title":"Saki","reading":["さき -Saki-","saki -Saki-"],"chinese":"天才麻将少女","topics":["女仆"]}
 {"id":"23442","title":"Saki ni Ochita no wa","reading":["さきにおちたのは","sakiniochitanoha"],"chinese":"先沦陷的是","topics":["女高中生","打工","校园"]}
 {"id":"23443","title":"Saki Picture Drama","reading":["さき-Saki- ぴくちゃーどらま","saki-Saki- pikuchaadorama"]}
-{"id":"23444","title":"Saki-chan wa Gaman no Genkai!: Bangai-hen","reading":["さきちゃんはがまんのげんかいっ! ばんがいへん","sakichanhagamannogenkaitsu! bangaihen"]}
+{"id":"23444","title":"Saki-chan wa Gaman no Genkai!: Bangai-hen","reading":["さきちゃんはがまんのげんかいっ! ばんがいへん","sakichanhagamannogenkaitsu! bangaihen"],"site":{"zh":"小咲已经忍到极限了 番外篇"},"clues":["シもん的小咲系列番外漫画 载于 Comic Bavel 二〇二五年十月号"]}
 {"id":"23445","title":"Saki: Achiga-hen - episode of side-A","reading":["さき-Saki-あちがへん episode of side-A","saki-Saki-achigahen episode of side-A"],"chinese":"天才麻将少女 阿知贺篇"}
 {"id":"23446","title":"Saki: Achiga-hen - episode of side-A","reading":["さき-Saki- あちがへん episode of side-A","saki-Saki- achigahen episode of side-A"],"chinese":"咲-Saki- 阿知贺篇 episode of side-A"}
 {"id":"23447","title":"Saki: Achiga-hen - episode of side-A Specials","reading":["さき-Saki-あちがへん episode of side-A すぺしゃるえぴそーど 13はなし~16はなし","saki-Saki-achigahen episode of side-A supesharuepisoodo 13hanashi~16hanashi"],"chinese":"咲-Saki-阿知賀編 episode of side-A (2012)","site":{"zh":"咲-Saki-阿知贺篇 episode of side-A 特别篇 13话~16话"}}
@@ -18374,10 +18374,10 @@
 {"id":"23460","title":"Saku-chan to Nozomi-kun","reading":["sakuchantonozomikun"]}
 {"id":"23462","title":"Sakuma Junsa to Hanaoka Junsa wa Tsukiai Hajimeta","reading":["さくまじゅんさとはなおかじゅんさはつきあいはじめた","sakumajunsatohanaokajunsahatsukiaihajimeta"],"site":{"zh":"佐久间巡查与花冈巡查开始相识了"},"topics":["出版社","电车"]}
 {"id":"23463","title":"Sakuma to Watashi","reading":["さくまとわたし","sakumatowatashi"],"site":{"zh":"佐久间和我"}}
-{"id":"23464","title":"Sakura","reading":["sakura"]}
+{"id":"23464","title":"Sakura","reading":["sakura"],"site":{"zh":"樱花","en":"Cherry Blossoms"},"clues":["宫越和草在二〇〇九年创作的百合短篇 女性主角 单话漫画 樱花题名"]}
 {"id":"23466","title":"Sakura Buntsuu","reading":["さくらぶんつう","sakurabuntsuu"],"site":{"zh":"樱文通"},"topics":["公主","勇者"]}
 {"id":"23467","title":"Sakura Gari","reading":["さくらがりり","sakuragariri"],"romanized":"Sakuragari","chinese":"樱狩","topics":["编辑"]}
-{"id":"23468","title":"Sakura Hira Hira","reading":["さくらひらひら","sakurahirahira"]}
+{"id":"23468","title":"Sakura Hira Hira","reading":["さくらひらひら","sakurahirahira"],"site":{"zh":"樱花飘飘","en":"Fluttering Cherry Blossoms"},"people":["Kaoru","Kentarou"],"clues":["两人小时候共同目睹樱树开花的奇迹 男孩因不幸的家庭生活留下创伤 青梅竹马和赏樱的回忆能否帮助他走出阴影"]}
 {"id":"23469","title":"Sakura Irony","reading":["さくらあいろにい","sakuraaironii"],"romanized":"Suki nanda Baka Yarou","chinese":"櫻花訴心願","topics":["告白","女高中生","搬家","校园","梦境","邻居","重逢"]}
 {"id":"23470","title":"Sakura Kimi Watashi","reading":["さくらきみわたし","sakurakimiwatashi"],"site":{"zh":"樱花 你和我","en":"Cherry Blossoms, You and Me"},"clues":["tuki.演唱 Riri Yamashita执导并绘制动画"]}
 {"id":"23471","title":"Sakura Namiki","reading":["さくらなみき","sakuranamiki"],"site":{"zh":"樱并木"},"topics":["乒乓球","女校"]}
@@ -18418,9 +18418,9 @@
 {"id":"23506","title":"Sakuran BOY DT","reading":["sakuranBOY DT"],"site":{"zh":"樱花BOY DT"},"topics":["校园"]}
 {"id":"23507","title":"Sakuranbo Club","reading":["さくらんぼくらぶ","sakuranbokurabu"],"topics":["公主","甜点"]}
 {"id":"23508","title":"Sakuranbo Diary","reading":["さくらんぼだいありー","sakuranbodaiarii"],"topics":["双胞胎"]}
-{"id":"23509","title":"Sakuranbo Hakusho","reading":["さくらんぼはくしょ","sakuranbohakusho"],"site":{"zh":"樱花白皮书"}}
+{"id":"23509","title":"Sakuranbo Hakusho","reading":["さくらんぼはくしょ","sakuranbohakusho"],"site":{"zh":"樱桃白皮书"},"clues":["同名漫画前三话和樱桃猎人两话一同收录的选集 另含秘密时间等短篇"]}
 {"id":"23510","title":"Sakuranbo Message","people":["さくらみこ","Miko Sakura"],"reading":["さくらんぼめっせーじ","sakuranbomesseeji"],"site":{"zh":"樱桃消息"}}
-{"id":"23511","title":"Sakuranbo Yuugi","reading":["おうとうゆうぎ","outouyuugi"],"site":{"zh":"樱桃游戏"}}
+{"id":"23511","title":"Sakuranbo Yuugi","reading":["おうとうゆうぎ","outouyuugi"],"site":{"zh":"樱桃游戏"},"clues":["东冬创作的二〇〇五年成人向百合漫画 带有双性设定"]}
 {"id":"23512","title":"Sakuratetsu Taiwahen","people":["Alice","Furato Idei","Kusan Sakura","Teppei Sakura","Tetsu Sakura"],"reading":["さくらてつたいわへん","sakuratetsutaiwahen"],"romanized":"Sakura Tetsu Chronicles","site":{"zh":"樱哲对话篇"},"topics":["太空","校园","海盗"]}
 {"id":"23513","title":"Sakuretsu! Amabie-hime.","people":["あまびえ姫","Amabie-hime"],"reading":["さくれつ!あまびえひめ。","sakuretsu!amabiehime."],"site":{"en":"Blowout! Amabie Princess.","zh":"炸裂!阿玛比埃姬"}}
 {"id":"23514","title":"Sakuretsu! Amabie-hime. Season2","people":["あまびえ姫","Amabie-hime"],"reading":["さくれつ!あまびえひめ。Season2","sakuretsu!amabiehime.Season2"],"site":{"zh":"炸裂!啊马比耶姬。Season2","en":"Blowout! Amabie Princess. Season 2"}}
@@ -18446,7 +18446,7 @@
 {"id":"23534","title":"Samayou Midara na Lunatics","reading":["ほうこううみだらなるなてぃくす","houkouumidaranarunateikusu"],"topics":["公主","诅咒"]}
 {"id":"23535","title":"Samayou Raimei","reading":["ほうこううらいめい","houkouuraimei"]}
 {"id":"23536","title":"Samcheonui Bam","chinese":"三千夜"}
-{"id":"23537","title":"Sameda Koban no Karei naru Seikatsu","reading":["さめだこばんのかれいなるせいかつ","samedakobannokareinaruseikatsu"],"romanized":"Sameda Koban no Kareinaru Seikatsu","site":{"zh":"萨梅达小判的华丽生活"}}
+{"id":"23537","title":"Sameda Koban no Karei naru Seikatsu","reading":["さめだこばんのかれいなるせいかつ","samedakobannokareinaruseikatsu"],"romanized":"Sameda Koban no Kareinaru Seikatsu","site":{"zh":"鲛田小判的华丽生活","en":"The Glamorous Life of Koban Sameda"},"people":["さめだ小判"],"clues":["以创作成人漫画为业的作者藏着不为人知的真实身份 她其实是十四岁的初中生 围绕漫画创作展开的故事"]}
 {"id":"23539","title":"Sami-neun Jaesaenghanda","reading":["びんぼうしょうじょはさいせいする","binboushoujohasaiseisuru"],"chinese":"吴杉伊的重启人生","topics":["独居","邻居"]}
 {"id":"23540","title":"Samishii Anata","reading":["samishiianata"],"site":{"zh":"寂寞的你","en":"Lonely You"},"clues":["X Anime合作计划第一弹 每集讲一个令人背脊发凉的恐怖故事"]}
 {"id":"23541","title":"Samishii Hito","reading":["samishiihito"],"site":{"zh":"寂寞的人"},"clues":["RIM演唱 Izumi Tanaka执导"]}
@@ -18486,7 +18486,7 @@
 {"id":"23576","title":"SANDA","site":{"ja":"サンダ"}}
 {"id":"23577","title":"Sandman no Negoto","reading":["さんどまんのねご","sandomannonego"],"site":{"zh":"沙姆曼的睡前故事","en":"Sandman's Lullaby"},"topics":["恶魔"]}
 {"id":"23578","title":"Sandwich","site":{"ja":"サンドイッチ"}}
-{"id":"23579","title":"Sandy!","reading":["さんでぃ!","sandi!"],"site":{"zh":"桑迪!"}}
+{"id":"23579","title":"Sandy!","reading":["さんでぃ!","sandi!"],"site":{"zh":"桑迪!"},"names":[["Sandy!","en","https://anilist.co/manga/213671"]],"people":["サンディ"],"clues":["高三女生喜欢唱歌跳舞 受钢琴家母亲影响也弹琴打网球 被邀请担任全美摄影比赛的模特时 还没想好将来的方向"]}
 {"id":"23580","title":"Sanetou-san ga Suki","reading":["さねとうさんがすき","sanetousangasuki"],"site":{"zh":"我喜欢实藤先生"}}
 {"id":"23581","title":"Sangeki","people":["紅葉","Momiji","笹埜美駒","Mikoma Sasano","葡萄原大騎","Taiki Ebihara","露鹿","茉柚","マキタ","数馬","桔兵","美駒の母","美駒の父","笙子","大騎の元妻"],"reading":["やまげき","yamageki"],"chinese":"山劇","topics":["初恋","巫女","校园","青梅竹马"]}
 {"id":"23582","title":"Sangen Tonari no Tooi Hito","names":[["隔邻三间房的恋人","zh","https://bgm.tv/subject/2797"]],"people":["岸本光也","Mitsuya Kishimoto"],"reading":["3けんとなりのとおいにん","3kentonarinotooinin"],"romanized":"3 ken Tonari no Tooi Hito","chinese":"隔邻三间房的恋人","topics":["公寓","初中","初恋","挚友","邻居","重逢","青梅竹马"]}
@@ -18500,7 +18500,7 @@
 {"id":"23590","title":"Sankakkei no Kowashikata","reading":["さんかくけいのこわしほう","sankakukeinokowashihou"],"chinese":"三角形的破坏方式"}
 {"id":"23591","title":"Sankaku Mado no Sotogawa wa Yoru","reading":["さんかくまどのそとがわはよる","sankakumadonosotogawahayoru"],"chinese":"三角窗外是黑夜","topics":["幽灵"]}
 {"id":"23592","title":"Sankou to Tako: Hyakumanryou Chinsoudou","reading":["さんこうとたこ~ひゃくまんりょうちんそうどう~","sankoutotako~hyakumanryouchinsoudou~"],"site":{"zh":"三公与章鱼 百万两大骚动"},"labels":{"en":"Sanko and the Octopus"},"clues":["1933年日本动画短片 百万两与章鱼题材"]}
-{"id":"23593","title":"Sanmanen de wa Kaemasen","reading":["sanman'endehakaemasen"]}
+{"id":"23593","title":"Sanmanen de wa Kaemasen","reading":["sanman'endehakaemasen"],"site":{"zh":"三万日元买不到"},"people":["水谷紗瑛子","高橋みちか"],"clues":["听说只要付钱就能和那位女生约会 一名女高中生找上她 两人约好周末见面 天野しゅにんた的百合短篇"]}
 {"id":"23594","title":"Sannenzaka","reading":["さんねんさか","sannensaka"]}
 {"id":"23595","title":"Sanpou Shoujo","people":["千葉あき","Aki Chiba"],"reading":["さんぽうしょうじょ","sanpoushoujo"],"chinese":"算法少女","labels":{"en":"Arithmetic Girl"},"topics":["公主"]}
 {"id":"23596","title":"Sanrio Anime Sekai Gekijou","people":["キティ・ホワイト","Kitty White","マイメロディ","My Melody","はすの上けろっぴ","Keroppi Hasunoue","バッドばつ丸","Badtz Maru","ダニエル・スター","Daniel Starr","ポムポムプリン","Pompompurin"],"reading":["さんりお・あにめせかいめいさくげきじょう","sanrio・animesekaimeisakugekijou"],"site":{"zh":"三丽鸥·动画世界名作剧场"},"topics":["公主"]}
@@ -18517,7 +18517,7 @@
 {"id":"23607","title":"Sapphire: Ribbon no Kishi","people":["サファイア","Sapphire"],"reading":["さふぁいあ りぼんのきし","safaia ribonnokishi"],"site":{"zh":"萨菲亚丝 丝带骑士"},"topics":["人鱼","学园祭","校园"]}
 {"id":"23608","title":"Sapuri","names":[["恋爱补给品","zh","https://bgm.tv/subject/181562"]],"people":["藤井ミナミ","Minami Fujii"],"reading":["さぷり","sapuri"],"chinese":"戀愛維他命","topics":["上班族","打工","摄影"]}
 {"id":"23609","title":"Saraba Janiss","reading":["さらばじゃにす","sarabajanisu"],"site":{"zh":"再见杰尼斯"},"topics":["信件","同居","寄宿","旅行"]}
-{"id":"23610","title":"Saraba Taiyou","reading":["さらばたいよう","sarabataiyou"],"site":{"zh":"再见太阳","en":"Farewell Sun"}}
+{"id":"23610","title":"Saraba Taiyou","reading":["さらばたいよう","sarabataiyou"],"site":{"zh":"永别了太阳","en":"Farewell Sun"},"clues":["瀬澤ノブコ获得第八十九届新人漫画大奖青年部门大奖的读切 二〇二二年作品"]}
 {"id":"23611","title":"Saraba Tomo yo","reading":["さらばともよ","sarabatomoyo"],"site":{"zh":"再见,朋友"}}
 {"id":"23612","title":"Saraba Uchuu Senkan Yamato: Ai no Senshitachi","reading":["さらばうちゅうせんかんやまと あいのせんしたち","sarabauchuusenkanyamato ainosenshitachi"],"chinese":"再见宇宙战舰大和号 爱的战士们","labels":{"zh":"再见宇宙战舰大和号 爱的战士们"},"topics":["古代","太空"]}
 {"id":"23613","title":"Saraba, Yoki Hi","people":["広瀬晃","Akira Hirose","広瀬桂一","Keiichi Hirose"],"reading":["さらば、かきにち","saraba,kakinichi"],"chinese":"再会了,美好时光","topics":["公寓"]}
@@ -18538,7 +18538,7 @@
 {"id":"23628","title":"Sarangiya","reading":["こいだよ","koidayo"],"chinese":"蜜桃小情人"}
 {"id":"23629","title":"Sarangui Café-ro Nolleooseyo","site":{"zh":"来爱的咖啡馆玩吧","ja":"愛のカフェへお出かけください"},"topics":["咖啡馆"]}
 {"id":"23631","title":"Sarasouju","reading":["さらそうじゅ","sarasouju"],"topics":["双胞胎","女校"]}
-{"id":"23632","title":"Sarasouju no Hana no Iro","reading":["さらそうじゅのはなのいろ","sarasoujunohananoiro"]}
+{"id":"23632","title":"Sarasouju no Hana no Iro","reading":["さらそうじゅのはなのいろ","sarasoujunohananoiro"],"site":{"zh":"沙罗双树的花色","en":"The Color of the Sal Tree Blossoms"},"clues":["白玉もち的校园百合漫画 收录于めしべとめしべ 正篇共三话 单行本增加第二点五话"]}
 {"id":"23633","title":"Saratte Watashi no Knight","reading":["さらってわたしのないと","sarattewatashinonaito"],"chinese":"春之物语"}
 {"id":"23634","title":"Sarazanmai","reading":["sarazanmai"],"chinese":"皿三昧","topics":["警察"]}
 {"id":"23635","title":"Sarazanmai","people":["矢逆一稀","Kazuki Yasaka","陣内燕太","Enta Jinnai","久慈悠","Tooi Kuji"],"reading":["sarazanmai"],"topics":["丧尸","初中","小说家"]}
@@ -18547,7 +18547,7 @@
 {"id":"23638","title":"Saredo, Futari wa Kusare Koi","reading":["されど、ふたりはくされこい","saredo,futarihakusarekoi"],"topics":["女高中生"]}
 {"id":"23639","title":"Sareki Oukoku","people":["Kirameki"],"reading":["されきおうこく","sarekioukoku"],"chinese":"砂礫王国","topics":["巫女"]}
 {"id":"23640","title":"Sareo no Usaki-senpai wo Amayakashitai!!","reading":["されおっとのうさぎさきせんぱいをあまやかしたいっ!!","sareottonousagisakisenpaiwoamayakashitaitsu!!"],"chinese":"好想好好疼愛被戴綠帽的兔咲學長!!","topics":["大学","学姐","小狗","离婚"]}
-{"id":"23641","title":"Saretai Houdai","reading":["されたいほうだい","saretaihoudai"]}
+{"id":"23641","title":"Saretai Houdai","reading":["されたいほうだい","saretaihoudai"],"site":{"zh":"任你摆布"},"clues":["焰昴在二〇二二年创作的成人漫画 涉及年龄差和有偿亲密关系"]}
 {"id":"23642","title":"Saretai Houdai: Futarime","reading":["されたいほうだい ふたりめ","saretaihoudai futarime"],"topics":["创作同人"]}
 {"id":"23644","title":"Sarineul Meomchugo Sipeo","site":{"zh":"想停止杀人"}}
 {"id":"23645","title":"Sarinmaga Idol Haedo Doenayo?","site":{"ja":"殺人犯がアイドルになれるのか?"},"topics":["偶像"]}
@@ -18573,14 +18573,14 @@
 {"id":"23665","title":"Sasami-san@Ganbaranai","people":["月読 鎖々美","Sasami Tsukuyomi","月読 神臣","Kamiomi Tsukuyomi","邪神 つるぎ","Tsurugi Yagami","邪神 かがみ","Kagami Yagami","邪神 たま","Tama Yagami","蝦怒川 情雨","Jou Edogawa"],"reading":["sasamisan@ganbaranai"],"chinese":"鎖鎖美小姐@不好好努力"}
 {"id":"23666","title":"Sasami☆Mahou Shoujo Club","people":["岩倉砂沙美","Sasami Iwakura","篠原美紗緒","Misao Shinohara","穂積真琴","Makoto Hozumi","高峰司","Tsukasa Takamine","美杉杏莉","Anri Misugi","小塚鷲羽","Washu Kozuka"],"reading":["ささみ☆まほうしょうじょくらぶ","sasami☆mahoushoujokurabu"],"chinese":"魔法少女砂沙美","topics":["同居","魔法少女"]}
 {"id":"23667","title":"Sasayaki wa Bara no Shita de","reading":["ささやきはばらのしたで","sasayakihabaranoshitade"]}
-{"id":"23668","title":"Sasayaku Vanitas","reading":["ささやくゔぁにたす","sasayakuvanitasu"],"site":{"zh":"低语的瓦尼塔斯","en":"Whispering Vanitas"}}
+{"id":"23668","title":"Sasayaku Vanitas","reading":["ささやくゔぁにたす","sasayakuvanitasu"],"site":{"zh":"低语的瓦尼塔斯","en":"Whispering Vanitas"},"people":["ライル","ルドルフ","ヴェレス"],"clues":["在学问与艺术之都偷偷仿画谋生的青年接到名校学生的奇怪委托 对方要他辨别口红的颜色 绘画推理故事"]}
 {"id":"23669","title":"Sasayaku You ni Koi wo Utau","names":[["ささ恋","other",""]],"people":["木野日鞠","朝凪依"],"clues":["乐队 歌手 学姐 学妹 入学式 新生欢迎会 一见钟情 吉他 高中"],"reading":["ささやくようにこいをうたう","sasayakuyounikoiwoutau"],"chinese":"恋语轻唱","site":{"zh":"恰如细语般的恋歌"}}
 {"id":"23670","title":"Sasayaku You ni Koi wo Utau","names":[["ささ恋","other",""]],"people":["木野日鞠","朝凪依"],"clues":["乐队 歌手 学姐 学妹 入学式 新生欢迎会 一见钟情 吉他 高中"],"reading":["ささやくようにこいをうたう","sasayakuyounikoiwoutau"],"chinese":"恋语轻唱"}
 {"id":"23671","title":"Sasayaku You ni Koi wo Utau: Koushiki Comic Anthology","reading":["ささやくようにこいをうたう こうしきこみっくあんそろじー","sasayakuyounikoiwoutau koushikikomikkuansorojii"],"site":{"zh":"悄悄地唱恋之歌 公式漫画选集"}}
 {"id":"23672","title":"Saseum, I'm a Deer","site":{"zh":"我是鹿","ja":"私は鹿である"},"topics":["日记"]}
 {"id":"23673","title":"Sashimi-chan","reading":["sashimichan"]}
-{"id":"23674","title":"Sashou Saikyou no Hikikomori","reading":["ちじょうさいきょうのひきこもり","chijousaikyounohikikomori"]}
-{"id":"23675","title":"Sasoigoe","reading":["さそいこえ","sasoikoe"],"site":{"zh":"诱惑之声"}}
+{"id":"23674","title":"Sashou Saikyou no Hikikomori","reading":["ちじょうさいきょうのひきこもり","chijousaikyounohikikomori"],"site":{"zh":"地表最强家里蹲"},"clues":["靠网络结交的朋友一直互相鼓励 约好第一次线下见面 来赴约的竟是被称为地表最强的生物"]}
+{"id":"23675","title":"Sasoigoe","reading":["さそいこえ","sasoikoe"],"site":{"zh":"诱惑之声","en":"A Beckoning Voice"},"clues":["和野うみ创作的成人向短篇漫画 载于 Comic Ananga Ranga 第一百二十七卷"]}
 {"id":"23676","title":"Sasori","reading":["sasori"],"chinese":"蠍","topics":["监狱","警察"]}
 {"id":"23677","title":"Sasuga no Sarutobi","reading":["さすがのさるとび","sasuganosarutobi"],"chinese":"猿飞小忍者","topics":["女高中生","校园"]}
 {"id":"23678","title":"Sasuke","people":["サスケ","Sasuke","服部半蔵","Hanzou Hattori","大猿大助","Daisuke Oozaru"],"reading":["さすけ","sasuke"]}
@@ -18594,15 +18594,15 @@
 {"id":"23687","title":"Satou Kashi no Dangan wa Uchinukenai","reading":["さとうかしのだんがんはうちぬけない","satoukashinodanganhauchinukenai"],"topics":["人鱼"]}
 {"id":"23688","title":"Satou Kashi wa Nigakute Moroi","reading":["さとうかしはくくてもろい","satoukashihakukutemoroi"],"site":{"zh":"砂糖果子也是苦的且易碎"},"topics":["同居"]}
 {"id":"23689","title":"Satou to Shio","reading":["satoutoshio"],"chinese":"砂糖与盐","topics":["雪天"]}
-{"id":"23690","title":"Satou to Suzuki","reading":["さとうとすずき","satoutosuzuki"],"site":{"zh":"佐藤和铃木","en":"Sato and Suzuki"}}
+{"id":"23690","title":"Satou to Suzuki","reading":["さとうとすずき","satoutosuzuki"],"site":{"zh":"佐藤和铃木","en":"Sato and Suzuki"},"people":["佐藤","鈴木"],"clues":["竹宫ジン的原创百合同人志 作者曾在 GLFes 活动上发表相同角色的一页日常故事"]}
 {"id":"23691","title":"Satougashi no Dangan wa Uchinukenai: A Lollypop or A Bullet","reading":["さとうかしのだんがんはうちぬけない A Lollypop or A Bullet","satoukashinodanganhauchinukenai A Lollypop or A Bullet"],"chinese":"糖果子弹","topics":["人鱼"]}
 {"id":"23692","title":"Satsui wo Komete Aishiteru","reading":["さついをこめていとしてる","satsuiwokometeitoshiteru"],"site":{"zh":"怀着杀意我爱你"}}
 {"id":"23693","title":"Satsujin Gokko","reading":["さつじんごっこ","satsujingokko"],"site":{"zh":"杀人游戏"},"topics":["恐怖"]}
 {"id":"23694","title":"Satsujin MURDER","reading":["さつじん MURDER","satsujin MURDER"],"chinese":"殺人","site":{"zh":"杀人 MURDER"},"clues":["侦探调查谋杀案 多种破案方法 喜剧短片"]}
-{"id":"23695","title":"Satsujinki wo Nigasuna","reading":["さつじんきをのがすな","satsujinkiwonogasuna"]}
+{"id":"23695","title":"Satsujinki wo Nigasuna","reading":["さつじんきをのがすな","satsujinkiwonogasuna"],"site":{"zh":"别让凶手跑了","en":"Don't Let the Killer Get Away"},"clues":["长谷邦夫的一九五八年惊险动作漫画 围绕追捕杀人犯的主题"]}
 {"id":"23696","title":"Satsujinkyou Jidai","reading":["さつじんきょうじだい","satsujinkyoujidai"],"chinese":"殺人狂時代","site":{"zh":"杀人狂时代"},"clues":["久里洋二 黑白原版 国际彩色剪辑版 1966年实验动画"]}
 {"id":"23697","title":"Satsukare","names":[["殺人鬼男友","zh","https://bgm.tv/subject/238907"]],"people":["桐生優太","松本記知","和巳景楽","竜崎豪","九条薫","望月浩太郎"],"reading":["さつかれ-さつかれ-","satsukare-satsukare-"],"romanized":"Satsujin Kareshi","chinese":"殺彼"}
-{"id":"23698","title":"Satsuma Gishiden","reading":["さつまぎしでん","satsumagishiden"],"chinese":"薩摩義士伝","site":{"en":"The Tale of Saigo Samurai","zh":"萨摩义士传"}}
+{"id":"23698","title":"Satsuma Gishiden","reading":["さつまぎしでん","satsumagishiden"],"chinese":"薩摩義士伝","site":{"en":"The Tale of the Loyal Samurai of Satsuma","zh":"萨摩义士传"},"clues":["萨摩藩岛津家内部上下级武士长期对立 德川幕府突然命令他们前往浓尾地区治理水患 平田弘史的江户时代历史剧画"]}
 {"id":"23699","title":"Satsuriku no Queen Dead: Nananin no Onna Shikeishuu","reading":["さつりくのくいんでっど -7にんのおんなしけいしゅう-","satsurikunokuindeddo -7ninnoonnashikeishuu-"],"chinese":"杀戮的死亡笔记","topics":["海盗","监狱"]}
 {"id":"23700","title":"Satsutaba no Bed de Nemure","reading":["さつたばのべっどでねむれ","satsutabanobeddodenemure"],"topics":["女上司"]}
 {"id":"23701","title":"Saturday","chinese":"Saturday-実践社会人百合","site":{"ja":"土曜日-実践社会人百合"}}
@@ -18621,7 +18621,7 @@
 {"id":"23714","title":"Sawatte Minakucha Wakannai yo!","reading":["さわってみなくちゃわかんないよっ!","sawatsuteminakuchawakannaiyotsu!"],"site":{"zh":"触一下才能知道呀!"},"topics":["书店","吸血鬼"]}
 {"id":"23715","title":"Say Love","site":{"zh":"说爱","ja":"愛を伝える"}}
 {"id":"23716","title":"Say You to Yo Asobi ANIMATION: Ikuda Momo! Sobii","people":["そびー","Sobii"],"reading":["せいゆうとよるあそび ANIMATION いくだもも!そびー","seiyuutoyoruasobi ANIMATION ikudamomo!sobii"],"labels":{"en":"A Night Out With Voice Actors"}}
-{"id":"23717","title":"Saya-nee-chan ga Yondemasu","reading":["さやねえちゃんがよんでます","sayaneechangayondemasu"],"site":{"zh":"沙耶姐姐叫你呢","en":"Sayo sister chan is calling"}}
+{"id":"23717","title":"Saya-nee-chan ga Yondemasu","reading":["さやねえちゃんがよんでます","sayaneechangayondemasu"],"site":{"zh":"沙耶姐姐叫你呢","en":"Big Sister Saya Is Calling"},"people":["沙耶"],"clues":["常磐绿在二〇二五年发表的成人漫画 以姐姐沙耶的呼唤为题"]}
 {"id":"23718","title":"Saye","reading":["くんとつかむひかり。","kuntotsukamuhikari."],"chinese":"撒野"}
 {"id":"23719","title":"Sayonara Alter","people":["Ruriko Oruta","Hariko Oruta"],"reading":["さよならおるた","sayonaraoruta"],"site":{"zh":"再见奥尔塔"},"topics":["双胞胎"]}
 {"id":"23720","title":"Sayonara Baby","reading":["sayonaraBaby"],"site":{"zh":"再见Baby","en":"Goodbye Baby"}}
@@ -18645,7 +18645,7 @@
 {"id":"23738","title":"Sayonara Plastic World","reading":["さよならぷらすてぃっくわーるど","sayonarapurasuteikkuwaarudo"],"site":{"zh":"再见塑料世界"},"topics":["画家"]}
 {"id":"23739","title":"Sayonara Rose Garden","names":[["再见蔷薇花园","other",""]],"people":["爱丽丝"],"clues":["英国 女仆 作家 大小姐 庄园"],"reading":["さよならろーずがーでん","sayonararoozugaaden"],"chinese":"永別了薔薇花園"}
 {"id":"23740","title":"Sayonara Ryuusei Konnichiwa Jinsei","reading":["さようならたつお、こんにちはじんせい","sayounaratatsuo,konnichihajinsei"],"chinese":"再见龙生，你好人生","labels":{"zh":"再见龙生，你好人生"},"topics":["转生"]}
-{"id":"23741","title":"Sayonara Sankaku","reading":["sayonarasankaku"],"site":{"zh":"再见，三角形"}}
+{"id":"23741","title":"Sayonara Sankaku","reading":["sayonarasankaku"],"site":{"zh":"再见三角恋","en":"Goodbye, Love Triangle"},"clues":["竹宫ジン在二〇一六年绘制的百合同人漫画 女性三角恋爱题材"]}
 {"id":"23742","title":"Sayonara Sankaku","reading":["さよならさんかく","sayonarasankaku"],"topics":["三角恋","告白","校园","青梅竹马"]}
 {"id":"23743","title":"Sayonara Zetsubou Sensei","reading":["さよならぜつぼうせんせい","sayonarazetsubousensei"],"romanized":"Sayonara, Zetsubou-Sensei","chinese":"再见! 绝望先生","labels":{"en":"Goodbye Teacher Despair"},"topics":["教师","校园"]}
 {"id":"23744","title":"Sayonara Zetsubou Sensei","reading":["さよならぜつぼうせんせい","sayonarazetsubousensei"],"romanized":"Sayonara, Zetsubou-Sensei","chinese":"絕望先生"}
@@ -18654,7 +18654,7 @@
 {"id":"23747","title":"Sayonara, Eiyuu ni Natta Danna-sama: Tada Inoru Dake no Yakutatazuna Tsuma no Hazu deshita ga……","reading":["さよなら、えいゆうになっただんなさま ~ただいのるだけのやくたたずなつまのはずでしたが......~","sayonara,eiyuuninattadannasama ~tadainorudakenoyakutatazunatsumanohazudeshitaga......~"],"site":{"zh":"再见,成为英雄的丈夫 ~本该只是个无用的妻子却......~"},"topics":["女骑士"]}
 {"id":"23748","title":"Sayonara, Midori ga Ike: Tobe! Tako Glider!!","reading":["さよなら、みどりがいけ-とべ!たこぐらいだー!!-","sayonara,midorigaike-tobe!takoguraidaa!!-"],"site":{"zh":"再见，绿池 飞吧！风筝滑翔机"},"labels":{"en":"Green Pond: Fly Glider!!"},"clues":["绿池即将被填平盖公寓 池塘居民造风筝滑翔机 飞去寻找新家园"]}
 {"id":"23749","title":"Sayonara, Papa.","reading":["さよなら、ぱぱ。","sayonara,papa."],"chinese":"再見,爸爸!","topics":["女上司","寄宿","房东","相亲","重逢"]}
-{"id":"23750","title":"Sayonara♡Mikan","reading":["sayonara♡mikan"],"site":{"zh":"再见♡柑橘"}}
+{"id":"23750","title":"Sayonara♡Mikan","reading":["sayonara♡mikan"],"site":{"zh":"再见♡柑橘","en":"Goodbye, Mikan"},"clues":["阿乱霊在一九九九年推出的独立短篇漫画合集"]}
 {"id":"23751","title":"Sayounara Concert","reading":["さようならこんさーと","sayounarakonsaato"],"site":{"zh":"再见演唱会"},"labels":{"en":"Goodbye Concert"},"clues":["NHK大家的歌 みんなのうた 演唱 財津和夫 动画 大井文雄 1989年6月首播"]}
 {"id":"23752","title":"Sayounara Mutsuki-chan","reading":["sayounaramutsukichan"],"topics":["婚礼","魔女"]}
 {"id":"23753","title":"Sayuri Hime","reading":["さゆりひめ","sayurihime"],"romanized":"Sayuri-hime"}
@@ -18686,7 +18686,7 @@
 {"id":"23780","title":"School Rumble Ni Gakki","reading":["すくーるらんぶる にがっき","sukuururanburu nigakki"],"chinese":"喧嚣学园 第二学期"}
 {"id":"23781","title":"School Rumble San Gakki","reading":["すくーるらんぶるさんがっき","sukuururanburusangakki"],"chinese":"校园迷糊大王 三学期"}
 {"id":"23782","title":"School x Fight","reading":["すくーる×ふぁいと","sukuuruxfaito"],"chinese":"学园友情战","topics":["偶像"]}
-{"id":"23783","title":"School Zone","site":{"ja":"スクールゾーン","zh":"学校区域"},"labels":{"en":"School Zone"}}
+{"id":"23783","title":"School Zone","site":{"ja":"スクールゾーン","zh":"校园地带"},"labels":{"en":"School Zone"},"clues":["Akiko Fujii的校园成人漫画 涉及师生和同学关系的选集"]}
 {"id":"23784","title":"School Zone","reading":["すくーるぞーん","sukuuruzoon"],"site":{"zh":"学校区"},"topics":["女王","幽灵"]}
 {"id":"23785","title":"School Zone","reading":["すくーるぞーん","sukuuruzoon"],"site":{"zh":"学校区"}}
 {"id":"23786","title":"School☆Girls: Love Selection","reading":["すくーる☆がーるず ~らぶせれくしょん~","sukuuru☆gaaruzu ~rabuserekushon~"],"site":{"zh":"学校☆女孩 ~恋爱选拔~"},"topics":["校园","邻居"]}
@@ -18705,7 +18705,7 @@
 {"id":"23800","title":"Scryed","names":[["叛逆野郎","zh","https://bgm.tv/subject/399655"]],"people":["カズマ","Kazuma","由詑かなみ","Kanami Yuta","劉鳳","Hou Ryuu","桐生水守","Mimori Kiryu"],"reading":["すくらいど","sukuraido"],"chinese":"叛逆野郎","topics":["警察","超能力"]}
 {"id":"23801","title":"SD Gundam Force","people":["キャプテンガンダム","Captain Gundam","ゼロ (翼の騎士 ゼロ)","Zero","武者頑駄無 爆熱丸","Bakunetsumaru","シュウト","Shute","リリジマーナ・ミヤ・ド・ラクロア","Relejimana Miya du Lacroa"],"reading":["SDがんだむふぉーす","SDgandamufoosu"],"chinese":"SD鋼彈FORCE"}
 {"id":"23802","title":"SD Gundam Gaiden","people":["アムロ・レイ","Amuro Ray","シャア・アズナブル","Char Aznable","騎士ガンダム","Kishi Gundam"],"reading":["SDがんだむがいでん","SDgandamugaiden"],"site":{"zh":"SD高达外传"}}
-{"id":"23803","title":"SD Gundam: Musha Generation","reading":["SDがんだむ むしゃじぇねれーしょん","SDgandamu mushajienereeshon"]}
+{"id":"23803","title":"SD Gundam: Musha Generation","reading":["SDがんだむ むしゃじぇねれーしょん","SDgandamu mushajienereeshon"],"site":{"zh":"SD高达 武者世代"},"names":[["SD Gundam: Musha Generation","en","https://anilist.co/manga/213724"]],"people":["侶蘭"],"clues":["幸存的侶兰在夜里登上白色魔神 击败黑骑士团的机械武者 原载于二〇〇〇年一月至八月的 Comic Bonbon"]}
 {"id":"23804","title":"SD Gundam: Musha Maruden","people":["武者丸","Mushamaru"],"reading":["SDがんだむ むしゃ○でん","SDgandamu musha○den"],"chinese":"SD頑駄無 武者○伝","topics":["军人"]}
 {"id":"23805","title":"Se Beonjjae Gyeolmal","reading":["とらい・あげいん〜さんかいめのけつまつは?〜","torai・agein~sankaimenoketsumatsuha?~"],"chinese":"第三次結局","topics":["重逢","面包店"]}
 {"id":"23806","title":"Seakomdalkom Catch! Tiniping","site":{"zh":"酸甜捕捉!蒂尼萍","ja":"さくどうたんどう キッチ! ティニピン"},"topics":["甜点","精灵"]}
@@ -18716,20 +18716,20 @@
 {"id":"23812","title":"Second Valentine","reading":["せかんどばれんたいん","sekandobarentain"],"site":{"zh":"第二个情人节"},"topics":["巧克力"]}
 {"id":"23813","title":"Secrecy","reading":["ひみつ","himitsu"],"chinese":"秘密 (HARUNO Mami)","site":{"en":"Secret"},"topics":["女高中生","车站"]}
 {"id":"23814","title":"Secrecy Drug","reading":["ひみつのおくすり","himitsunookusuri"],"chinese":"恋爱魔法"}
-{"id":"23815","title":"SECRET AREA: Kinryouku","reading":["SECRET AREA – きんりょうく","SECRET AREA – kinryouku"],"chinese":"SECRET AREA – 禁猟区","site":{"zh":"禁猎区"}}
+{"id":"23815","title":"SECRET AREA: Kinryouku","reading":["SECRET AREA – きんりょうく","SECRET AREA – kinryouku"],"chinese":"SECRET AREA – 禁猟区","site":{"zh":"禁猎区"},"clues":["Row Takakura的漫画短篇集 收录红色天使 大胆信号和实践恋爱指南等作品"]}
 {"id":"23816","title":"Secret Chaser","reading":["しーくれっと・ちぇいさー","shiikuretto・cheisaa"],"topics":["旅行"]}
 {"id":"23817","title":"Secret Closet","reading":["しーくれっとくろーぜっと","shiikurettokuroozetto"],"topics":["女高中生"]}
-{"id":"23818","title":"Secret Forest","reading":["ひみつのもり","himitsunomori"]}
+{"id":"23818","title":"Secret Forest","reading":["ひみつのもり","himitsunomori"],"site":{"zh":"秘密森林"},"names":[["Secret Forest","en","https://mangabaka.org/manga/108692/Secret-Forest"]],"clues":["亘理なおみ以社团 FISH 名义出版的原创同人志系列 二〇一五年已有第九册发行"]}
 {"id":"23819","title":"Secret Heaven","reading":["しーくれっとへぶん","shiikurettohebun"],"romanized":"Secret Heaven (OKAWARI)","topics":["大学","学姐"]}
 {"id":"23820","title":"Secret Jouju: Byeolui Boseok","site":{"ja":"シークレットジュジュ 星の宝玉"},"topics":["精灵","音乐"]}
 {"id":"23821","title":"Secret Kiss","reading":["しーくれっと・きす","shiikuretto・kisu"],"chinese":"秘密之吻!","topics":["告白"]}
 {"id":"23822","title":"Secret Life!","reading":["しーくれっとらいふ!","shiikuretsutoraifu!"],"topics":["同居"]}
-{"id":"23823","title":"Secret Love","reading":["ちーくれっと らぶ","chiikuretto rabu"]}
+{"id":"23823","title":"Secret Love","reading":["ちーくれっと らぶ","chiikuretto rabu"],"site":{"zh":"悄悄恋爱"},"names":[["Secret Love","en","https://anilist.co/manga/213674"]],"people":["チイ","ケイ"],"clues":["兼职编辑打了骚扰电话 带着一大堆蛋糕向老师赔罪 两个人一起吃坏肚子 不知不觉过上同居生活 四格爱情喜剧"]}
 {"id":"23824","title":"Secret Love","reading":["しーくれっと・らぶ","shiikuretto・rabu"],"labels":{"en":"Secret Love"},"topics":["摄影"]}
 {"id":"23825","title":"Secret Mission: Sennyuu Sousakan wa Zettai ni Makenai!","people":["野間啓二","Keiji Noma","雷土吏子","Riko Ikazuchi"],"reading":["しーくれっとみっしょん~せんにゅうそうさかんはぜったいにまけない!~","shiikurettomisshon~sennyuusousakanhazettainimakenai!~"],"site":{"zh":"谢尔特特一起行动~潜入调查官绝对不输!~"},"topics":["上班族","公寓","学妹"]}
 {"id":"23826","title":"Secret Plot","reading":["しーくれっとぷろっと","shiikurettopurotto"],"topics":["校园"]}
 {"id":"23827","title":"Secret Plot Deep","reading":["しーくれっとぷろっとでぃーぷ","shiikurettopurottodiipu"],"topics":["校园"]}
-{"id":"23828","title":"Secret Summer Garden","reading":["しーくれっと・さまー・がーでん","shiikuretto・samaa・gaaden"]}
+{"id":"23828","title":"Secret Summer Garden","reading":["しーくれっと・さまー・がーでん","shiikuretto・samaa・gaaden"],"site":{"zh":"秘密夏日花园"},"names":[["Secret Summer Garden","en","https://anilist.co/manga/192296"]],"clues":["七路ゆうき的夏季花园主题百合读切 首次发表于漫画百合姬二〇二二年十一月号"]}
 {"id":"23829","title":"Secret Therapy","reading":["Secret Therapy:しーくれっと・せらぴー","Secret Therapy:shiikuretto・serapii"],"chinese":"秘密疗法","topics":["网络主播"]}
 {"id":"23830","title":"Secret!","reading":["しーくれっと!","shiikuretto!"],"chinese":"一个你一个我","topics":["教师"]}
 {"id":"23831","title":"Secretary","chinese":"秘書","topics":["女上司"]}
@@ -18741,18 +18741,18 @@
 {"id":"23837","title":"Segawa Giin no Junan: Uchuujin to Hanshoku Keikaku","reading":["せがわぎいんのじゅなん~うちゅうじんとはんしょくけいかく~","segawagiinnojunan~uchuujintohanshokukeikaku~"],"site":{"en":"Sawaguchi Councillor's Persecution ~Aliens and Reproduction Plan~","zh":"濑川议员的受难~宇宙人与繁殖计划~"}}
 {"id":"23838","title":"Segye Pyeonghwareul Wihan Yuilhan Bangbeop","site":{"zh":"为世界和平而唯一的办法","ja":"世界平和を実現する唯一の方法"},"topics":["战争"]}
 {"id":"23839","title":"Segyesindaebaekgwa","chinese":"世界神大百科"}
-{"id":"23840","title":"Sei Bengoshi no Tsumi to Batsu","reading":["ひじりべんごしのつみとばつ","hijiribengoshinotsumitobatsu"],"site":{"zh":"圣辩护人的罪与罚"}}
+{"id":"23840","title":"Sei Bengoshi no Tsumi to Batsu","reading":["ひじりべんごしのつみとばつ","hijiribengoshinotsumitobatsu"],"site":{"zh":"圣律师的罪与罚"},"people":["安藤杏","聖一騎"],"clues":["新人律师去东京六本木的律所应聘 代表律师连黑社会的法律顾问都敢当 她跟着他处理棘手案件 渐渐接触到他隐藏的执念"]}
 {"id":"23841","title":"Sei Juushi Bismarck","people":["Richard Lancelot","Shinji Hikari","Bill Wilcox","Marian Louvre"],"reading":["ほしじゅうしびすまるく","hoshijuushibisumaruku"],"chinese":"星枪士俾斯麦"}
 {"id":"23843","title":"Sei Michaela Gakuen Hyouriyuuki","reading":["ひじりみかえらがくえんひょうりゅうき","hijirimikaeragakuenhyouryuuki"],"site":{"zh":"圣米卡埃拉学园漂流记"},"topics":["军人","时间旅行","转学生","转生","轮回"]}
 {"id":"23844","title":"Sei no Koku In","reading":["せいのこくいん","seinokokuin"],"topics":["教师"]}
 {"id":"23845","title":"Sei Sou Tsui Dan Sha","reading":["せいそうついおとこあね","seisoutsuiotokoane"],"chinese":"精装追男姐","topics":["欺凌"]}
-{"id":"23846","title":"Seiai no Susume","reading":["せいあいのすすめ","seiainosusume"],"site":{"zh":"性爱的建议"}}
+{"id":"23846","title":"Seiai no Susume","reading":["せいあいのすすめ","seiainosusume"],"site":{"zh":"性爱的建议"},"clues":["CHI-RAN 创作的成人漫画集 同名系列与教师恋爱等六部作品一同收录 另有新绘漫画和插图"]}
 {"id":"23847","title":"Seibetsu \"Mona Lisa\" no Kimi e.","people":["有馬ひなせ","Hinase Arima"],"reading":["せいべつ「もなりざ」のくんへ。","seibetsu(monariza)nokunhe."],"site":{"zh":"性别「蒙娜丽莎」的你。"},"labels":{"en":"The Fake Alchemist"},"topics":["青梅竹马"]}
 {"id":"23848","title":"Seibetsu \"Mona Lisa\" no Kimi e.","reading":["せいべつ「もなりざ」のくんへ。","seibetsu(monariza)nokunhe."],"chinese":"致性别为蒙娜丽莎的你"}
 {"id":"23849","title":"Seibetsu Fumei na Chuusei Bokukko to Onee-san","reading":["せいべつふめいなちゅうせいぼくっことおねえさん","seibetsufumeinachuuseibokutsukotooneesan"],"site":{"zh":"性别不明的中性仆人与姐姐"},"topics":["出版社","邻居"]}
 {"id":"23850","title":"Seibetsu Fumei na Koroshiya-san ga Kawai Sugiru.","reading":["せいべつふめいなころしやさんがかわいすぎる。","seibetsufumeinakoroshiyasangakawaisugiru."],"site":{"zh":"性别不明的杀手太可爱了。"},"topics":["同居","职业杀手"]}
-{"id":"23851","title":"Seibetsu ga, nai!","reading":["せいべつが、ない!","seibetsuga,nai!"],"site":{"zh":"性别不存在!","en":"Gender Doesn't Exist!"}}
-{"id":"23852","title":"Seibetsu Nante Kimerarenai!","reading":["せいべつなんてきめられない!","seibetsunantekimerarenai!"],"site":{"en":"Gender Isn't Something You Decide!","zh":"性别根本没法决定!"}}
+{"id":"23851","title":"Seibetsu ga, nai!","reading":["せいべつが、ない!","seibetsuga,nai!"],"site":{"zh":"没有性别！","en":"I Have No Gender!"},"clues":["三十岁前一直以女性身份生活 染色体检查后才得知自己具有间性特征 新井祥以亲身经历探讨性别"]}
+{"id":"23852","title":"Seibetsu Nante Kimerarenai!","reading":["せいべつなんてきめられない!","seibetsunantekimerarenai!"],"site":{"en":"I Can't Just Pick a Gender!","zh":"我的性别没法轻易决定！"},"people":["レオ","なっちゃん"],"clues":["主人公户籍登记为女性 自我认同为男性 得知自己存在性发育差异后 为自己与所爱之人踏上认识身体和性别的旅途"]}
 {"id":"23853","title":"Seibetsu X","reading":["せいべつX","seibetsuX"],"chinese":"性別X","site":{"zh":"性别X"},"topics":["旅行"]}
 {"id":"23854","title":"Seibeureul Saenghwalhwahapsida","reading":["ぱぱをすくうためにじんせいりせっとします","papawosukuutamenijinseirisettoshimasu"],"site":{"zh":"为了拯救父亲而重置人生"},"topics":["时间旅行"]}
 {"id":"23855","title":"Seiden: RG VEDA","people":["龍王","Ryuu-ou","阿修羅","Ashura","夜叉王","Yasha-ou","孔雀","Kujaku","迦楼羅王","Karura-Ou","蘇摩","Souma"],"reading":["ひじりでん-RG VEDA-","hijiriden-RG VEDA-"],"chinese":"聖伝","site":{"zh":"圣传-RG VEDA-"}}
@@ -18767,7 +18767,7 @@
 {"id":"23864","title":"Seifuku Zukan","reading":["せいふくずかん","seifukuzukan"],"chinese":"制服","topics":["校服"]}
 {"id":"23865","title":"Seifukusha","reading":["せいふくしゃ","seifukusha"],"chinese":"征服者","topics":["保镖","电车"]}
 {"id":"23866","title":"Seigi Funsou","reading":["せいぎふんそう","seigifunsou"],"chinese":"正義紛争","site":{"zh":"正义纷争"}}
-{"id":"23867","title":"Seigi no Ikari wo Buchikamase","reading":["せいぎのいかりをぶちかませ","seiginoikariwobuchikamase"]}
+{"id":"23867","title":"Seigi no Ikari wo Buchikamase","reading":["せいぎのいかりをぶちかませ","seiginoikariwobuchikamase"],"site":{"zh":"倾泻正义的怒火"},"clues":["背川升创作的二〇二〇年百合漫画 题名以正义的怒火为主题"]}
 {"id":"23868","title":"Seigi no Mikata","reading":["せいぎのみかた","seiginomikata"],"chinese":"正义的伙伴","topics":["大学","女高中生","婚礼","恶魔"]}
 {"id":"23869","title":"Seigi no Mikata wa Saigo ni Warau","reading":["せいぎのみかたはさいごにびしょうう","seiginomikatahasaigonibishouu"],"topics":["偶像"]}
 {"id":"23870","title":"Seigi no Runner","reading":["せいぎのらんなー","seiginorannaa"],"site":{"zh":"正义的跑者","en":"The Runner of Justice"},"clues":["搭乘老式电车旅行 一路遇见色彩鲜明的古怪乘客"]}
@@ -18824,11 +18824,11 @@
 {"id":"23921","title":"Seikon no Qwaser II","reading":["せいこんのくぇいさー II","seikonnokueisaa II"],"chinese":"圣痕炼金士 II","site":{"zh":"圣痕的凯撒 II"}}
 {"id":"23922","title":"Seikou Senki Pony Celes","reading":["しょうこうせんひめぽにーせれす","shoukousenhimeponiiseresu"],"site":{"en":"Holy Light Shining Princess Pony Ceres"},"topics":["公主","暗恋","机器人"]}
 {"id":"23923","title":"Seikoujo: Haitoku no Biden Dorei","reading":["ひじりこうおんな~はいとくのびでんどれい~","hijirikouonna~haitokunobidendorei~"],"site":{"zh":"圣肛女~背德的美臀奴隶~"},"topics":["修女"]}
-{"id":"23924","title":"Seikyouikuteki Shidou","reading":["せいきょういくてきしどう","seikyouikutekishidou"],"chinese":"性教育的指導","site":{"zh":"性教育的指导"}}
+{"id":"23924","title":"Seikyouikuteki Shidou","reading":["せいきょういくてきしどう","seikyouikutekishidou"],"chinese":"性教育的指導","site":{"zh":"性教育指导"},"clues":["短篇漫画集 序章之后连续七话为老师真是的 另收录其他篇章"]}
 {"id":"23925","title":"Seimaden","people":["Laures","Hilda","Kauron","Rodrique"],"reading":["ひじりまでん","hijirimaden"],"chinese":"聖魔伝","topics":["恶魔","舞蹈","转生","重逢"]}
 {"id":"23926","title":"Seimei no Kagaku: Micro Patrol","people":["マエストロ","Maestro","ピーター","Peter"],"reading":["せいめいのかがくみくろぱとろーる","seimeinokagakumikuropatorooru"]}
 {"id":"23927","title":"Seimei Ouka","people":["セイ","Sei"],"reading":["せいめいおうか","seimeiouka"],"chinese":"生命謳歌","site":{"en":"Song of Life"}}
-{"id":"23928","title":"Seimei-san wa Ganbaranai","reading":["せいめいさんはがんばらない","seimeisanhaganbaranai"]}
+{"id":"23928","title":"Seimei-san wa Ganbaranai","reading":["せいめいさんはがんばらない","seimeisanhaganbaranai"],"site":{"zh":"晴明小姐不努力"},"people":["Abe Akirako","安倍晴明"],"clues":["阴阳师安倍晴明的真实身份是从平成穿越到平安时代的女大学生 没有法术的她靠随身携带的现代物件维持天才阴阳师的名声"]}
 {"id":"23929","title":"Seinaru Chichi no Elf Hime","reading":["ひじりなるちちのえるふひめ","hijirinaruchichinoerufuhime"],"topics":["公主","精灵"]}
 {"id":"23930","title":"Seinaru Kagomochi Reijou wa, Kishi wo Mezashite Iru node Seijo ni wa narimasen.","reading":["ひじりなるかごもちれいじょうは、きしをめざしているのでせいじょにはなりません。","hijirinarukagomochireijouha,kishiwomezashiteirunodeseijonihanarimasen."],"site":{"zh":"持有神圣祝福的大小姐并非圣女,而是立志成为骑士。"},"topics":["梦境"]}
 {"id":"23931","title":"Seinaru Ken to TS Ganbou Yuusha","reading":["ひじりなるつるぎとTSがんぼうゆうしゃ","hijirinarutsurugitoTSganbouyuusha"],"site":{"zh":"圣剑与TS愿望勇者"},"topics":["勇者"]}
@@ -18845,7 +18845,7 @@
 {"id":"23942","title":"Seisei no Duo Futsumashi to Hanma no Shijin","reading":["せいほしのでゅお ふつましとはんまのしじん","seihoshinodeyuo futsumashitohanmanoshijin"],"romanized":"Seisei no Duo: Futsumashi to Hanma no Shijin","site":{"zh":"誓星的二重奏 祓魔师与半魔的诗人"},"topics":["唱歌","恶魔"]}
 {"id":"23943","title":"Seisei no Duo Futsumashi to Hanma no Shijin","reading":["せいほしのでゅお ふつましとはんまのしじん","seihoshinodeyuo futsumashitohanmanoshijin"],"site":{"zh":"誓星的二重奏 祓魔师与半魔的诗人"},"topics":["唱歌","恶魔"]}
 {"id":"23944","title":"Seiseki Fushin no Onnanoko","reading":["せいせきふしんのおんなのこ","seisekifushinnoonnanoko"],"site":{"zh":"成绩不振的女孩子"}}
-{"id":"23945","title":"Seiseki Top no Ko to Rabuho Kita","reading":["せいせきとっぷのことらぶほきた","seisekitoppunokotorabuhokita"],"site":{"en":"The Top Student and a Love Hotel Visit"}}
+{"id":"23945","title":"Seiseki Top no Ko to Rabuho Kita","reading":["せいせきとっぷのことらぶほきた","seisekitoppunokotorabuhokita"],"site":{"en":"The Top Student and a Love Hotel Visit","zh":"和优等生来到情侣旅馆"},"clues":["花见泽Q太郎在二〇二一年第137届 COMITIA 推出的同人漫画 以成绩第一的同学为题"]}
 {"id":"23946","title":"Seisen Gakuin","reading":["ひじりいずみがくいん","hijiriizumigakuin"],"chinese":"聖泉学淫","topics":["教师"]}
 {"id":"23947","title":"Seisenshi Dunbine","reading":["せいせんさむらいだんばいん","seisensamuraidanbain"],"chinese":"聖戰士丹拜因","topics":["重逢"]}
 {"id":"23948","title":"Seisenshi Dunbine: New Story of AURA BATTLER Dunbine","people":["シオン・ザバ","Shion Zaba"],"reading":["せいせんさむらいだんばいん New Story of AURA BATTLER Dunbine","seisensamuraidanbain New Story of AURA BATTLER Dunbine"],"labels":{"en":"Aura Battle Dunbine: The Tale of Neo Byston Well"},"topics":["转生"]}
@@ -18861,7 +18861,7 @@
 {"id":"23958","title":"Seishun Buta Yarou wa Odekake Sister no Yume wo Minai","reading":["せいしゅんぶたやろうはおでかけしすたーのゆめをみない","seishunbutayarouhaodekakeshisutaanoyumewominai"],"chinese":"青春笨蛋少年不会梦到娇怜外出妹"}
 {"id":"23959","title":"Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai","reading":["せいしゅんぶたやろうはらんどせるがーるのゆめをみない","seishunbutayarouharandoserugaarunoyumewominai"],"chinese":"青春猪头少年不会梦到红书包女孩","site":{"zh":"青春猪头少年不会梦见文具盒女孩"},"topics":["大学"]}
 {"id":"23960","title":"Seishun Buta Yarou wa Santa Claus no Yume wo Minai","reading":["せいしゅんぶたやろうはさんたくろーすのゆめをみない","seishunbutayarouhasantakuroosunoyumewominai"],"chinese":"青春笨蛋少年不做圣诞服女郎的梦","labels":{"zh":"青春笨蛋少年不做圣诞服女郎的梦"},"topics":["大学"]}
-{"id":"23961","title":"Seishun Crazy Punch","reading":["せいしゅんくれいじーぱんち","seishunkureijiipanchi"],"site":{"zh":"青春疯狂拳","en":"Teen Crazy Punch"}}
+{"id":"23961","title":"Seishun Crazy Punch","reading":["せいしゅんくれいじーぱんち","seishunkureijiipanchi"],"site":{"zh":"青春疯狂拳","en":"Teen Crazy Punch"},"people":["林志津真","相良平"],"clues":["外表像不良少年的男生羡慕举止清爽的校园王子 真正认识之后却发现对方和平日的形象很不一样 两名男生的校园日常喜剧"]}
 {"id":"23962","title":"Seishun Kippu","reading":["せいしゅんきっぷ","seishunkippu"],"chinese":"青春切符","site":{"zh":"青春车票","en":"Ticket to Youth"},"clues":["Mafumafu まふまふ演唱 呆萌酷男孩片头曲"]}
 {"id":"23963","title":"Seishun Meisaku Anime","reading":["せいしゅんめいさくあにめ","seishunmeisakuanime"],"site":{"zh":"青春名作动画","en":"Youth Literary Classics: Animated Specials"},"clues":["久米正雄学生时代 武者小路实笃不相信友情的朋友 两部文学改编的特别篇"]}
 {"id":"23964","title":"Seishun no Hikari to Kage","reading":["せいしゅんのひかとかげ","seishunnohikatokage"],"site":{"zh":"青春的光与影"},"clues":["Shikidrop的歌曲动画"]}
@@ -18870,12 +18870,12 @@
 {"id":"23967","title":"Seishun, Shikkaku.","reading":["せいしゅん、しっかく。","seishun,shikkaku."],"chinese":"青春、失格。","topics":["女高中生","青梅竹马","音乐"]}
 {"id":"23968","title":"Seiso na Furi wo Shitemasu ga","reading":["せいそなふりをしてますが","seisonafuriwoshitemasuga"],"chinese":"故作清纯的她"}
 {"id":"23969","title":"Seiso Seijitsu ni Ikite Itara Konyakusha ni Uragirareta node, Yarinaoshi no Sekai de wa Akuyaku Reijou to shite Ikimasu","reading":["せいそせいじつにいきていたらこんやくしゃにうらぎられたので、やりなおしのせかいではあくやくれいじょうとしていきます","seisoseijitsuniikiteitarakonyakushaniuragiraretanode,yarinaoshinosekaidehaakuyakureijoutoshiteikimasu"],"site":{"zh":"如果真诚地生活就会被订婚对象背叛,所以在重开世界中我会成为反派大小姐"}}
-{"id":"23970","title":"Seiteki Zecchou wo Oshiete!: Sei Chishiki Zero no JK Imouto to SEX Kobetsu Jugyou","reading":["せいてきぜっちょうをおしえて!~せいちしきぜろのJKいもうととSEXこべつじゅぎょう~","seitekizetchouwooshiete!~seichishikizeronoJKimoutotoSEXkobetsujugyou~"],"site":{"en":"Teach Me the Peak of Sex!~Sex Education for a JK Sister with No Sex Knowledge~","zh":"教你说性巅峰!~性知识为零的JK妹妹与性专题辅导~"}}
+{"id":"23970","title":"Seiteki Zecchou wo Oshiete!: Sei Chishiki Zero no JK Imouto to SEX Kobetsu Jugyou","reading":["せいてきぜっちょうをおしえて!~せいちしきぜろのJKいもうととSEXこべつじゅぎょう~","seitekizetchouwooshiete!~seichishikizeronoJKimoutotoSEXkobetsujugyou~"],"site":{"en":"A Private Lesson for My Sister","zh":"妹妹的私密补习课"},"clues":["ちゃがた发表在 Comic Shingeki 二〇二六年五月号的成人向漫画 以个别授课为题"]}
 {"id":"23971","title":"Seiten Taisei","reading":["せいてんだいせい","seitendaisei"],"chinese":"蓝天心情","topics":["保健室","挚友","篮球"]}
 {"id":"23972","title":"Seitenkan Apuri no Tadashii Tsukaikata","reading":["せいてんかんあぷりのただしいつかいかた","seitenkanapurinotadashiitsukaikata"],"site":{"zh":"性转换应用的正确使用方法"},"topics":["双胞胎","青梅竹马"]}
-{"id":"23973","title":"Seitenkan kara Shiru Hoken Taiiku: Moto Otoko ga Danjo no Chigai ni Tsuite Kataru Ken","reading":["せいてんかんからしるほけんたいいく ~もとおがだんじょのちがいについてかたるけん~","seitenkankarashiruhokentaiiku ~motoogadanjonochigainitsuitekataruken~"],"site":{"zh":"从性别转换来了解健康体育 ~关于原为男性的人谈论男女差异的事~"}}
+{"id":"23973","title":"Seitenkan kara Shiru Hoken Taiiku: Moto Otoko ga Danjo no Chigai ni Tsuite Kataru Ken","reading":["せいてんかんからしるほけんたいいく ~もとおがだんじょのちがいについてかたるけん~","seitenkankarashiruhokentaiiku ~motoogadanjonochigainitsuitekataruken~"],"site":{"zh":"从性别转换谈健康教育 我经历的性别差异","en":"Health Education Through Transition: Gender Differences I Experienced"},"clues":["作者结合亲身经历讲述性别转换后的日常变化 包括外貌以及使用公共卫生间时遇到的难题 保健体育漫画随笔"]}
 {"id":"23974","title":"Seito Kaichou no Yuuutsu","reading":["せいとかいちょうのゆううつ","seitokaichounoyuuutsu"],"romanized":"Seitokaichou no Yuuutsu","chinese":"學生會長的憂郁","topics":["学生会"]}
-{"id":"23975","title":"Seito Kaichou, Karada wo Hatte Kaikaku Toudan Shichaimasu","reading":["せいとかいちょう、からだをはってかいかくとうだんしちゃいます","seitokaichou,karadawohatsutekaikakutoudanshichaimasu"],"site":{"zh":"学生会长,挺身改革登坛了"}}
+{"id":"23975","title":"Seito Kaichou, Karada wo Hatte Kaikaku Toudan Shichaimasu","reading":["せいとかいちょう、からだをはってかいかくとうだんしちゃいます","seitokaichou,karadawohatsutekaikakutoudanshichaimasu"],"site":{"zh":"学生会长为改革挺身而出","en":"The Student President Steps Up for Reform"},"clues":["冬みかん在 COMIC AUN 二〇二三年六月号发表的漫画 以学生会长亲自推动改革为题"]}
 {"id":"23976","title":"Seito no Hogosha ga Motokano Datta","reading":["せいとのほごしゃがもとかのだった","seitonohogoshagamotokanodatta"],"site":{"en":"The Student's Parent Was My Ex-Partner","zh":"学生家长是前任恋人"}}
 {"id":"23977","title":"Seito no Shucho Kyoushi no Honbun","reading":["せいとのしゅちょう・きょうしのほんぶん","seitonoshuchou・kyoushinohonbun"],"site":{"zh":"学生的意见·教师的职责"},"topics":["教师"]}
 {"id":"23978","title":"Seito Shokun!","people":["北城尚子","Naoko Kitashirou"],"reading":["せいとしょくん!","seitoshokun!"],"chinese":"生徒諸君!","site":{"en":"Students!"},"names":[["生徒诸君！","zh","https://bgm.tv/subject/140568"]],"topics":["双胞胎","教师","短发","转学生"]}
@@ -18889,7 +18889,7 @@
 {"id":"23987","title":"Seitokaichou ni Chuukoku","reading":["せいとかいちょうにちゅうこく","seitokaichounichuukoku"]}
 {"id":"23988","title":"Seitokaichou ni Chuukoku","people":["知賀 泰広","Yasuhiro Chiga","国斉 祐三","Yuuzou Kokusai"],"reading":["せいとかいちょうにちゅうこく","seitokaichounichuukoku"],"chinese":"學生會長請小心","topics":["学生会","柔道","班长"]}
 {"id":"23989","title":"Seitsuu","reading":["せいつう","seitsuu"],"chinese":"精通","topics":["青梅竹马"]}
-{"id":"23990","title":"Seiyoku no Tsuyoi Futanari Onee-chan no Tame ni Joji wo Saimin Yuukai Shite Kimashita","reading":["せいよくのつよいふたなりおねえちゃんのためにじょじをさいみんゆうかいしてきました","seiyokunotsuyoifutanarioneechannotamenijojiwosaiminyuukaishitekimashita"],"site":{"zh":"为了性欲强烈的福纳里姐姐,我诱拐了女孩进行催眠"}}
+{"id":"23990","title":"Seiyoku no Tsuyoi Futanari Onee-chan no Tame ni Joji wo Saimin Yuukai Shite Kimashita","reading":["せいよくのつよいふたなりおねえちゃんのためにじょじをさいみんゆうかいしてきました","seiyokunotsuyoifutanarioneechannotamenijojiwosaiminyuukaishitekimashita"],"site":{"zh":"为姐姐实施的催眠绑架"},"clues":["しづま创作的二〇二二年成人题材漫画 日文标题涉及催眠与绑架 另有 DLsite 英语版本"]}
 {"id":"23991","title":"Seiyoku Tsuyo Tsuyo THE ANIMATION","reading":["せいよくつよつよ THE ANIMATION","seiyokutsuyotsuyo THE ANIMATION"]}
 {"id":"23992","title":"Seiyou Kottou Yougashiten","people":["小野裕介","Yuusuke Ono","小早川千影","Chikage Kobayakawa","橘圭一郎","Keiichiro Tachibana","神田えいじ","Eiji Kanda"],"reading":["せいようこっとうようがしみせ","seiyoukottouyougashimise"],"chinese":"西洋骨董洋菓子店","topics":["做饭","厨师","女高中生","拳击","校园","甜点","重逢"]}
 {"id":"23993","title":"Seiyou Kottou Yougashiten dj","people":["小野裕介","Yuusuke Ono","小早川千影","Chikage Kobayakawa"],"topics":["创作同人","初恋","恶魔","酒吧","面包店"]}
@@ -18901,7 +18901,7 @@
 {"id":"23999","title":"Seizon: LifE","people":["武田正生","Masao Takeda"],"reading":["せいぞん―LifE","seizonnLifE"],"chinese":"生存―LifE","topics":["警察"]}
 {"id":"24000","title":"Sekai de Ichiban Dai Kirai","names":[["讨厌的冤家","zh","https://bgm.tv/subject/204620"]],"people":["秋吉万葉","Kazuha Akiyoshi","杉本真紀","Maki Sugimoto"],"reading":["せかいでいちばんだいきらい","sekaideichibandaikirai"],"chinese":"世界上最讨厌的","topics":["情书","暗恋"]}
 {"id":"24001","title":"Sekai de Ichiban Oppai ga Suki!","reading":["せかいでいちばんおっぱいがすき!","sekaideichibanoppaigasuki!"],"chinese":"世界第一喜欢欧派! 全世界我最爱的就是胸部!","topics":["出版社"]}
-{"id":"24002","title":"Sekai de Ichiban Papa-tachi ga Suki!","reading":["せかいでいちばんぱぱたちがすき!","sekaideichibanpapatachigasuki!"],"site":{"zh":"世界最棒爸爸们!"}}
+{"id":"24002","title":"Sekai de Ichiban Papa-tachi ga Suki!","reading":["せかいでいちばんぱぱたちがすき!","sekaideichibanpapatachigasuki!"],"site":{"zh":"全世界最喜欢爸爸们了！"},"clues":["ちぃ在 Pixiv 连载的两位爸爸主题漫画系列 页面列出三十三篇作品"]}
 {"id":"24003","title":"Sekai de Ichiban Tooi Koi","people":["壬生十嘉","Touka Mibu","五十鈴歩","Ayumu Isuzu"],"reading":["せかいでいちばんとおいこい","sekaideichibantooikoi"],"chinese":"世界上最遙遠的戀曲","topics":["出版社","失聪","小提琴","音乐"]}
 {"id":"24004","title":"Sekai de Ichiban Utsukushi Hito: Fujichika Tanpenshu","reading":["せかいでいちばんうつくしいひと ふじちかたんぺんしゅう","sekaideichibanutsukushiihito fujichikatanpenshuu"],"site":{"zh":"世界最美丽的一个人 丰智卡短篇集","en":"The Most Beautiful Person in the World Fujichika Short Story Collection"},"topics":["网络主播","转学生"]}
 {"id":"24005","title":"Sekai Douwa Anime Zenshuu","people":["Manny","Moe","Jack","Ugly Duckling","Puss-In-Boots"],"reading":["せかいどうわあにめぜんしゅう","sekaidouwaanimezenshuu"],"site":{"zh":"世界童话动画全集"},"labels":{"en":"My Favorite Fairy Tales"},"topics":["人鱼","精灵"]}
@@ -18914,9 +18914,9 @@
 {"id":"24012","title":"Sekai Meisaku Douwa: Mori wa Ikiteiru","reading":["もりはいきている","morihaikiteiru"],"topics":["公主","森林"]}
 {"id":"24013","title":"Sekai Meisaku Douwa: Oyayubi Hime","reading":["せかいめいさくどうわ おやゆびひめ","sekaimeisakudouwa oyayubihime"],"topics":["妖怪"]}
 {"id":"24014","title":"Sekai Meisaku Douwa: Wow! Maerchen Oukoku","reading":["あにめせかいのどうわ / めるへんおうこく","animesekainodouwa / meruhenoukoku"],"site":{"zh":"动画世界的故事 / 童话王国"},"topics":["人鱼","公主"]}
-{"id":"24015","title":"Sekai ni Hitotsu no Adabana","reading":["せかいにひとつだけのあだばな","sekainihitotsudakenoadabana"],"site":{"zh":"世上唯一的徒花"}}
+{"id":"24015","title":"Sekai ni Hitotsu no Adabana","reading":["せかいにひとつだけのあだばな","sekainihitotsudakenoadabana"],"site":{"zh":"世上唯一的谎花"},"clues":["むっちりむうにい发表于漫画百合姬二〇〇五年第二卷的单篇作品"]}
 {"id":"24016","title":"Sekai ni Q no Hitotsumami","reading":["せかいにQのひとつまみ","sekainiQnohitotsumami"],"site":{"en":"A Pinch of Q in the World"},"topics":["做饭","餐厅"]}
-{"id":"24017","title":"Sekai no Aikotoba wa Moe","reading":["せかいのあいことばはほうえ","sekainoaikotobahahoue"]}
+{"id":"24017","title":"Sekai no Aikotoba wa Moe","reading":["せかいのあいことばはほうえ","sekainoaikotobahahoue"],"site":{"zh":"世界的暗号是萌"},"clues":["流星ひかる创作的科幻性别转换漫画集 久保书店出版"]}
 {"id":"24018","title":"Sekai no Chushin de, Ai wo Sakebu","people":["松本朔太郎","Sakutarou Matsumoto","廣瀬亜紀","Aki Hirose"],"reading":["せかいのちゅうしんで、あいをさけぶ","sekainochuushinde,aiwosakebu"],"chinese":"在世界中心呼唤爱","topics":["小狗","校园"]}
 {"id":"24019","title":"Sekai no Ouja: King Kong Taikai","reading":["せかいのおうじゃ きんぐこんぐたいかい","sekainoouja kingukongutaikai"],"site":{"zh":"世界之王 金刚大会"},"labels":{"en":"King of the World: The King Kong Show"},"clues":["大猩猩金刚系列动画试映集"]}
 {"id":"24020","title":"Sekai no Owari ga Furu Yoru ni...","people":["Yuri Takashina"],"reading":["せかいのおわりがふるよるに...","sekainoowarigafuruyoruni..."]}
@@ -18930,10 +18930,10 @@
 {"id":"24028","title":"Sekai wa Happy de Dekiteiru","people":["Eiji Morihara","Kanae Miyakuni"],"reading":["せかいははっぴーでできてる","sekaihahappiidedekiteru"],"chinese":"HAPPY愛情","topics":["旅行","滑雪","重逢"]}
 {"id":"24029","title":"Sekai wa Mada Hajimatte sura Inai","reading":["せかいはまだはじまってすらいない","sekaihamadahajimattesurainai"],"site":{"zh":"世界还尚未开始"},"topics":["唱歌","音乐"]}
 {"id":"24030","title":"Sekai wa Melody","reading":["せかいはめろでぃー","sekaihamerodii"],"site":{"zh":"世界是旋律","en":"The World is a Melody"},"clues":["NHK大家的歌 みんなのうた 演唱 室井滋 动画 西内としお デジタルコンポジット 橋本満明 1999年10月首播"]}
-{"id":"24031","title":"Sekai wa Neko de Dekite Iru Short Neko Essay","reading":["せかいはねこでできている しょーとねこえっせい","sekaihanekodedekiteiru shootonekoessei"],"site":{"zh":"世界是由猫组成的 短猫散文"}}
+{"id":"24031","title":"Sekai wa Neko de Dekite Iru Short Neko Essay","reading":["せかいはねこでできている しょーとねこえっせい","sekaihanekodedekiteiru shootonekoessei"],"site":{"zh":"世界由猫组成 猫咪短随笔"},"clues":["众多爱猫漫画家共同参与的短篇随笔集 从日常观察记录围绕猫咪展开的生活"]}
 {"id":"24032","title":"Sekai wo Inuite","reading":["せかいをしゃぬいて","sekaiwoshanuite"],"site":{"zh":"射穿世界","en":"Shoot Through the World"},"clues":["Sou演唱 VEL执导 THE NEW GATE动画片头曲"]}
 {"id":"24033","title":"Sekai wo Tsunagi Tsukusu Internet Miko","reading":["せかいをつなぎつくすいんたーねっとみこ","sekaiwotsunagitsukusuintaanettomiko"],"site":{"zh":"连接世界的互联网巫女"},"topics":["巫女"]}
-{"id":"24034","title":"Sekai wo Tsunagi Tsukusu Internet Miko","reading":["せかいをつなぎつくすいんたーねっとみこ","sekaiwotsunagitsukusuintaanettomiko"],"site":{"en":"The Internet Shrine Maiden Who Connects the World","zh":"连接世界的互联网巫女"}}
+{"id":"24034","title":"Sekai wo Tsunagi Tsukusu Internet Miko","reading":["せかいをつなぎつくすいんたーねっとみこ","sekaiwotsunagitsukusuintaanettomiko"],"site":{"en":"The Internet Shrine Maiden Who Connects the World","zh":"让全世界互联的网络巫女"},"people":["カナコ"],"clues":["一八九〇年明治时期 只有获选的巫女能使用万国巫女灵子网 被称为互联网的神秘网络让好奇的巫女热衷于逛论坛看图片"]}
 {"id":"24035","title":"Sekaiichi Hatsukoi","reading":["せかいいちはつこい TV","sekaiichihatsukoi TV"],"chinese":"世界一初恋","site":{"zh":"世界第一初恋 TV"},"topics":["编辑","重逢"]}
 {"id":"24036","title":"Sekaiichi Hatsukoi Movie: Yokozawa Takafumi no Baai","reading":["げきじょうばん せかいいちはつこい よこざわたかしのばあい","gekijouban sekaiichihatsukoi yokozawatakashinobaai"],"chinese":"世界第一初恋〜横泽隆史的场合〜","labels":{"zh":"世界第一初恋〜横泽隆史的场合〜"},"topics":["编辑"]}
 {"id":"24037","title":"Sekaiichi Hatsukoi OVA","reading":["せかいいちはつこい OVA","sekaiichihatsukoi OVA"],"chinese":"世界一初恋","topics":["女高中生"]}
@@ -18955,14 +18955,14 @@
 {"id":"24053","title":"Seku☆Tsuga","reading":["せく☆つが","seku☆tsuga"],"romanized":"Sex ga Yosugite Tsugai ni Nacchaimashita","site":{"en":"SEX☆TUGA"}}
 {"id":"24054","title":"Sekuhara Shiokinin","reading":["せくはらしおきにん","sekuharashiokinin"],"chinese":"性骚扰处置人","topics":["侦探"]}
 {"id":"24056","title":"selector loth WIXOSS PV","people":["小湊るう子","Ruuko Kominato"],"chinese":"WIXOSS10周年"}
-{"id":"24057","title":"Selene no Omoide","reading":["せれーぬのおもいで","sereenunoomoide"],"site":{"zh":"塞蕾娜的回忆"}}
+{"id":"24057","title":"Selene no Omoide","reading":["せれーぬのおもいで","sereenunoomoide"],"site":{"zh":"塞蕾娜的回忆","en":"Memories of Selene"},"clues":["岛みちこ一九七七年的少女漫画 儿童角色为主的战争悲剧"]}
 {"id":"24058","title":"Selepro-chan! Gekijou","reading":["せれぷろちゃんっ!げきじょう","serepurochantsu!gekijou"],"site":{"zh":"塞尔普罗酱!剧场"}}
 {"id":"24059","title":"Self Portrait","names":[["当我爱上你","zh","https://bgm.tv/subject/141561"]],"reading":["せるふぽーとれいと","serufupootoreito"],"chinese":"当我爱上你","topics":["摄影","校园","模特","重逢"]}
-{"id":"24060","title":"Seme? Uke? Sanbon Shoubu","reading":["せめ?うけ?さんぼんしょうぶ","seme?uke?sanbonshoubu"],"site":{"en":"Attack? Defense? Three-way Match"}}
+{"id":"24060","title":"Seme? Uke? Sanbon Shoubu","reading":["せめ?うけ?さんぼんしょうぶ","seme?uke?sanbonshoubu"],"site":{"en":"Top or Bottom? Best of Three","zh":"攻还是受？三局决胜"},"clues":["长代ルージュ在漫画百合姬二〇一七年十一月号发表的女性恋爱读切"]}
 {"id":"24061","title":"Semelparous","reading":["せめるぱるす","semeruparusu"]}
 {"id":"24062","title":"Semishigure","reading":["​semishigure"],"site":{"zh":"蝉声如雨","en":"A Chorus of Cicadas"},"clues":["村田朋泰以夏日蝉鸣为题的动画短片"]}
 {"id":"24064","title":"Semishigure ga Yamu Mae ni","reading":["せみしぐれがとむまえに","semishiguregatomumaeni"],"site":{"zh":"蝉时雨止前","en":"Before the Cicada Rain Stops"},"topics":["公寓","大学","摄影"]}
-{"id":"24065","title":"Sen no Kiss ni Nurete","names":[["陶醉在一千个吻中","zh","https://bgm.tv/subject/201250"]],"reading":["せんのKISSにぬれて","sennoKISSninurete"],"chinese":"灼恋"}
+{"id":"24065","title":"Sen no Kiss ni Nurete","names":[["陶醉在一千个吻中","zh","https://bgm.tv/subject/201250"]],"reading":["せんのKISSにぬれて","sennoKISSninurete"],"chinese":"灼恋","site":{"zh":"沉醉于一千个吻"},"people":["木原理々","平山秀剛"],"clues":["人气才女突然被陌生女人认错人挨了一耳光 接着认识了总卷入感情纠纷的男子 滨口奈津子等多位作者的爱情短篇集"]}
 {"id":"24066","title":"Sen to Chihiro no Kamikakushi","reading":["せんとせんじんのかみかくし","sentosenjinnokamikakushi"],"chinese":"千与千寻","labels":{"zh":"千与千寻"}}
 {"id":"24067","title":"Senaka Awase de Koi wo suru","reading":["せなかあわせでこいをする","senakaawasedekoiwosuru"],"topics":["上班族"]}
 {"id":"24068","title":"Senchi kara Kaettekita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai","people":["ナタリー・ターフェアイト・ピンクスター","Natalie Turfaite Pinkstar","シエル・アイスランド","Sherry Aisuran","四分咲タカシ","Takashi Shibuzaki"],"reading":["せんちからかえってきたたかしくん。ふつうにこうこうせいかつをおくりたい","senchikarakaetsutekitatakashikun.futsuunikoukouseikatsuwookuritai"],"site":{"zh":"从战场回来的高桥君。只想正常地过高中生活","en":"Takashi Came Back from the Front Lines. I Just Want to Live a Normal High School Life."},"topics":["同居","外星人","太空","战争","校园"]}
@@ -18975,7 +18975,7 @@
 {"id":"24075","title":"Sengoku BASARA Ni","people":["真田幸村","Yukimura Sanada","伊達 政宗","Masamune Date","前田慶次","Keiji Maeda"],"reading":["せんごくBASARAに","sengokuBASARAni"],"chinese":"战国BASARA 2","topics":["职业杀手"]}
 {"id":"24076","title":"Sengoku BASARA: Setonai no Gekitotsu! Hi wo Fuku Umi no Daiyousai - Fugaku!!","people":["前田慶次","Keiji Maeda","毛利 元就","Motonari Mouri","長宗我部元親","Motochika Chousokabe"],"reading":["せんごくBASARA せとうちのげきとつ! ひをふくうみのだいようさい・とみたけ!!","sengokuBASARA setouchinogekitotsu! hiwofukuuminodaiyousai・tomitake!!"],"site":{"zh":"战国BASARA 濑户内的激突!喷火的海的大要塞·富岳!!"},"labels":{"en":"Sengoku Basara: Inland Sea Clash! Spitting Fire at the Great Fort of the Sea - Mt. Fuji!!"}}
 {"id":"24077","title":"Sengoku Gyoujin Dullahan: Kagen no Keishousha","reading":["せんごくぎょうはでゅらはん","sengokugyouhadeyurahan"],"site":{"zh":"战国骁刃杜拉汉"},"labels":{"en":"The Inheritor of the Crescent Moon"},"topics":["机器人"]}
-{"id":"24078","title":"Sengoku Hiwa","reading":["せんごくひわ","sengokuhiwa"],"site":{"zh":"战国悲话"}}
+{"id":"24078","title":"Sengoku Hiwa","reading":["せんごくひわ","sengokuhiwa"],"site":{"zh":"战国悲话","en":"A Tragedy of the Warring States"},"clues":["柘植义春发表于一九六一年五月草笛第五期的战国时代短篇"]}
 {"id":"24079","title":"Sengoku Joshikousei: Ryuu to Tora","reading":["せんごくじょしこうせい りゅうととら","sengokujoshikousei ryuutotora"],"site":{"zh":"战国女子高中生 龙与虎"},"topics":["女高中生","校园","转生","轮回","重逢"]}
 {"id":"24080","title":"Sengoku Kitan Youtouden","people":["香澄の綾之介","Ayame Hayami","疾風の左近","Hayate Sakon","Nobunaga Oda","Ranmaru Mori","不動の龍馬","Ryouma Kogure"],"reading":["せんごくきたんようとうでん","sengokukitanyoutouden"],"site":{"zh":"战国奇谭妖刀传"}}
 {"id":"24081","title":"Sengoku Kitan Youtouden Soushuuhen","people":["香澄の綾之介","Ayame Hayami","疾風の左近","Hayate Sakon","Nobunaga Oda","Ranmaru Mori","不動の龍馬","Ryouma Kogure"],"reading":["せんごくきたん ようとうでん げきじょうばん","sengokukitan youtouden gekijouban"]}
@@ -18985,7 +18985,7 @@
 {"id":"24085","title":"Sengoku Tsukiyo","names":[["战国月夜","zh","https://bgm.tv/subject/416573"]],"reading":["せんごくつきよ","sengokutsukiyo"],"chinese":"战国月夜","topics":["女高中生","幽灵","恶魔","校园","诅咒","转生","轮回"]}
 {"id":"24086","title":"Sengoku Youko","reading":["せんごくようこ","sengokuyouko"],"chinese":"战国妖狐","topics":["妖怪"]}
 {"id":"24087","title":"Sengoku Youko: Senma Konton-hen","people":["千夜","Senya","月湖","Tsukiko","なう","Nau"],"reading":["せんごくようこ せんまこんとんへん","sengokuyouko senmakontonhen"],"chinese":"戦国妖狐: 千魔混沌編","topics":["旅行","轮回"]}
-{"id":"24088","title":"Senjou no Chikai","reading":["せんじょうのちかい","senjounochikai"],"site":{"zh":"战场的誓言","en":"Oath in the Battlefield"}}
+{"id":"24088","title":"Senjou no Chikai","reading":["せんじょうのちかい","senjounochikai"],"site":{"zh":"战场的誓言","en":"An Oath on the Battlefield"},"clues":["水木茂的战争漫画 与拂晓突击 空中爆雷和必胜雷击队一并收入租书时期战记漫画集"]}
 {"id":"24089","title":"Senjou no Hito","reading":["せんばのひと","senbanohito"],"site":{"zh":"线场的人"},"topics":["战争"]}
 {"id":"24090","title":"Senjou no Valkyria","reading":["せんじょうのゔぁるきゅりあ","senjounovarukyuria"],"chinese":"战场女武神","site":{"zh":"战场的瓦尔基里"}}
 {"id":"24091","title":"Senjou no Valkyria: SenVal Gekijou","people":["アリシア・メルキオット","Alicia Melchiott","イサラ・ギュンター","Isara Gunther","ブリジット・シュターク","Brigitte Stark","マリーナ  ウルフスタン","Marina Wulfstan","イーディ・ネルソン","Edy Nelson","Susie Evans"],"reading":["せんじょうのゔぁるきゅりあ せんゔぁるげきじょう","senjounovarukyuria senvarugekijou"],"site":{"zh":"战场的瓦尔基里 战瓦尔剧场"},"topics":["信件"]}
@@ -19009,7 +19009,7 @@
 {"id":"24110","title":"Sennen Joyuu","reading":["せんねんじょゆう","sennenjoyuu"],"chinese":"千年女优","topics":["画家"]}
 {"id":"24111","title":"Sennen ni Hitotsu no Koi","reading":["せんねんに1つのこい","sennenni1tsunokoi"],"topics":["乡村","医生","师徒","森林"]}
 {"id":"24112","title":"Sennen no Yuki","reading":["せんねんのゆき","sennennoyuki"],"chinese":"千年之雪","topics":["吸血鬼"]}
-{"id":"24113","title":"Sennin Slow Life","reading":["せんにんすろーらいふ","senninsurooraifu"]}
+{"id":"24113","title":"Sennin Slow Life","reading":["せんにんすろーらいふ","senninsurooraifu"],"site":{"zh":"仙人的慢生活"},"people":["一夏","佑生","ヨシエ","道"],"clues":["涩谷两姐妹和经常不在家的妈妈以及祖母一起住 在山梨过着自给自足生活的仙人和徒弟搬来同住 在闹市开启慢生活"]}
 {"id":"24114","title":"Senno Knife Senshuu Shoujo Mandala","reading":["かずゆきないふせんしゅう しょうじょまんだら","kazuyukinaifusenshuu shoujomandara"],"site":{"zh":"千之刀选集 少女曼陀罗"},"topics":["天使","恶魔","辣妹"]}
 {"id":"24115","title":"Sennyuu Sousakan, Rakuen e Iku!","reading":["せんにゅうそうさかん、らくえんへいく!","sennyuusousakan,rakuenheiku!"],"site":{"en":"Investigator Dive to Paradise!","zh":"潜入调查官,前往乐园!"}}
 {"id":"24116","title":"Senobi","reading":["せのび","senobi"]}
@@ -19017,13 +19017,13 @@
 {"id":"24118","title":"Senpai Ai.","reading":["senpaiai"],"topics":["学妹","学姐"]}
 {"id":"24119","title":"Senpai Amasugiru H","reading":["せんぱい あますぎるH","senpai amasugiruH"],"romanized":"Double Face -Akogare no Senpai Hen","site":{"zh":"前辈太甜了H","en":"Senior Too Sweet H"},"topics":["偶像","医生","演员"]}
 {"id":"24121","title":"Senpai ga Uzai Kouhai no Hanashi","people":["五十嵐双葉","Futaba Igarashi","武田晴海","Harumi Takeda"],"reading":["せんぱいがうざいこうはいのはなし","senpaigauzaikouhainohanashi"],"chinese":"关于前辈很烦人的事","topics":["上班族","学姐"]}
-{"id":"24122","title":"Senpai Gakari","reading":["せんぱいかかり","senpaikakari"],"romanized":"Senpai Duty","chinese":"先輩係"}
+{"id":"24122","title":"Senpai Gakari","reading":["せんぱいかかり","senpaikakari"],"romanized":"Senpai Duty","chinese":"先輩係","site":{"zh":"前辈专员","en":"On Senpai Duty"},"clues":["オジョウ在 Comic Bavel 二〇二四年五月号刊登的前辈题材短篇"]}
 {"id":"24123","title":"Senpai Gangu","reading":["せんぱいがんぐ","senpaigangu"],"chinese":"先輩玩具","site":{"zh":"先辈玩具"},"topics":["学妹","学姐","弓道"]}
 {"id":"24124","title":"Senpai no Karada wo 'Ore' to no SEX de Uwagaki Shimasu.","reading":["せんぱいのしんたいを「おれ」とのSEXでうわかきします。","senpainoshintaiwo(ore)tonoSEXdeuwakakishimasu."],"topics":["上班族","学妹","生日"]}
 {"id":"24125","title":"Senpai no Kouhai","reading":["せんぱいのこうはい","senpainokouhai"],"romanized":"Senpai no Kohai","site":{"zh":"前辈的后辈"},"topics":["学妹"]}
 {"id":"24126","title":"Senpai no neko","reading":["せんぱいのねこ","senpainoneko"],"site":{"zh":"前辈的猫"},"topics":["学妹","学姐"]}
 {"id":"24127","title":"Senpai tte Iuna Keyyan Yuri Sakuhinshuu","reading":["せんぱいっていうな きぃやんゆりさくひんしゅう","senpaitteiuna kiiyanyurisakuhinshuu"],"site":{"en":"Don't Call Him Senpai: Kiyan's Hundred Masterpieces Collection"},"topics":["学妹","学姐","精灵"]}
-{"id":"24128","title":"Senpai wa Oogataken.","reading":["せんぱいはおおがたけん。","senpaihaoogataken."],"site":{"zh":"先辈是大型犬","en":"Senior Is a Large Dog."}}
+{"id":"24128","title":"Senpai wa Oogataken.","reading":["せんぱいはおおがたけん。","senpaihaoogataken."],"site":{"zh":"学姐是大型犬","en":"My Senpai Is a Big Dog"},"clues":["女生仰慕一位王子般的学姐 以大型犬比喻学姐的网络连载漫画"]}
 {"id":"24129","title":"Senpai wa Otokonoko","reading":["せんぱいはおとこのこ","senpaihaotokonoko"],"chinese":"前辈是伪娘"}
 {"id":"24130","title":"Senpai wa Otokonoko","reading":["せんぱいはおとこのこ","senpaihaotokonoko"],"chinese":"前輩是偽娘","topics":["青梅竹马"]}
 {"id":"24131","title":"Senpai wa Otokonoko: Ame Nochi Hare","reading":["せんぱいはおとこのこ あめのちはれ","senpaihaotokonoko amenochihare"],"chinese":"剧场版 前辈是男孩子:雨过天晴"}
@@ -19039,15 +19039,15 @@
 {"id":"24141","title":"Senritsu no Mirage Pokémon","people":["サトシ","Satoshi","カスミ","Kasumi","タケシ","Takeshi","ピカチュウ","Pikachu","ハルカ","Haruka","ドクター・ユング","Doctor Yung"],"reading":["せんりつのみらーじゅぽけもん","senritsunomiraajupokemon"],"site":{"zh":"惊悚的幻境宝可梦"},"topics":["教师","科学家"]}
 {"id":"24142","title":"Senritsu!! Tako Shoujo","people":["Takako Unabara"],"reading":["せんりつ!!たこしょうじょ","senritsu!!takoshoujo"],"site":{"zh":"战栗!!章鱼少女"}}
 {"id":"24143","title":"Senro wa Tsuzuku yo Dokomademo","reading":["せんろはつづくよどこまでも","senrohatsuzukuyodokomademo"],"site":{"zh":"铁路一直延伸到远方"},"labels":{"en":"I've Been Working on the Railroad"},"clues":["NHK大家的歌 みんなのうた 演唱 海援隊 动画 菊田武勝 1975年8月首播"]}
-{"id":"24144","title":"Sense, ne?","reading":["sense,ne?"]}
-{"id":"24145","title":"Sensee","reading":["sensee"],"chinese":"老师"}
+{"id":"24144","title":"Sense, ne?","reading":["sense,ne?"],"site":{"zh":"老师，好吗？","en":"Please, Teacher?"},"clues":["あさぎ龍二〇一七年的成人百合漫画 以老师为题 描写存在年龄差的女性关系"]}
+{"id":"24145","title":"Sensee","reading":["sensee"],"chinese":"老师","clues":["とみもと祐理创作的二〇二〇年少年漫画读切 以女性为主角 涉及病娇和年龄差"]}
 {"id":"24146","title":"Sensei de, Sex no Renshuu Shite Ii?","reading":["せんせいで、せっくすのれんしゅうしていい?","senseide,sekkusunorenshuushiteii?"],"chinese":"可以用老師來練習SEX嗎?"}
 {"id":"24147","title":"Sensei mo Net Sedai","reading":["せんせいもねっとせだい","senseimonettosedai"],"chinese":"老师也是网络世代","topics":["女高中生","教师","校园","重逢"]}
 {"id":"24148","title":"Sensei ni wa Mada Iwanai","reading":["せんせいにはまだいわない","senseinihamadaiwanai"]}
-{"id":"24149","title":"Sensei no Amai Yubisaki","reading":["せんせいのあまいゆびさき","senseinoamaiyubisaki"],"site":{"zh":"先生的甜指尖"}}
+{"id":"24149","title":"Sensei no Amai Yubisaki","reading":["せんせいのあまいゆびさき","senseinoamaiyubisaki"],"site":{"zh":"老师甜蜜的指尖"},"clues":["远山绘麻的教师题材百合漫画 与黑色水手服和没用的老师等篇一同收入作者的首部百合作品集"]}
 {"id":"24150","title":"Sensei no Iutoori","reading":["せんせいのいうとおり","senseinoiutoori"],"site":{"zh":"照老师说的做"},"clues":["Shikidrop的歌曲动画"]}
 {"id":"24151","title":"Sensei no Jijou","reading":["せんせいのじじょう","senseinojijou"],"topics":["眼镜"]}
-{"id":"24152","title":"Sensei no Kako wo Abaita Hanashi","reading":["せんせいのかこをあばいたはなし","senseinokakowoabaitahanashi"]}
+{"id":"24152","title":"Sensei no Kako wo Abaita Hanashi","reading":["せんせいのかこをあばいたはなし","senseinokakowoabaitahanashi"],"site":{"zh":"揭开老师过去的故事"},"clues":["アウェイ田在个人账号发表的教师题材漫画 以揭露老师的过往为题 分两部分发布"]}
 {"id":"24153","title":"Sensei no Ojikan: DOKI DOKI SCHOOL HOURS","reading":["せんせいのおじかん DOKI DOKI SCHOOL HOURS","senseinoojikan DOKI DOKI SCHOOL HOURS"],"romanized":"Doki Doki School Hours","chinese":"老师的时间","labels":{"en":"Teacher's Time","zh":"老师的时间"}}
 {"id":"24154","title":"Sensei no Ojikan: DOKI DOKI SCHOOL HOURS OVA","people":["関譲治","Jougi Seki","北川理央","Rio Kitagawa","小林あかね","Akane Kobayashi","Anthony Chamberlain"],"reading":["せんせいのおじかん DOKI DOKI SCHOOL HOURS OVA","senseinoojikan DOKI DOKI SCHOOL HOURS OVA"],"romanized":"Doki Doki School Hours OVA","site":{"zh":"老师的时间 DOKI DOKI SCHOOL HOURS OVA","en":"Teacher's Time DOKI DOKI SCHOOL HOURS OVA"}}
 {"id":"24155","title":"Sensei no Okiniiri!","reading":["せんせいのおきにいり!","senseinookiniiri!"],"chinese":"秘密-情人","topics":["教师","校园"]}
@@ -19080,7 +19080,7 @@
 {"id":"24183","title":"Sentou Android, Heiwa na Machi ni Gotensou Sareru","reading":["せんとうあんどろいど、へいわなまちにごてんそうされる","sentouandoroido,heiwanamachinigotensousareru"],"site":{"zh":"战斗机器人误转送至和平小镇","en":"Battle Android Misdelivered to a Peaceful Town"},"topics":["转学生"]}
 {"id":"24184","title":"Sentou Hawaii","reading":["せんとうはわい","sentouhawai"],"site":{"zh":"钱汤夏威夷"}}
 {"id":"24185","title":"Sentou Mecha Xabungle","reading":["せんとうめかざぶんぐる","sentoumekazabunguru"],"site":{"zh":"战斗机械扎布龙"},"topics":["失明"]}
-{"id":"24186","title":"Sentou ni Loli Kyonyuu ga Kita♥♥","reading":["せんとうにろりきょにゅうがきたっ♥♥","sentounirorikyonyuugakitatsu♥♥"],"site":{"zh":"钱汤里来了萝莉巨乳♥♥","en":"A Lol Big Breasted Girl Arrives at the Money Bath♥♥"}}
+{"id":"24186","title":"Sentou ni Loli Kyonyuu ga Kita♥♥","reading":["せんとうにろりきょにゅうがきたっ♥♥","sentounirorikyonyuugakitatsu♥♥"],"site":{"zh":"公共浴场来客","en":"A Visitor to the Public Bath"},"clues":["もつあき在二〇二四年发表的全彩成人漫画 以公共浴场来客为题"]}
 {"id":"24187","title":"Sentou to Vampire","reading":["せんとうとゔぁんぱいあ","sentoutovanpaia"],"topics":["吸血鬼"]}
 {"id":"24188","title":"Sentou Yousei Shoujo Tasukete! Mave-chan","people":["シルフィード","Sylphid","スーパーシルフ","Super Sylph","メイヴ","Mave","ファーンI","Fern I","ファーンII","Fern II","杉山レイ","Rei Sugiyama"],"reading":["せんとうようせいしょうじょ たすけて!めいゔちゃん","sentouyouseishoujo tasukete!meivuchan"]}
 {"id":"24189","title":"Sentou Yousei Yukikaze","people":["深井零","Rei Fukai","ジェイムズブッカー","James Booker"],"reading":["せんとうようせいせっぷう","sentouyouseiseppuu"],"chinese":"战斗妖精雪风"}
@@ -19111,7 +19111,7 @@
 {"id":"24221","title":"Serenade","site":{"ja":"セレナーデ"},"topics":["恐怖"]}
 {"id":"24222","title":"Serendipity Monogatari: Pyuatou no Nakamatachi","people":["セレンディピテ","Serendipity"],"reading":["せれんでぃぴてぃものがたり ぴゅあしまのなかまたち","serendipiteimonogatari pyuashimanonakamatachi"],"site":{"zh":"偶然故事 纯岛的伙伴们"},"topics":["龙族"]}
 {"id":"24223","title":"serial experiments lain","reading":["しりあるえくすぺりめんつれいん","shiriaruekusuperimentsurein"],"chinese":"玲音","labels":{"ja":"シリアルエクスペリメンツレイン"}}
-{"id":"24224","title":"Service Shuuryou no Oshirase","names":[["Notice of Service Termination","en","https://anilist.co/manga/210096"]],"reading":["さーびすしゅうりょうのおしらせ","saabisushuuryounooshirase"],"site":{"zh":"服务终止的通知"}}
+{"id":"24224","title":"Service Shuuryou no Oshirase","names":[["Notice of Service Termination","en","https://anilist.co/manga/210096"]],"reading":["さーびすしゅうりょうのおしらせ","saabisushuuryounooshirase"],"site":{"zh":"停止服务公告"},"clues":["过去的互联网把两个人联系到一起 如今服务即将停止 雲呑めお在二〇二六年五月号快楽天发表的短篇"]}
 {"id":"24225","title":"Sesanggwado Bakkul Su Eopseo!","site":{"ja":"世界も変えられない!"}}
 {"id":"24226","title":"Sesi Haneun Nori","site":{"ja":"三人の遊び"}}
 {"id":"24227","title":"Sesshoku","reading":["せっしょく","sesshoku"],"chinese":"接触","topics":["不懂恋爱"]}
@@ -19131,16 +19131,16 @@
 {"id":"24244","title":"Seven","reading":["せぶん","sebun"],"topics":["同居","小说家","轮回"]}
 {"id":"24245","title":"Seven Count","people":["春日未来","Mirai Kasuga"],"reading":["せぶんかうんと","sebunkaunto"],"topics":["偶像"]}
 {"id":"24246","title":"Seven Days","reading":["せぶんでいず","sebundeizu"],"chinese":"星期戀人","topics":["弓道"]}
-{"id":"24247","title":"Seven Rails: Bokura ga Shihatsu ni Noru Riyuu","reading":["せぶんれーるずーぼくらがしはつにのるりゆうー","sebunreeruzuubokuragashihatsuninoruriyuuu"],"site":{"zh":"七轨线——我们登上始发列车的那一天","en":"Seven Rails - We Board the Early Train -"}}
+{"id":"24247","title":"Seven Rails: Bokura ga Shihatsu ni Noru Riyuu","reading":["せぶんれーるずーぼくらがしはつにのるりゆうー","sebunreeruzuubokuragashihatsuninoruriyuuu"],"site":{"zh":"七条铁轨 我们坐首班车的理由","en":"Seven Rails: Why We Take the First Train"},"clues":["いわや晃在周刊漫画 Goraku 连载的作品 题名以搭乘首班列车的理由为线索"]}
 {"id":"24248","title":"SEVENTEEN","reading":["せぶんてぃーん","sebunteiin"],"site":{"zh":"十七岁"},"names":[["SEVENTEEN","en","https://anilist.co/anime/163203"]],"people":["夏穂","宗一"],"clues":["YOASOBI 宫部美雪小说改编 女儿因涉嫌参与恐袭被拘留 父亲独自前往镜子般的平行世界营救"]}
 {"id":"24249","title":"Sewing Love","reading":["きょ がん","kyo gan"],"labels":{"en":"Sewing Love"}}
-{"id":"24250","title":"SEX Dekichau Share House","reading":["SEXできちゃうしぇあはうす","SEXdekichaushieahausu"],"site":{"zh":"发生性关系的共享公寓"}}
+{"id":"24250","title":"SEX Dekichau Share House","reading":["SEXできちゃうしぇあはうす","SEXdekichaushieahausu"],"site":{"zh":"可以亲密接触的合租屋","en":"A Share House with Benefits"},"people":["ゆう","あまね"],"clues":["为方便上学而搬进合租屋的主角 第一天就被早已住在这里的室友邀请一起洗澡 原先的学习计划被打乱"]}
 {"id":"24251","title":"Sex Education","people":["オーティス・ミルバーン","Otis Millburn","エリック・エフィング","Eric Effiong","メイブ・ワイリー","Maeve Wiley"],"reading":["せっくす・えでゅけーしょん","sekkusu・edeyukeeshon"],"site":{"zh":"性教育"}}
 {"id":"24252","title":"SEX FRIEND","reading":["えすえふ SEX FRIEND","esuefu SEX FRIEND"],"topics":["挚友"]}
-{"id":"24253","title":"Sex Friend no Onna","reading":["せっくすふれんどのおんな","sekkusufurendonoonna"]}
+{"id":"24253","title":"Sex Friend no Onna","reading":["せっくすふれんどのおんな","sekkusufurendonoonna"],"site":{"zh":"只是床伴的女人","en":"The Woman Who Was a Friend with Benefits"},"clues":["围绕日常生活里的女性展开的短篇集 写吝啬的女人 固定床伴 与办公室里的强势人物面对嫉妒和羡慕"]}
 {"id":"24254","title":"Sex ga Suki de Suki de Daisuki na Classmate no Anoko","reading":["せっくすがすきですきでだいすきなくらすめいとのあのむすめ","sekkusugasukidesukidedaisukinakurasumeitonoanomusume"],"topics":["打工","摄影"]}
-{"id":"24255","title":"Sex Jisshuu de Suki na Ko ga Tomodachi ni Kairaku Ochi Saserareta","reading":["せっくすじっしゅうですきなこがともだちにかいらくおちさせられた","sekkusujisshuudesukinakogatomodachinikairakuochisaserareta"]}
-{"id":"24256","title":"Sex Juice","reading":["sekkusujuusu"]}
+{"id":"24255","title":"Sex Jisshuu de Suki na Ko ga Tomodachi ni Kairaku Ochi Saserareta","reading":["せっくすじっしゅうですきなこがともだちにかいらくおちさせられた","sekkusujisshuudesukinakogatomodachinikairakuochisaserareta"],"site":{"zh":"实习中喜欢的人被朋友夺走了","en":"My Friend Took My Crush During Practice"},"clues":["スミヅミ根据委托绘制的二〇二三年成人漫画 以实习中朋友与暗恋对象的关系为题"]}
+{"id":"24256","title":"Sex Juice","reading":["sekkusujuusu"],"names":[["性愛的蜜淫汁","zh","https://bgm.tv/subject/215609"],["Sex Juice","en","https://mangabaka.org/manga/299538/Ame-Futte-G-Katamaru"]],"chinese":"性愛的蜜淫汁","clues":["桜去ほとり的第一本成人漫画单行本 作者曾在 COMIC 快楽天 Beast 发表作品"]}
 {"id":"24257","title":"Sex Nashi demo Suitouto?","reading":["せっくすなしでもよいとーと?","sekkusunashidemoyoitooto?"],"site":{"zh":"没有性也行?太郎?"},"topics":["女上司"]}
 {"id":"24258","title":"Sex no Ato Otokonoko no Ase wa Hachimitsu no Nioi ga Suru","reading":["せっくすのあとおとこのこのあせははちみつのにおいがする","sekkusunoatootokonokonoasehahachimitsunonioigasuru"],"site":{"zh":"性交之后男孩的汗水有蜂蜜的气味"},"topics":["同居","独居","离家出走","邻居"]}
 {"id":"24259","title":"Sex Padeuri Sasil Gajogieotda","reading":["ひとつやねのせふれたち","hitotsuyanenosefuretachi"],"chinese":"砲友滿屋","topics":["义姐妹"]}
@@ -19162,15 +19162,15 @@
 {"id":"24276","title":"SF Saiyuuki Starzinger","people":["ドン・ハッカ","Hakka Don","オーロラ姫","Aurora-hime","ジャン・クーゴ","Jan Kugo","サー・ジョーゴ","Sir Djorgo"],"reading":["SFさいゆうき すたーじんがー","SFsaiyuuki sutaajingaa"],"topics":["公主"]}
 {"id":"24277","title":"SF Shin Seiki Lensman","people":["Kimball Kinnison"],"reading":["SFしんせいきれんずまん","SFshinseikirenzuman"],"topics":["太空"]}
 {"id":"24278","title":"SFBC \"Fake\" Commercial Film","people":["ナレーター","Narrator","アストルフォ","Astolfo","酒呑童子","Shuten-Douji","源頼光","Minamoto no Raikou","蘆屋道満","Ashiya Douman","坂田金時","Kintoki   Sakata","タマモヴィッチ・コヤンスカヤ","Tamamo Vitch Koyanskaya"],"site":{"zh":"Fate/Grand Order \"Fake\" 商业电影","ja":"Fate/Grand Order 「ファケ」広告映像"},"topics":["幽灵"]}
-{"id":"24279","title":"SFX original girls love comic","site":{"zh":"SFX原创少女爱情漫画","ja":"SFXオリジナルガールズラブコミック"},"labels":{"en":"SFX original girls love comic"}}
+{"id":"24279","title":"SFX original girls love comic","site":{"zh":"SFX 原创百合漫画","ja":"SFXオリジナルガールズラブコミック"},"labels":{"en":"SFX original girls love comic"},"clues":["竹宫ジン在二〇一五年推出的 SFX 原创百合漫画作品"]}
 {"id":"24280","title":"Shabake","people":["一太郎","Ichitarou"],"reading":["shabake"],"chinese":"娑婆气"}
 {"id":"24281","title":"Shaberanakereba Suki Nanoni","reading":["しゃべらなければすきなのに","shaberanakerebasukinanoni"],"site":{"zh":"不说话也喜欢你啊"},"topics":["重逢"]}
-{"id":"24282","title":"Shaberu Ebi Fry","names":[["Shaberu Ebifurai","ro","https://mangadex.org/title/bed0fdde-3c95-427e-b111-682843cbd244"]],"reading":["しゃべるえびふらい","shaberuebifurai"]}
-{"id":"24283","title":"Shabon no Kaori no Suru Tokoro ni","reading":["しゃぼんのかおりのするところに","shabonnokaorinosurutokoroni"]}
+{"id":"24282","title":"Shaberu Ebi Fry","names":[["Shaberu Ebifurai","ro","https://mangadex.org/title/bed0fdde-3c95-427e-b111-682843cbd244"]],"reading":["しゃべるえびふらい","shaberuebifurai"],"site":{"zh":"会说话的炸虾"},"clues":["把从河里捉来的虾做成炸虾 和会说话的炸虾有关的故事 在少年 Jump Rookie 提供后续"]}
+{"id":"24283","title":"Shabon no Kaori no Suru Tokoro ni","reading":["しゃぼんのかおりのするところに","shabonnokaorinosurutokoroni"],"site":{"zh":"在飘着肥皂香的地方","en":"Where the Scent of Soap Lingers"},"clues":["さえぐさとも漫画短篇集 收录同名故事 小千出事了 不许笑和恋爱录音带等篇目"]}
 {"id":"24284","title":"Shachiku Cinderella","reading":["しゃちくしんでれら","shachikushinderera"],"site":{"zh":"社畜灰姑娘","en":"Cinderella the Corporate Drone"},"clues":["办公室女职员的幻想变成现实"]}
 {"id":"24285","title":"Shachiku Majo Rutta wa Shukufuku Ouji no Okiniiri","reading":["しゃちくまじょるったはしゅくふくおうじのおきにいり","shachikumajoruttahashukufukuoujinookiniiri"],"site":{"zh":"社畜魔女鲁塔是祝福王子的最爱"},"topics":["魔女"]}
 {"id":"24286","title":"Shachiku Oji-san Shokushu wo Kau","reading":["しゃちくおじさんしょくしゅをかう","shachikuojisanshokushuwokau"],"chinese":"社畜大叔买了触手","topics":["上班族","出版社","太空","科学家"]}
-{"id":"24287","title":"Shachiku OL-chan no Yuuutsu: Todoke Taishokunegai-Hen","reading":["しゃちくOLちゃんのゆううつ-とどけたいしょくがんへん-","shachikuOLchannoyuuutsu-todoketaishokuganhen-"]}
+{"id":"24287","title":"Shachiku OL-chan no Yuuutsu: Todoke Taishokunegai-Hen","reading":["しゃちくOLちゃんのゆううつ-とどけたいしょくがんへん-","shachikuOLchannoyuuutsu-todoketaishokuganhen-"],"site":{"zh":"社畜女职员的忧郁 递交辞呈篇","en":"An Overworked Office Lady's Blues: Handing in Her Resignation"},"clues":["铃木春晓以社团あかつきおぼえず名义在二〇二一年十一月推出的原创同人志 女职员系列的辞职篇"]}
 {"id":"24288","title":"Shachiku Omega wa Oishikunai!","reading":["しゃちくおめがはおいしくない!","shachikuomegahaoishikunai!"],"topics":["同居","相亲"]}
 {"id":"24289","title":"Shachiku Tamer, Kawaii Slime no Okage de Mujikaku na Mama Musou Suru: Ukkari Kokunai Toppu no Haishin ni Utsuri Konde Saikyou ga Baremashita","reading":["しゃちくていまー、かわいすらいむのおかげでむじかくなままむそうする~うっかりこくないとっぷのはいしんにうつりこんでさいきょうがばれました~","shachikuteimaa,kawaisuraimunookagedemujikakunamamamusousuru~ukkarikokunaitoppunohaishinniutsurikondesaikyougabaremashita~"],"topics":["上班族","异世界","网络主播","迷宫"]}
 {"id":"24291","title":"Shachiku: Kuruma no Naka de Kattemasu","reading":["くるまちく ~くるまのなかでかってます~","kurumachiku ~kurumanonakadekatsutemasu~"],"site":{"zh":"车畜 养在车里","en":"Kept in the Car"},"clues":["Arkham Products同名游戏改编录像动画"]}
@@ -19211,7 +19211,7 @@
 {"id":"24326","title":"Shan Shan Shabondama","reading":["しゃんしゃんしゃぼんたま","shanshanshabontama"],"site":{"zh":"珊珊泡沫球"},"topics":["作曲","唱歌","舞蹈"]}
 {"id":"24328","title":"Shana Ou Yoshitsune","people":["源義経","Yoshitsune Minamoto"],"reading":["しゃなおう よしつね","shanaou yoshitsune"],"chinese":"侠义少年王","topics":["旅行"]}
 {"id":"24329","title":"Shanai Renai Yuri","reading":["しゃないれんあいゆり","shanairen'aiyuri"],"chinese":"社内恋愛百合","topics":["学姐"]}
-{"id":"24330","title":"Shanghai Ronren","reading":["しゃんはいたつと","shanhaitatsuto"],"chinese":"上海龍人","site":{"zh":"上海龙人"}}
+{"id":"24330","title":"Shanghai Ronren","reading":["しゃんはいたつと","shanhaitatsuto"],"chinese":"上海龍人","site":{"zh":"上海龙人","en":"Dragon Folk of Shanghai"},"people":["Faye"],"clues":["一九三〇年代的上海 黑帮靠分食龙肉成为最强势力 半人半龙的青年与少主人携手阻止他们"]}
 {"id":"24331","title":"Shangri-La","reading":["しゃんぐり・ら","shanguri・ra"],"chinese":"香格里拉"}
 {"id":"24332","title":"Shangri-La Frontier","reading":["しゃんぐりら・ふろんてぃあ","shangurira・furonteia"],"topics":["女高中生"]}
 {"id":"24333","title":"Shangri-La Frontier Mini Anime","people":["陽務楽郎","Rakurou Hizutome","天音永遠","Towa Amane","魚臣慧","Kei Uomi","エムル","Emul"],"reading":["しゃんぐりら・ふろんてぃあ みにあにめ","shangurira・furonteia minianime"]}
@@ -19232,7 +19232,7 @@
 {"id":"24348","title":"Share","reading":["しぇあ","shiea"],"site":{"zh":"共享"},"topics":["保镖","大学"]}
 {"id":"24349","title":"Share Happy !","reading":["しぇあ・はぴ!","shiea・hapi!"],"site":{"zh":"分享快乐!"}}
 {"id":"24350","title":"Share the Warmth","reading":["ぞうじるしまほーびん ぐろーばるぶらんどむーびー “Share the Warmth”","zoujirushimahoobin guroobaruburandomuubii “Share the Warmth”"],"site":{"zh":"象印马霍宾 全球品牌电影 “Share the Warmth"},"labels":{"en":"Zojirushi: Share the Warmth"},"topics":["森林"]}
-{"id":"24351","title":"Shasei Jorei: Mesugaki Ikasemasu","reading":["しゃせいじょれい〜めすがきいかせます〜","shaseijorei~mesugakiikasemasu~"],"site":{"zh":"射精除灵〜女生带教男生〜","en":"Ejaculation Exorcism ~Girls Take Charge~"}}
+{"id":"24351","title":"Shasei Jorei: Mesugaki Ikasemasu","reading":["しゃせいじょれい〜めすがきいかせます〜","shaseijorei~mesugakiikasemasu~"],"site":{"zh":"私密除灵术","en":"An Intimate Exorcism"},"clues":["しづま创作的二〇二一年成人漫画 以除灵为题材"]}
 {"id":"24352","title":"Shashou Good","chinese":"“杀手”古德","topics":["相亲"]}
 {"id":"24353","title":"Shatei Hani","reading":["しゃていはんい","shateihan'i"],"romanized":"Shatei Han'i","chinese":"射程範囲","site":{"zh":"射程范围"},"topics":["书店","优等生","转学生","重逢"]}
 {"id":"24354","title":"Shayou (Music)","reading":["しゃよう (Music)","shayou (Music)"],"chinese":"斜陽","site":{"zh":"斜阳 音乐短片"},"clues":["Yorushika ヨルシカ演唱 久保雄太郎执导 我心里危险的东西片头曲"]}
@@ -19274,13 +19274,13 @@
 {"id":"24391","title":"Shi ni Modori Seijo wa Kanpeki Ouji no Shuuchaku kara Nogaretai","reading":["しにもどりせいじょはかんぺきおうじのしゅうちゃくからのがれたい","shinimodoriseijohakanpekioujinoshuuchakukaranogaretai"]}
 {"id":"24392","title":"Shi ni Tagari ni Tenshi wa Hohoemu","reading":["しにたがりにてんしはほほえむ","shinitagarinitenshihahohoemu"],"topics":["天使","转生"]}
 {"id":"24393","title":"Shi no Mori no Majo wa Ai wo Shiranai","reading":["しのもりのまじょはあいをしらない","shinomorinomajohaaiwoshiranai"],"site":{"zh":"死之森的魔女不懂爱"},"topics":["森林","魔女"]}
-{"id":"24394","title":"Shi no Rondo: Ookami to Hitsuji","reading":["しのろんど -おおかみとひつじ-","shinorondo -ookamitohitsuji-"],"site":{"zh":"死的圆舞曲 - 大狼与羊 -","en":"Death Round - Big Wolf and Sheep-"}}
+{"id":"24394","title":"Shi no Rondo: Ookami to Hitsuji","reading":["しのろんど -おおかみとひつじ-","shinorondo -ookamitohitsuji-"],"site":{"zh":"死亡轮舞 狼与羊","en":"Rondo of Death: The Wolf and the Sheep"},"clues":["山川纯一发表于蔷薇族一九八四年春季增刊的漫画 狼和羊题材"]}
 {"id":"24395","title":"Shi no Shounin","reading":["しのしょうにん","shinoshounin"],"site":{"zh":"死之商人"}}
 {"id":"24396","title":"Shi to Kanojo to Boku","reading":["しとかのじょとぼく","shitokanojotoboku"],"chinese":"驚異死亡線","topics":["出版社"]}
 {"id":"24397","title":"Shi Wai","chinese":"世外","topics":["轮回"]}
 {"id":"24398","title":"失温沦陷","chinese":"失温沦陷","topics":["重逢"]}
 {"id":"24399","title":"Shi Ye Hou Wo Zai Hai Bian Yu Jian Le Renyu Xiaojie","chinese":"失业后我在海边遇见了人鱼小姐","site":{"ja":"失業後、私は浜辺で人魚さんを出会った"},"topics":["人鱼","海边"]}
-{"id":"24400","title":"Shiawase + Shiawase = Hachiawase","reading":["shiawase+shiawase=hachiawase"],"site":{"en":"Happiness + Happiness = Eight Happiness","zh":"幸福+幸福=八幸福"}}
+{"id":"24400","title":"Shiawase + Shiawase = Hachiawase","reading":["shiawase+shiawase=hachiawase"],"site":{"en":"Happiness Plus Happiness Equals a Chance Encounter","zh":"幸福加幸福等于不期而遇"},"clues":["赤座ひではる发表于别册花与梦一九七七年夏季号的单篇漫画 标题把幸福和偶遇谐音并置"]}
 {"id":"24401","title":"Shiawase Cook","reading":["shiawaseCook"],"site":{"zh":"幸福Cook"},"topics":["厨师","师徒","餐厅"]}
 {"id":"24402","title":"Shiawase Enikki","reading":["しあわせえにっき","shiawaseenikki"],"site":{"zh":"幸福图画日记"}}
 {"id":"24403","title":"Shiawase Ikura de Kaemasu ka?","names":[["幸福值多少钱?","zh","https://bgm.tv/subject/133187"]],"people":["Takumi Shiina","Kiri Ishigawa"],"reading":["しあわせいくらでかえますか?","shiawaseikuradekaemasuka?"],"chinese":"幸福小提琴","topics":["同居","小提琴"]}
@@ -40717,7 +40717,7 @@
 {"id":"22748","title":"RED-LIGHT D","labels":{"en":"RED-LIGHT D"},"site":{"zh":"红灯D"},"topics":["黑帮"]}
 {"id":"23108","title":"RUB in LOVE","labels":{"en":"RUB in LOVE"},"topics":["大学","婚礼","挚友"]}
 {"id":"23630","title":"Sarangui Heartsping","labels":{"en":"Heartsping: Teenieping of Love"},"site":{"ja":"愛のハチュピング"},"topics":["公主","精灵"]}
-{"id":"23792","title":"Scissors","labels":{"en":"Scissors"}}
+{"id":"23792","title":"Scissors","labels":{"en":"Scissors"},"site":{"zh":"剪刀","ja":"はさみ"},"people":["Jae"],"clues":["Model 的衍生短篇 以女孩和她的祖母以及几个奇特的灵体为中心 韩国漫画家李素英作品"]}
 {"id":"24356","title":"SHE","labels":{"en":"SHE (1971)"},"site":{"zh":"她"},"clues":["田名网敬一1971年创作的短片"]}
 {"id":"25299","title":"Snow Flower","labels":{"en":"Snow Flower"},"site":{"zh":"雪花"}}
 {"id":"25522","title":"SOS","labels":{"en":"SOS"},"topics":["书店","作曲","女高中生"]}
@@ -42188,3 +42188,10 @@
 {"id":"22358","title":"pre-prima donna","site":{"zh":"成为首席女伶之前"},"names":[["Pre-Prima Donna","en","https://anilist.co/manga/209363"]],"clues":["MURO 发表于 COMIC 快楽天二〇二五年九月号的成人短篇漫画"]}
 {"id":"22368","title":"PRETTY AFTERNOON","site":{"zh":"美好的午后"},"names":[["Pretty Afternoon","en","https://bgm.tv/subject/384524"]],"clues":["兰宫凉早期创作的成人漫画作品集 以午后为题的短篇汇编"]}
 {"id":"22379","title":"PRIMAL loth WIXOSS","site":{"zh":"原初之愿 WIXOSS"},"names":[["PRIMAL loth WIXOSS","en","https://anilist.co/manga/209663"]],"clues":["女孩为了实现愿望而祈祷 散布世界各地的卡牌基因合为一体 唯有赢得战斗才能实现愿望"]}
+{"id":"22475","title":"PTSD","site":{"zh":"创伤后应激障碍"},"names":[["PTSD","en","https://anilist.co/manga/35439"]],"clues":["署名 Saiki Keita 的二〇〇三年成人漫画读切 原标题以方括号包住四个字母"]}
+{"id":"22594","title":"R.I.P.","site":{"zh":"安息"},"names":[["R.I.P.","en","https://anilist.co/manga/30492"]],"people":["Transylvania Rose"],"clues":["百无聊赖的天使降临人间净化灵魂 看到殡葬师试图自尽时扯下一只翅膀送给他 两人被困在生死与天堂地狱之间"]}
+{"id":"22721","title":"RealStar","site":{"zh":"真正的明星"},"names":[["RealStar","en","https://anilist.co/manga/125859"]],"clues":["らんしん创作的二〇二〇年乐队题材百合读切 女性主角的青年漫画"]}
+{"id":"23018","title":"rocket","site":{"zh":"火箭"},"names":[["rocket","en","https://anilist.co/manga/211210"]],"people":["南","化野"],"clues":["从小喜欢宇宙和科幻电影的高中校医 看见备受女生欢迎的转学生在屋顶朝天空打出神秘手势"]}
+{"id":"23080","title":"Rose Bud","site":{"zh":"玫瑰花蕾","ja":"薔薇のつぼみ"},"names":[["Rose Bud","en","https://anilist.co/manga/65127"]],"clues":["田中琳二〇一一年创作的校园百合读切 女性主角与性少数题材 标题原用拉丁字母"]}
+{"id":"23254","title":"SADE","site":{"zh":"萨德"},"names":[["SADE","en","https://anilist.co/manga/41534"]],"clues":["千之刃创作的五篇成人恐怖漫画故事集 前三篇改编自法国作家萨德侯爵的作品"]}
+{"id":"24213","title":"SEPIA","site":{"zh":"棕褐色"},"names":[["SEPIA","en","https://anilist.co/manga/44694"]],"clues":["千之刃以现代日本为背景的超自然成人漫画短篇集 Studio Ironcat 于二〇〇〇年分五期出版英文版"]}
